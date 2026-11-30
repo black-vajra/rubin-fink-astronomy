@@ -1,0 +1,123 @@
+[
+  {
+    "epoch": "2026-10-30T03:13:02.645Z",
+    "infos": [
+      {
+        "ID": "status",
+        "name": "QUERY_STATUS",
+        "value": "OK",
+        "text": ""
+      },
+      {
+        "ID": "ticket",
+        "name": "Ticket",
+        "value": "188330253907502308",
+        "text": ""
+      },
+      {
+        "ID": "reqTarget",
+        "name": "-c",
+        "value": "34.60250994535-5.2409941486638996,rs=10",
+        "text": ""
+      },
+      {
+        "ID": "reqEpoch",
+        "name": "Epoch",
+        "value": "2026-10-30T03:13:02.645",
+        "text": ""
+      },
+      {
+        "ID": "supplier",
+        "name": "Supplier",
+        "value": "Provided by LTE/OBSPM/CNRS",
+        "text": ""
+      },
+      {
+        "name": "QUERY_STATUS",
+        "value": "ERROR",
+        "text": "No solar system object was found in the requested FOV: RA(deg,hms) DEC(deg,dms): 34.60250994535 (02:18:24.60) -5.2409941486638996 (-05:14:27.58) EPOCH: 2026-10-30 03:13:02.65"
+      }
+    ],
+    "table_rows": 0,
+    "binary_serialization": false
+  },
+  {
+    "epoch": "2026-10-31T05:15:25.161Z",
+    "infos": [
+      {
+        "ID": "status",
+        "name": "QUERY_STATUS",
+        "value": "ERROR",
+        "text": "SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: \nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\n\nBacktrace for this error:\n\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\n\nBacktrace for this error:\n\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\n\nBacktrace for this error:\n#0  0x7f494022825e in ???\n#1  0x7f4940227245 in ???\n#2  0x7f493fe5797f in ???\n#3  0x7f493ff8f0ba in ???\n#4  0x7f493f54c8fc in ???\n#5  0x7f493f5517c8 in ???\n#6  0x7f493f5318b5 in ???\n#7  0x7f493f532121 in ???\n#8  0x7f493f50af51 in ???\n#9  0x7f493f4fc495 in ???\n#10  0x7f4940ae696c in ???\n#11  0x7f4940aec65c in ???\n#12  0x7f4940a9a8ad in ???\n#0  0x7f966a42825e in ???\n#1  0x7f966a427245 in ???\n#2  0x7f966a05797f in ???\n#3  0x7f966a18f0ba in ???\n#13  0x7f49409e2241 in ???\n#14  0x7f49409e2b44 in ???\n#15  0x7f49406f19af in ???\n#16  0x7f49416fb64f in ???\n#17  0x405449 in ???\n#18  0x4080c2 in ???\n#19  0x7f493fe40eeb in ???\n#20  0x7f493fe40fb4 in ???\n#4  0x7f966974c8fc in ???\n#5  0x7f96697517c8 in ???\n#6  0x7f96697318b5 in ???\n#7  0x7f9669732121 in ???\n#8  0x7f966970af51 in ???\n#9  0x7f96696fc495 in ???\n#21  0x4050b0 in _start\n\tat ../sysdeps/x86_64/start.S:115\n#22  0xffffffffffffffff in ???\n#10  0x7f966ace696c in ???\n#11  0x7f966acec65c in ???\n#12  0x7f966ac9a8ad in ???\n#13  0x7f966abe2241 in ???\n#14  0x7f966abe2b44 in ???\n#15  0x7f966a8f19af in ???\n#16  0x7f966c3b964f in ???\n#17  0x405449 in ???\n#18  0x4080c2 in ???\n#19  0x7f966a040eeb in ???\n#20  0x7f966a040fb4 in ???\n#21  0x4050b0 in _start\n\tat ../sysdeps/x86_64/start.S:115\n#22  0xffffffffffffffff in ???\n\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\n\nBacktrace for this error:"
+      },
+      {
+        "ID": "ticket",
+        "name": "Ticket",
+        "value": "188330254535762402",
+        "text": ""
+      },
+      {
+        "ID": "reqTarget",
+        "name": "-c",
+        "value": "34.581494494348-5.248218500433099,rs=10",
+        "text": ""
+      },
+      {
+        "ID": "reqEpoch",
+        "name": "Epoch",
+        "value": "2026-10-31T05:15:25.161",
+        "text": ""
+      },
+      {
+        "ID": "supplier",
+        "name": "Supplier",
+        "value": "Provided by LTE/OBSPM/CNRS",
+        "text": ""
+      }
+    ],
+    "table_rows": 0,
+    "binary_serialization": false
+  },
+  {
+    "epoch": "2026-11-12T03:29:00.042Z",
+    "infos": [
+      {
+        "ID": "status",
+        "name": "QUERY_STATUS",
+        "value": "OK",
+        "text": ""
+      },
+      {
+        "ID": "ticket",
+        "name": "Ticket",
+        "value": "188330255151099008",
+        "text": ""
+      },
+      {
+        "ID": "reqTarget",
+        "name": "-c",
+        "value": "34.353238874166003-5.3157321591140008,rs=10",
+        "text": ""
+      },
+      {
+        "ID": "reqEpoch",
+        "name": "Epoch",
+        "value": "2026-11-12T03:29:00.042",
+        "text": ""
+      },
+      {
+        "ID": "supplier",
+        "name": "Supplier",
+        "value": "Provided by LTE/OBSPM/CNRS",
+        "text": ""
+      },
+      {
+        "name": "QUERY_STATUS",
+        "value": "ERROR",
+        "text": "No solar system object was found in the requested FOV: RA(deg,hms) DEC(deg,dms): 34.353238874166003 (02:17:24.78) -5.3157321591140008 (-05:18:56.64) EPOCH: 2026-11-12 03:29:00.04"
+      }
+    ],
+    "table_rows": 0,
+    "binary_serialization": false
+  }
+]

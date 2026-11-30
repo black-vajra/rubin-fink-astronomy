@@ -18,3 +18,5 @@ New entries use their actual local date. Same-day additions get `b`, then `c`. E
 - [November 21 — overnight review, PGC fit sensitivity and ED138 public-astrometry benchmark](2026/11/2026-11-21-rubin-journal.md)
 
 - [November 21b — QY297 ADAM reconciliation and initial DECam image check](2026/11/2026-11-21b-rubin-journal.md)
+
+- [November 30 — resumed delivery, pilot repair, full archive audit and 1 p.m. reporting](2026/11/2026-11-30-rubin-journal.md)

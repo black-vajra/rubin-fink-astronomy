@@ -1,0 +1,137 @@
+{
+  "source_report": "/home/pepper/rubin-live/distant-archive-validation/reports/20261130T164450625215Z/report.json",
+  "checked": [
+    {
+      "hypothesis": {
+        "classification": "VALIDATION INCOMPLETE \u2014 NOT A DISCOVERY",
+        "trial_radius_au": 50,
+        "band": "i",
+        "source_ids": [
+          "171141216008667210",
+          "171141216142884937",
+          "171141237266448394",
+          "171145624615387237",
+          "171193991451639891",
+          "171198395163082771"
+        ],
+        "object_ids": [
+          "171141216008667210",
+          "171141237266448394",
+          "171145624615387237",
+          "171193991451639891",
+          "171198395163082771"
+        ],
+        "independent_visits": 6,
+        "night_bins": 4,
+        "span_days": 13.011080981967098,
+        "reduced_chi2": 1.6157806320287216,
+        "partial_max_heldout_residual_arcsec": 0.6916866949861349,
+        "partial_heldout_exceeds_limit": false,
+        "validation_failure": [
+          {
+            "withheld_night_bin": 61342,
+            "training_visits": 3,
+            "training_span_days": 11.926098156858643,
+            "reason": "fewer_than_4_training_visits"
+          }
+        ],
+        "completed_heldout_checks": [
+          {
+            "withheld_night_bin": 61343,
+            "training_visits": 5,
+            "max_residual_arcsec": 0.6829307651792537
+          },
+          {
+            "withheld_night_bin": 61354,
+            "training_visits": 5,
+            "max_residual_arcsec": 0.5591433445657563
+          },
+          {
+            "withheld_night_bin": 61355,
+            "training_visits": 5,
+            "max_residual_arcsec": 0.6916866949861349
+          }
+        ],
+        "observations": [
+          {
+            "source_id": "171141216008667210",
+            "utc": "2026-10-30T03:13:02.645Z",
+            "ra": 34.602509945350086,
+            "dec": -5.240994148663861,
+            "visit": "2026102900239"
+          },
+          {
+            "source_id": "171141216142884937",
+            "utc": "2026-10-30T03:13:22.191Z",
+            "ra": 34.60243459307414,
+            "dec": -5.240962873929875,
+            "visit": "2026102900240"
+          },
+          {
+            "source_id": "171141237266448394",
+            "utc": "2026-10-30T05:05:42.806Z",
+            "ra": 34.60096981716644,
+            "dec": -5.241508912464377,
+            "visit": "2026102900397"
+          },
+          {
+            "source_id": "171145624615387237",
+            "utc": "2026-10-31T05:15:25.161Z",
+            "ra": 34.581494494348476,
+            "dec": -5.24821850043305,
+            "visit": "2026103000318"
+          },
+          {
+            "source_id": "171193991451639891",
+            "utc": "2026-11-11T04:07:07.536Z",
+            "ra": 34.37154595380357,
+            "dec": -5.311069076436367,
+            "visit": "2026111000231"
+          },
+          {
+            "source_id": "171198395163082771",
+            "utc": "2026-11-12T03:29:00.042Z",
+            "ra": 34.35323887416615,
+            "dec": -5.315732159113954,
+            "visit": "2026111100273"
+          }
+        ]
+      },
+      "catalog_review": {
+        "status": "unchecked",
+        "checks": [
+          {
+            "source_id": "171141216008667210",
+            "epoch_utc": "2026-10-30T03:13:02.645Z",
+            "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2026-10-30T03%3A13%3A02.645&-ra=34.602509945350086&-dec=-5.240994148663861&-rs=10&-mime=votable&-output=all&-observer=X05&-filter=0&-from=RubinDistantWatch",
+            "result": {
+              "status": "unchecked",
+              "error": "[('ERROR', 'SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: \\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\\n\\nBacktrace for this error:\\n\\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\\n\\nBacktrace for this error:\\n\\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\\n\\nBacktrace for this error:\\n#0  0x7fc37ee2825e in ???\\n#1  0x7fc37ee27245 in ???\\n#2  0x7fc37ea5797f in ???\\n#3  0x7fc37eb8f0ba in ???\\n#4  0x7fc37e14c8fc in ???\\n#5  0x7fc37e1517c8 in ???\\n#6  0x7fc37e1318b5 in ???\\n#7  0x7fc37e132121 in ???\\n#8  0x7fc37e10af51 in ???\\n#9  0x7fc37e0fc495 in ???\\n#10  0x7fc37f6e696c in ???\\n#11  0x7fc37f6ec65c in ???\\n#12  0x7fc37f69a8ad in ???\\n#13  0x7fc37f5e2241 in ???\\n#14  0x7fc37f5e2b44 in ???\\n#15  0x7fc37f2f19af in ???\\n#16  0x7fc38035064f in ???\\n#17  0x405449 in ???\\n#18  0x4080c2 in ???\\n#19  0x7fc37ea40eeb in ???\\n#20  0x7fc37ea40fb4 in ???\\n#21  0x4050b0 in _start\\n\\tat ../sysdeps/x86_64/start.S:115\\n#22  0xffffffffffffffff in ???\\n#0  0x7f603322825e in ???\\n#1  0x7f6033227245 in ???\\n#2  0x7f6032e5797f in ???\\n#3  0x7f6032f8f0ba in ???\\n#4  0x7f603254c8fc in ???\\n#5  0x7f60325517c8 in ???\\n#6  0x7f60325318b5 in ???\\n#7  0x7f6032532121 in ???\\n#8  0x7f603250af51 in ???\\n#9  0x7f60324fc495 in ???\\n#10  0x7f6033ae696c in ???\\n#11  0x7f6033aec65c in ???\\n#12  0x7f6033a9a8ad in ???\\n#13  0x7f60339e2241 in ???\\n#14  0x7f60339e2b44 in ???\\n#15  0x7f60336f19af in ???\\n#16  0x7f603475064f in ???\\n#0  0x7f8d0cc2825e in ???\\n#1  0x7f8d0cc27245 in ???\\n#17  0x405449 in ???\\n#18  0x4080c2 in ???\\n#19  0x7f6032e40eeb in ???\\n#20  0x7f6032e40fb4 in ???\\n#21  0x4050b0 in _start\\n\\tat ../sysdeps/x86_64/start.S:115\\n#22  0xffffffffffffffff in ???\\n#2  0x7f8d0c85797f in ???\\n#3  0x7f8d0c98f0ba in ???\\n#4  0x7f8d0bf4c8fc in ???\\n#5  0x7f8d0bf517c8 in ???\\n#6  0x7f8d0bf318b5 in ???\\n#7  0x7f8d0bf32121 in ???\\n#8  0x7f8d0bf0af51 in ???\\n#9  0x7f8d0befc495 in ???\\n#10  0x7f8d0d4e696c in ???\\n#11  0x7f8d0d4ec65c in ???\\n#12  0x7f8d0d49a8ad in ???\\n#13  0x7f8d0d3e2241 in ???\\n#14  0x7f8d0d3e2b44 in ???\\n#15  0x7f8d0d0f19af in ???\\n#16  0x7f8d0eb7364f in ???\\n#17  0x405449 in ???\\n#18  0x4080c2 in ???\\n#19  0x7f8d0c840eeb in ???\\n#20  0x7f8d0c840fb4 in ???\\n#21  0x4050b0 in _start\\n\\tat ../sysdeps/x86_64/start.S:115\\n#22  0xffffffffffffffff in ???\\n\\nProgram received signal SIGBUS: Access to an undefined portion of a memory object.\\n\\nBacktrace for this error:\\n')]",
+              "objects": []
+            }
+          },
+          {
+            "source_id": "171145624615387237",
+            "epoch_utc": "2026-10-31T05:15:25.161Z",
+            "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2026-10-31T05%3A15%3A25.161&-ra=34.581494494348476&-dec=-5.24821850043305&-rs=10&-mime=votable&-output=all&-observer=X05&-filter=0&-from=RubinDistantWatch",
+            "result": {
+              "status": "no_catalog_match",
+              "objects": []
+            }
+          },
+          {
+            "source_id": "171198395163082771",
+            "epoch_utc": "2026-11-12T03:29:00.042Z",
+            "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2026-11-12T03%3A29%3A00.042&-ra=34.35323887416615&-dec=-5.315732159113954&-rs=10&-mime=votable&-output=all&-observer=X05&-filter=0&-from=RubinDistantWatch",
+            "result": {
+              "status": "no_catalog_match",
+              "objects": []
+            }
+          }
+        ],
+        "note": "Nearby catalog entries are not automated identity matches; no match does not prove novelty."
+      }
+    }
+  ],
+  "remaining_unchecked": 0
+}

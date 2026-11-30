@@ -12,3 +12,9 @@ Suggested commit title: `Record YYYY-MM-DD reports, findings and research object
 No automatic GitHub pushes or new scheduled tasks are installed by this archive. The nightly scientific jobs and explicit version-control publication are separate operations.
 
 Original reports retain original relative data paths. Their corresponding snapshots now live in `data/snapshots/`; use the import manifest to resolve moved evidence. Older reports may contain superseded conclusions or stale instructions. Current status pages and later journal entries explain the updates.
+
+## Installed timing as of November 30
+
+The 09:00 Eastern health check is separate from the 13:00 sequential science coordinator. Bright collection stays open until 13:00 for delayed packets from the target 17:00–09:00 observation window. A missing local night is awaiting data, not evidence of no observing or no objects. The general collector is unchanged. See [operations](OPERATIONS.md).
+
+The scheduler does not submit new bulk transfers or certify completeness. Record source manifests and import verification before making complete-night claims. Distinguish missing catalog data, failed service requests and successful no-match responses. During the CDS disruption, an empty Fink crossmatch cannot establish novelty. Catalog-health automation remains pending.

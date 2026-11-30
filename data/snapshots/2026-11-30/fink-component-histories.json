@@ -1,0 +1,74 @@
+[
+  {
+    "r:band": "i",
+    "r:dec": -5.3157321591,
+    "r:diaObjectId": 171198395163082771,
+    "r:diaSourceId": 171198395163082771,
+    "r:midpointMjdTai": 61356.1455676163,
+    "r:psfFlux": 2382.53,
+    "r:psfFluxErr": 204.49306,
+    "r:ra": 34.3532388742,
+    "r:scienceFlux": 2357.953,
+    "r:scienceFluxErr": 203.18254
+  },
+  {
+    "r:band": "i",
+    "r:dec": -5.3110690764,
+    "r:diaObjectId": 171193991451639891,
+    "r:diaSourceId": 171193991451639891,
+    "r:midpointMjdTai": 61355.1720432448,
+    "r:psfFlux": 2116.7437,
+    "r:psfFluxErr": 225.14322,
+    "r:ra": 34.3715459538,
+    "r:scienceFlux": 2397.7622,
+    "r:scienceFluxErr": 224.75433
+  },
+  {
+    "r:band": "i",
+    "r:dec": -5.2482185004,
+    "r:diaObjectId": 171145624615387237,
+    "r:diaSourceId": 171145624615387237,
+    "r:midpointMjdTai": 61344.2194694594,
+    "r:psfFlux": 1942.1891,
+    "r:psfFluxErr": 210.2518,
+    "r:ra": 34.5814944943,
+    "r:scienceFlux": 2124.4568,
+    "r:scienceFluxErr": 210.97005
+  },
+  {
+    "r:band": "i",
+    "r:dec": -5.2415089125,
+    "r:diaObjectId": 171141237266448394,
+    "r:diaSourceId": 171141237266448394,
+    "r:midpointMjdTai": 61343.2127292402,
+    "r:psfFlux": 2125.605,
+    "r:psfFluxErr": 247.05139,
+    "r:ra": 34.6009698172,
+    "r:scienceFlux": 2110.928,
+    "r:scienceFluxErr": 249.03494
+  },
+  {
+    "r:band": "i",
+    "r:dec": -5.2409628739,
+    "r:diaObjectId": 171141216008667210,
+    "r:diaSourceId": 171141216142884937,
+    "r:midpointMjdTai": 61343.1347128576,
+    "r:psfFlux": 2198.1147,
+    "r:psfFluxErr": 376.03857,
+    "r:ra": 34.6024345931,
+    "r:scienceFlux": 2251.583,
+    "r:scienceFluxErr": 381.70477
+  },
+  {
+    "r:band": "i",
+    "r:dec": -5.2409941487,
+    "r:diaObjectId": 171141216008667210,
+    "r:diaSourceId": 171141216008667210,
+    "r:midpointMjdTai": 61343.1344866343,
+    "r:psfFlux": 2835.1692,
+    "r:psfFluxErr": 363.96082,
+    "r:ra": 34.6025099454,
+    "r:scienceFlux": 2819.7864,
+    "r:scienceFluxErr": 367.91623
+  }
+]

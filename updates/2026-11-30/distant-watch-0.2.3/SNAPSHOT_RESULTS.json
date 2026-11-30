@@ -1,0 +1,268 @@
+{
+  "accepted_proposals": 0,
+  "statistics": [
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "u",
+      "input_points": 0,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 0,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "insufficient_points",
+      "independent_visits": 0,
+      "night_bins": 0,
+      "span_days": 0.0
+    },
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "g",
+      "input_points": 0,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 0,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "insufficient_points",
+      "independent_visits": 0,
+      "night_bins": 0,
+      "span_days": 0.0
+    },
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "r",
+      "input_points": 0,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 0,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "insufficient_points",
+      "independent_visits": 0,
+      "night_bins": 0,
+      "span_days": 0.0
+    },
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "i",
+      "input_points": 3584,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 11945,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "tested_no_proposals",
+      "independent_visits": 24,
+      "night_bins": 10,
+      "span_days": 16.047074824440642,
+      "used_points": 3584,
+      "rejections": {
+        "fewer_than_6_visits": 10478,
+        "fewer_than_4_nights": 1240,
+        "validation_incomplete": 1,
+        "duplicate_hypothesis": 138,
+        "fit_speed": 82,
+        "span_under_7_days": 6
+      },
+      "validation_incomplete": [
+        {
+          "classification": "VALIDATION INCOMPLETE \u2014 NOT A DISCOVERY",
+          "trial_radius_au": 50,
+          "band": "i",
+          "source_ids": [
+            "171141216008667210",
+            "171141216142884937",
+            "171141237266448394",
+            "171145624615387237",
+            "171193991451639891",
+            "171198395163082771"
+          ],
+          "object_ids": [
+            "171141216008667210",
+            "171141237266448394",
+            "171145624615387237",
+            "171193991451639891",
+            "171198395163082771"
+          ],
+          "independent_visits": 6,
+          "night_bins": 4,
+          "span_days": 13.011080981967098,
+          "reduced_chi2": 1.615780632028835,
+          "partial_max_heldout_residual_arcsec": 0.6916866949862426,
+          "partial_heldout_exceeds_limit": false,
+          "validation_failure": [
+            {
+              "withheld_night_bin": 61342,
+              "training_visits": 3,
+              "training_span_days": 11.926098156858643,
+              "reason": "fewer_than_4_training_visits"
+            }
+          ],
+          "completed_heldout_checks": [
+            {
+              "withheld_night_bin": 61343,
+              "training_visits": 5,
+              "max_residual_arcsec": 0.6829307651792537
+            },
+            {
+              "withheld_night_bin": 61354,
+              "training_visits": 5,
+              "max_residual_arcsec": 0.5591433445658633
+            },
+            {
+              "withheld_night_bin": 61355,
+              "training_visits": 5,
+              "max_residual_arcsec": 0.6916866949862426
+            }
+          ],
+          "observations": [
+            {
+              "source_id": "171141216008667210",
+              "utc": "2026-10-30T03:13:02.645Z",
+              "ra": 34.602509945350086,
+              "dec": -5.240994148663861,
+              "visit": "2026102900239"
+            },
+            {
+              "source_id": "171141216142884937",
+              "utc": "2026-10-30T03:13:22.191Z",
+              "ra": 34.60243459307414,
+              "dec": -5.240962873929875,
+              "visit": "2026102900240"
+            },
+            {
+              "source_id": "171141237266448394",
+              "utc": "2026-10-30T05:05:42.806Z",
+              "ra": 34.60096981716644,
+              "dec": -5.241508912464377,
+              "visit": "2026102900397"
+            },
+            {
+              "source_id": "171145624615387237",
+              "utc": "2026-10-31T05:15:25.161Z",
+              "ra": 34.581494494348476,
+              "dec": -5.24821850043305,
+              "visit": "2026103000318"
+            },
+            {
+              "source_id": "171193991451639891",
+              "utc": "2026-11-11T04:07:07.536Z",
+              "ra": 34.37154595380357,
+              "dec": -5.311069076436367,
+              "visit": "2026111000231"
+            },
+            {
+              "source_id": "171198395163082771",
+              "utc": "2026-11-12T03:29:00.042Z",
+              "ra": 34.35323887416615,
+              "dec": -5.315732159113954,
+              "visit": "2026111100273"
+            }
+          ]
+        }
+      ],
+      "validation_incomplete_count": 1,
+      "time_compatible_pairs": 5038493,
+      "minimum_motion_excess_arcsec": -249.41651382290095,
+      "accepted_seed_hypotheses": 0
+    },
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "z",
+      "input_points": 1349,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 1806,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "tested_no_proposals",
+      "independent_visits": 13,
+      "night_bins": 5,
+      "span_days": 13.947557613370009,
+      "used_points": 1349,
+      "rejections": {
+        "fewer_than_6_visits": 1806
+      },
+      "validation_incomplete": [],
+      "validation_incomplete_count": 0,
+      "time_compatible_pairs": 679714,
+      "minimum_motion_excess_arcsec": -221.64781167821602,
+      "accepted_seed_hypotheses": 0
+    },
+    {
+      "field": "Pots smoke field near the 2015 XX21 control",
+      "band": "y",
+      "input_points": 0,
+      "point_limit_hit": false,
+      "seed_limit_hit": false,
+      "tested_pairs": 0,
+      "trial_radii_au": [
+        50,
+        80,
+        120,
+        200,
+        300,
+        400,
+        600,
+        900,
+        1500,
+        2500
+      ],
+      "status": "insufficient_points",
+      "independent_visits": 0,
+      "night_bins": 0,
+      "span_days": 0.0
+    }
+  ]
+}

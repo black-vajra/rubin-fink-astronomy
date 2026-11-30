@@ -1,8 +1,10 @@
 # Current research objectives
 
-Last assessed November 20, 2026. Later dated evidence supersedes earlier interpretations; preserve earlier entries rather than rewriting them.
+Last assessed November 30, 2026. Later dated evidence supersedes earlier interpretations; preserve earlier entries rather than rewriting them.
 
 Moving-object daily work is now restricted to **2001 QY297**, **2014 WV203**, **2013 CR7**, and **2026 ED138**. QY297 is the primary research target; WV203 and CR7 are validation controls; ED138 now has public MPC astrometry and an initial historical benchmark (November 21). Do not expand moving-object scans beyond this list without a new scope decision. The separate extragalactic project retains its own scope.
+
+November 30 operating priorities: verify the installed 13:00 Eastern reporting pipeline and fresh-night receipt, automate appropriate bulk acquisition with provenance, and distinguish unavailable catalog enrichment from a successful no-match. The unassociated six-visit pilot item is retained for diagnostic image/catalog review; it does not expand the primary named research target list or supersede the earlier physical-orbit work. See [today's results](../reports/2026/11/30/research-results.md).
 
 See the [physical orbit benchmark](../reports/2026/11/20/physical-orbit-watchlist/report.md). A pre-November-12 Sun-only fit predicts QY297 within about 0.65 arcsec and CR7 within about 0.054 arcsec, while WV203's two-date training solution fails later tests. Improve dynamics/ambiguity handling and withhold additional epochs within this same list. Published QY297 binary mass is an external reference, not a new measurement.
 

@@ -1,3 +1,32 @@
+# Status · November 30, 2026
+
+[Today's journal](../journal/2026/11/2026-11-30-rubin-journal.md) and [research results](../reports/2026/11/30/research-results.md) supersede older operating-state statements below. No new discovery, measured unknown orbit, Planet Nine identification or mass measurement is established.
+
+## Confirmed today
+
+- Post-repair alert receipt is demonstrated through November 28 02:42:21.743 UTC. The supplied live database has 6,846 measurements, including 267 on November 27–28 UTC; these are not complete-night counts.
+- Distant-watch 0.2.3 is installed on Pots. It corrects the angular-error floor, records rejection stages and input provenance, and separates incomplete validation from accepted proposals.
+- The historical field selection contains 10,549 measurements and 4,933 eligible inputs. A run using all eligible data and non-truncating seed budgets produced zero accepted proposals after 13,751 seed/radius tests. One six-visit association remains validation-incomplete and catalog-unresolved. It is a diagnostic review item, not an adopted primary target.
+- The report schedule is installed and its timers were confirmed in user output: 09:00 Eastern health check, 13:00 sequential science, bright collection 17:00–13:00. General collection is unchanged. The first scheduled 13:00 science result has not yet been reviewed.
+- SkyBoT checks are intermittently failing remotely. Precise JPL identification requests failed; a coarse first pass does not establish identification. Fink's five component histories return the same six detections. Catalog absence is not demonstrated.
+- CDS disruption affects Fink crossmatching; affected missing labels and selections require availability context. No connection between that incident and the separate SkyBoT/JPL errors is established.
+
+## Next gates
+
+1. Inspect the first 13:00 report and actual new-night input; distinguish sampled local receipt from verified bulk acquisition. Automated nightly bulk-transfer submission and explicit catalog-service health monitoring are not yet installed.
+2. Inspect the six science/template/difference cutout sets and catalog context for the incomplete-validation diagnostic item. A physical orbit and independent follow-up are pending.
+3. Continue the named primary moving-object campaign (QY297, WV203, CR7, ED138), earlier Sun-only physical-fit benchmarks, usable-footprint controls and uncertainty/false-association tests.
+4. Resume same-filter extragalactic histories and reference/image interpretation. A fresh four-object API refresh today timed out; no unchanged-history conclusion follows from that failure.
+5. Preserve IRAS–AKARI monitoring without unsupported identification or mass claims.
+
+Earlier imported code under `src/` is retained as checksummed historical evidence. Current delivered sources are under [November 30 updates](../updates/2026-11-30/README.md). The [Pots deployment record](../reports/2026/11/30/host-validation.md) distinguishes terminal-confirmed installation from files not remotely captured. [Evidence inventory](../data/manifests/2026-11-30-research.json).
+
+---
+
+## Earlier dated status records
+
+The material below is preserved history. Its statements about outage, schedules and pending work may have been superseded by later dated entries.
+
 # Status · November 21, 2026
 
 [Current review](../reports/2026/11/21/overnight-review.md): scheduled overnight reports completed; fresh public watchlist histories remain unchanged and statistics still end November 15. ED138 public MPC data are now acquired and a new historical prediction benchmark completed. PGC image-fit sensitivity was explored without a flare claim. [Journal](../journal/2026/11/2026-11-21-rubin-journal.md).

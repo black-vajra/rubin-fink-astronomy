@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/New_York",
+  "files": [
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/README.md",
+      "sha256": "3232db939639a4cafd2966fc063e89d285d87c76800be118e8a664f39ad80005",
+      "size_bytes": 2431,
+      "origin": "rubin-repair/README.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/check-update.py",
+      "sha256": "eafa8270e719bd33afcbe1bd4cfa38757e2111669f05d1847e429e69c8c2472a",
+      "size_bytes": 2298,
+      "origin": "rubin-repair/check-update.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/install.sh",
+      "sha256": "bc7f7696d78762704d0e43c4e5dd07ad09da4b577d0404b1f97cd85a1fe511a4",
+      "size_bytes": 3371,
+      "origin": "rubin-repair/install.sh",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/integration-check.py",
+      "sha256": "0a39198073a892b3ab684a77d03bf1e48412306eddf625eb47e1f6b7081c688e",
+      "size_bytes": 2732,
+      "origin": "rubin-repair/integration-check.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/original.sha256",
+      "sha256": "aab244adc5317b97579d43616d4cf855ac26ef02d710eff5239b0cb87748a396",
+      "size_bytes": 96,
+      "origin": "rubin-repair/original.sha256",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.1/rubin-distant-watch.py",
+      "sha256": "55ba3bdac83a0f25b7763638150d58a240b46d025a6982a74fde8af32324ca63",
+      "size_bytes": 40134,
+      "origin": "rubin-repair/rubin-distant-watch.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/AUDIT.md",
+      "sha256": "ff1447c1be8f8a256484d8bcb8173fb53902a1fb191de98a2a55ad4db6c33b43",
+      "size_bytes": 3984,
+      "origin": "rubin-repair-0.2.2/AUDIT.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/README.md",
+      "sha256": "270b48defb906ed95b7fc6c6558bae6f8daf7fd40d878e6af7fdda94c0b15edc",
+      "size_bytes": 1732,
+      "origin": "rubin-repair-0.2.2/README.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/check-update.py",
+      "sha256": "eafa8270e719bd33afcbe1bd4cfa38757e2111669f05d1847e429e69c8c2472a",
+      "size_bytes": 2298,
+      "origin": "rubin-repair-0.2.2/check-update.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/install.sh",
+      "sha256": "a75c2a5fb616249663dde1ad92a1092283ee8b167e6ae5141223539536fb554c",
+      "size_bytes": 3371,
+      "origin": "rubin-repair-0.2.2/install.sh",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/integration-check.py",
+      "sha256": "0fa7e439e613a58246bc2f5e5b08f6bdfe9a3f293a98bee959b5a814fc61fa14",
+      "size_bytes": 2732,
+      "origin": "rubin-repair-0.2.2/integration-check.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/original.sha256",
+      "sha256": "f144ce686ffcfdd5acd23491ce03ee14399222d7047ab2f95715d584cefa6d3f",
+      "size_bytes": 65,
+      "origin": "rubin-repair-0.2.2/original.sha256",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/prepare-archive.py",
+      "sha256": "091fd808b5a19ba76d1c1a8080c47e38a4cba204db2662e785c8020fd43f6f12",
+      "size_bytes": 6490,
+      "origin": "rubin-repair-0.2.2/prepare-archive.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.2/rubin-distant-watch.py",
+      "sha256": "baffc0c5036540f6a2ea22303c1b39d3716082273c81772c5726b6ca6090f767",
+      "size_bytes": 41070,
+      "origin": "rubin-repair-0.2.2/rubin-distant-watch.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/AUDIT.md",
+      "sha256": "6b0ef3a95e080335c5a9ac48f6dade839ddf524ec27a95dd96931918b3e13337",
+      "size_bytes": 4936,
+      "origin": "rubin-repair-0.2.3/AUDIT.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/README.md",
+      "sha256": "94a8c346d77e32ba4f2c62ec772a73a773388064abe5ded4635d8060b947046d",
+      "size_bytes": 1684,
+      "origin": "rubin-repair-0.2.3/README.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/SNAPSHOT_RESULTS.json",
+      "sha256": "915066af8caa7de84b89d94e8fe70efdff7d4bff48a72e3405a54ac4e0d3343f",
+      "size_bytes": 6999,
+      "origin": "rubin-repair-0.2.3/SNAPSHOT_RESULTS.json",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/check-review-catalog.py",
+      "sha256": "775d4616dbd763b28555d9e514d8cc90ff63f0c14e36bfd47aae9f3f5993384a",
+      "size_bytes": 2854,
+      "origin": "rubin-repair-0.2.3/check-review-catalog.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/check-update.py",
+      "sha256": "eafa8270e719bd33afcbe1bd4cfa38757e2111669f05d1847e429e69c8c2472a",
+      "size_bytes": 2298,
+      "origin": "rubin-repair-0.2.3/check-update.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/install.sh",
+      "sha256": "bc12dd3c3b4f76fb7f173049b03af903e2bdc0cf5d777787b26be8f2fc59a446",
+      "size_bytes": 3371,
+      "origin": "rubin-repair-0.2.3/install.sh",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/integration-check.py",
+      "sha256": "37d2b95cbec17152fd1ec41e98e95790fbec5ca43fdad58ee7321dd4c8469426",
+      "size_bytes": 3551,
+      "origin": "rubin-repair-0.2.3/integration-check.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/original.sha256",
+      "sha256": "48082e58b8a8d86b459c2161c530a76005d6e501c911fd7ed2036b0f0f928bbf",
+      "size_bytes": 65,
+      "origin": "rubin-repair-0.2.3/original.sha256",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/rubin-distant-watch.py",
+      "sha256": "4459654f50d6462f4dfea439d365182dde574dc55395d6024d61e1fffc978705",
+      "size_bytes": 45546,
+      "origin": "rubin-repair-0.2.3/rubin-distant-watch.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/distant-watch-0.2.3/run-validation.sh",
+      "sha256": "b297c9ebac165428ddf7e71e363abf08d678eb9d19c8b02929a6687a82d5df0f",
+      "size_bytes": 686,
+      "origin": "rubin-repair-0.2.3/run-validation.sh",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/report-schedule/README.md",
+      "sha256": "30e76cde50d3072594dc216155569b4e50ade09c22ddc0c7a688da74db756233",
+      "size_bytes": 4454,
+      "origin": "rubin-report-schedule/README.md",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/report-schedule/install.py",
+      "sha256": "b692d271c4492cc3a3b715dc9a21d41e84ef6ca5f65e90c75b144bffd46ce74f",
+      "size_bytes": 7218,
+      "origin": "rubin-report-schedule/install.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/report-schedule/install.sh",
+      "sha256": "c3786ca358cc48e892dd2e5019bb5c937f590abf35d5ab12c94779a5d77ee7d4",
+      "size_bytes": 168,
+      "origin": "rubin-report-schedule/install.sh",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/report-schedule/report-schedule.py",
+      "sha256": "0e852826d9c3ed5d0bfb6a993e4b80f98a31830b002a937b92e387cef0f95edd",
+      "size_bytes": 13748,
+      "origin": "rubin-report-schedule/report-schedule.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "updates/2026-11-30/report-schedule/test-schedule.py",
+      "sha256": "54f99e86794c1cacf646c462c7158802db623060fcb4a43cf618c253b86fb99b",
+      "size_bytes": 8403,
+      "origin": "rubin-report-schedule/test-schedule.py",
+      "description": "Reviewed update package source; host installation confirmed in user terminal output."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/live-pilot.sqlite3",
+      "sha256": "4d21701e1c58769be324eef8c541586bb79ad31c312700c6c8a02ebe1e5783ce",
+      "size_bytes": 5214208,
+      "origin": "upload/rubin-audit-20261130T161339Z.sqlite3",
+      "description": "User-created consistent live-pilot SQLite backup, read-only input."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/archive-validation.sqlite3",
+      "sha256": "be6e4bc085120400be5ed36f555db5582cf0f160d41f7d24cdc2bb5bd838a134",
+      "size_bytes": 7929856,
+      "origin": "upload/rubin-archive-audit-20261130T163554Z.sqlite3",
+      "description": "User-created consistent archive-selection SQLite backup, read-only input."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/skybot-user-review.json",
+      "sha256": "afbad6eb6d1c6bf19238bc840ee89857a6847549263d479057a08bdd4e723c2a",
+      "size_bytes": 7469,
+      "origin": "upload/catalog-review.json",
+      "description": "User-supplied three-epoch catalog query results; includes service failure."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/skybot-recheck.json",
+      "sha256": "cd170b625cb338c94c845fc1235ffb3ed05fff92d1199b47dd12c10cdac189c1",
+      "size_bytes": 4737,
+      "origin": "skybot-recheck-internal.json",
+      "description": "Independent repeat requests to the same authorized SkyBoT endpoints."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/jpl-ident-review.json",
+      "sha256": "e65dfd1804daacccaf86a7f373cd37e17ead55268943a5c2643243507b3ec35e",
+      "size_bytes": 1390426,
+      "origin": "jpl-ident-review.json",
+      "description": "Authorized NASA/JPL requests: precise-query failures and coarse first-pass response; no identification."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/fink-component-histories.json",
+      "sha256": "42fb45e2c72e76635a7ebc46c73cd3325960d3c2ddbb45f0f853cfba87dfe1c0",
+      "size_bytes": 1987,
+      "origin": "fink-review-histories.json",
+      "description": "Fresh Fink API response for five component IDs: same six detections."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/source-captures/rw_core.py",
+      "sha256": "2b63edbb44a58a8791722d97ef119332f247dcedf34296b9d5e7584c7eb640ca",
+      "size_bytes": 34145,
+      "origin": "upload/rw_core.py",
+      "description": "User-supplied shared analysis helper; original capture preserved."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/source-captures/live_avro.py",
+      "sha256": "3a46fa1155535eef814d83f92da61bb6174c80c7a80383d5c9c308dbee84d696",
+      "size_bytes": 3086,
+      "origin": "upload/live_avro.py",
+      "description": "User-supplied importer helper; original capture preserved."
+    },
+    {
+      "path": "data/snapshots/2026-11-30/source-captures/rubin-distant-watch-0.2.0.py",
+      "sha256": "71c527d1cb4e07e821d2660f55763e5fdb00efc0e62a31d07ab883640de46b4b",
+      "size_bytes": 36425,
+      "origin": "upload/rubin-distant-watch.py",
+      "description": "User-supplied pre-repair distant-watch source."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/bright-report.html",
+      "sha256": "7e215d6598fd6c09a8993ba6dcfd710bcee63dfac5e912d73c0d8250df06fe13",
+      "size_bytes": 12913,
+      "origin": "upload/latest.html",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/morning-research-report.html",
+      "sha256": "7aa33c6ca00e8339241a5c0328af663db1f1a17a7f53c07675fcd9dccc2370d5",
+      "size_bytes": 4932,
+      "origin": "upload/latest(1).html",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/distant-latest-link.html",
+      "sha256": "6891b3e8bd07579394cfb03a5410ba7334e8eab5c4e02a01d0dd43a25cf3978d",
+      "size_bytes": 111,
+      "origin": "upload/latest(2).html",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/supplied-distant-report-Nov14.html",
+      "sha256": "f749b0360ce359d44d9d41f9867d137297ae464a62ba30e54cb8499d13cff929",
+      "size_bytes": 3674,
+      "origin": "upload/index.html",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/supplied-distant-report-Nov14.json",
+      "sha256": "f41429e662652a27263d5645d7a38fdc1aab99de6508aad708331436632f2818",
+      "size_bytes": 11649,
+      "origin": "upload/report.json",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    },
+    {
+      "path": "reports/2026/11/30/supplied/archive-validation-capped-0.2.2.html",
+      "sha256": "843cc55a0c0747b406777c5d688254196c74ecea4e1392f2045103047b507516",
+      "size_bytes": 6653,
+      "origin": "upload/index(1).html",
+      "description": "Original supplied report. Internal generation/observation dates, rather than upload date, establish freshness."
+    }
+  ],
+  "credentials_archived": false
+}

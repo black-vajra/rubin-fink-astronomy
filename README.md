@@ -29,6 +29,11 @@ No unknown-body discovery, Planet Nine identification or mass measurement has be
 
 ## Latest reports
 
+- [November 30 research results and unresolved six-visit association](reports/2026/11/30/research-results.md)
+- [November 30 Pots installations and schedule verification](reports/2026/11/30/host-validation.md)
+- [November 30 journal](journal/2026/11/2026-11-30-rubin-journal.md)
+- [November 30 reviewed update sources](updates/2026-11-30/README.md)
+
 - [November 21 overnight review](reports/2026/11/21/overnight-review.md)
 - [November 21 extragalactic report](reports/2026/11/21/2026-11-21-extragalactic-report.md)
 - [November 21 moving-object report](reports/2026/11/21/2026-11-21-moving-object-report.md)
