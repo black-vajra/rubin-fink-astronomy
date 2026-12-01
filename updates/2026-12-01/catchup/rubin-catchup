@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec "$HOME/rubin-live/venv/bin/python" "$HOME/rubin-live/operations/rubin-catchup.py" "$@"

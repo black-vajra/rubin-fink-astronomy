@@ -1,3 +1,25 @@
+# Status · December 1, 2026
+
+[Today's journal](../journal/2026/12/2026-12-01-rubin-journal.md), [results](../reports/2026/12/01/research-results.md), and [supplied host evidence](../reports/2026/12/01/host-validation.md) supersede earlier operating-state statements. No unknown-body discovery, measured unknown orbit or radio identification is established.
+
+- After afternoon time away from Pots, archive catch-up returned 14,362 unique detections in 149 readable Avro files. Band counts exactly match the earlier supplied December 1 Fink statistics; complete-night transfer reconciliation remains unverified.
+- The installed cumulative coordinator automatically indexes successful local receipts/live/historical inputs and regenerates separate science reports. First supplied run: 13,064 files, 310,957 unique source IDs, 46 quarantined tied conflicts, no ingestion errors or pending files. Data/versions persist; analysis uses 90 observed days and unchanged motion validation gates.
+- Distant pilot: 3,901 eligible i points across 25 visits/11 nights/31.98 days, and 1,348 z points across 14 visits/6 nights/29.92 days. All points were used. The i-band seed cap was reached. No accepted proposals; the same prior six-ID association remains validation-incomplete.
+- Extragalactic triage: 257,868 quality-screened detections, 2,157 scored object/filter groups, 477 passing groups/429 unclassified source IDs. Three watchlist histories match retained November 20 rows; science-image-high has five added observations and no older revisions/removals.
+- User priority: optical/radio follow-up of g-band source 171193975370678326 from Pavilion, mean RA 10.017381, Dec -43.807847 degrees. No radio query or counterpart was established. [Handoff](../reports/2026/12/01/radio-handoff.md).
+
+## Next gates
+
+1. Original source errors, flags, catalog identity and science/reference/difference images for the priority optical candidate; survey-specific radio coverage/matching on Pavilion.
+2. Fill recent observation-date gaps using the backfill planner. New Fink portal job submission remains manual; local cumulative processing after downloaded receipt is automatic. Do not equate topic retention with science-history retention or date requests with observing completeness.
+3. Assess i-band computation limits without relaxing scientific acceptance. More independent epochs, catalog context and image review remain necessary for the old six-detection diagnostic item.
+4. Continue PGC image/reference diagnostics and the unchanged four-named-object physical-orbit campaign.
+5. Capture current installed sources/units and preserve the original raw data and live cumulative database durably. The uploaded review is not a full host/data backup.
+
+The December 1 13:00 scheduled report was not separately reviewed. The new cumulative dashboard is a distinct confirmed run. Delivered code: [December 1 updates](../updates/2026-12-01/README.md); evidence checksums: [manifest](../data/manifests/2026-12-01-research.json).
+
+---
+
 # Status · November 30, 2026
 
 [Today's journal](../journal/2026/11/2026-11-30-rubin-journal.md) and [research results](../reports/2026/11/30/research-results.md) supersede older operating-state statements below. No new discovery, measured unknown orbit, Planet Nine identification or mass measurement is established.

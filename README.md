@@ -8,8 +8,9 @@ Start with [current objectives](docs/OBJECTIVES.md), [current status and limitat
 
 | Stream | Work demonstrated | Next gate |
 |---|---|---|
-| Extragalactic | Same-band science/difference comparisons for four watchlist objects; PGC template-flux review | Review images, references, seeing and calibration before claiming a flare |
-| Moving objects | Four labeled held-out detections recovered with independent JPL predictions | Fit physical orbits from training observations, validate holdouts and usable-footprint controls |
+| Extragalactic | Cumulative quality-filtered triage and four refreshed watchlist histories; PGC template-flux review retained | Source-level errors, image/catalog review and the priority Pavilion radio handoff |
+| Named moving objects | Earlier JPL recovery and physical-fit benchmarks for QY297/WV203/CR7/ED138 | Continue uncertainty, dynamics and usable-footprint controls |
+| Distant-field pilot | Cumulative month-long field inputs; zero accepted linkages and the same validation-incomplete diagnostic association | Resolve i-band seed exhaustion and missing independent validation epochs |
 
 No unknown-body discovery, Planet Nine identification or mass measurement has been established.
 
@@ -17,8 +18,8 @@ No unknown-body discovery, Planet Nine identification or mass measurement has be
 
 | Directory | Purpose |
 |---|---|
-| `journal/2026/11/` | Original dated journal entries, including same-day suffixes |
-| `reports/2026/11/` | Dated reports, including source reports supplied from Pots |
+| `journal/2026/` | Dated journal entries, including same-day suffixes |
+| `reports/2026/` | Dated reports, including source reports supplied from Pots |
 | `evaluations/` | Retained implementation verification logs |
 | `src/` | Collected analysis/collector implementations; installation details vary |
 | `data/snapshots/` | Public responses, monthly Parquet products and consistent pilot SQLite backups |
@@ -28,6 +29,13 @@ No unknown-body discovery, Planet Nine identification or mass measurement has be
 | `tools/` | Repository validation, local host capture and GitHub publication |
 
 ## Latest reports
+
+- [December 1 cumulative results](reports/2026/12/01/research-results.md)
+- [December 1 self-contained review and plots](reports/2026/12/01/review.html)
+- [December 1 journal](journal/2026/12/2026-12-01-rubin-journal.md)
+- [December 1 Pots installation evidence](reports/2026/12/01/host-validation.md)
+- [Priority optical/radio handoff for Pavilion](reports/2026/12/01/radio-handoff.md)
+- [Catch-up and cumulative coordinator sources](updates/2026-12-01/README.md)
 
 - [November 30 research results and unresolved six-visit association](reports/2026/11/30/research-results.md)
 - [November 30 Pots installations and schedule verification](reports/2026/11/30/host-validation.md)

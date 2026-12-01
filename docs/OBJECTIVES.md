@@ -1,6 +1,12 @@
 # Current research objectives
 
-Last assessed November 30, 2026. Later dated evidence supersedes earlier interpretations; preserve earlier entries rather than rewriting them.
+Last assessed December 1, 2026. Later dated evidence supersedes earlier interpretations; preserve earlier entries rather than rewriting them.
+
+December 1 operational progress: on-demand Fink archive retrieval and automatic cumulative local ingestion/reporting have run on Pots. [Current results](../reports/2026/12/01/research-results.md). New portal job submission remains manual and acquisition completeness remains unverified. Local data are retained and a 90-observed-day analysis window supports the unchanged minimum seven-day motion baseline.
+
+The user elevated **171193975370678326 (g)** as the priority extragalactic optical/radio follow-up for Pavilion. Check original quality/error data, identity and images, then radio coverage/counterparts with recorded uncertainty, separation, resolution, frequency, epoch and sensitivity. No radio association is established. [Handoff](../reports/2026/12/01/radio-handoff.md). This is an extragalactic follow-up scope decision; the named moving-object campaign below is unchanged.
+
+The old six-ID pilot association is unchanged and validation-incomplete. The cumulative i run hit its seed budget; that computational limit is separate from the association's missing independent validation visits. PGC image/reference interpretation remains unresolved. The 429-source variability screen is an unclassified review list, not a discovery count.
 
 Moving-object daily work is now restricted to **2001 QY297**, **2014 WV203**, **2013 CR7**, and **2026 ED138**. QY297 is the primary research target; WV203 and CR7 are validation controls; ED138 now has public MPC astrometry and an initial historical benchmark (November 21). Do not expand moving-object scans beyond this list without a new scope decision. The separate extragalactic project retains its own scope.
 

@@ -1,0 +1,13 @@
+Read 78,547/257,868 rows; grouped 10,000 objects
+Read 93,837/257,868 rows; grouped 20,000 objects
+Read 113,714/257,868 rows; grouped 30,000 objects
+Read 128,735/257,868 rows; grouped 40,000 objects
+Read 143,524/257,868 rows; grouped 50,000 objects
+Read 167,927/257,868 rows; grouped 60,000 objects
+Read 186,339/257,868 rows; grouped 70,000 objects
+Read 197,734/257,868 rows; grouped 80,000 objects
+Read 208,417/257,868 rows; grouped 90,000 objects
+Read 219,442/257,868 rows; grouped 100,000 objects
+Read 229,813/257,868 rows; grouped 110,000 objects
+Read 245,816/257,868 rows; grouped 120,000 objects
+REPORT: /home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/extragalactic/report.html

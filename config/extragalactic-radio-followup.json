@@ -1,0 +1,44 @@
+{
+  "recorded_date": "2026-12-01",
+  "scope": "Extragalactic follow-up; no expansion of the named moving-object campaign.",
+  "target": {
+    "object_id": "171193975370678326",
+    "priority": "Optical/radio cross-survey test case requested by user",
+    "status": "Unclassified optical variability candidate; no radio association established",
+    "ra_deg": 10.017381127789125,
+    "dec_deg": -43.807846879181966,
+    "position_summary": "Mean position from local indexed detections, not an epoch-specific motion solution; verify coordinate frame/uncertainties before precision crossmatching.",
+    "band": "g",
+    "nightly": [
+      {
+        "utc_date": "2026-11-13",
+        "visits": 1,
+        "science": 11157.41796875,
+        "difference": 3644.811279296875
+      },
+      {
+        "utc_date": "2026-11-15",
+        "visits": 1,
+        "science": 23612.353515625,
+        "difference": 6399.353515625
+      },
+      {
+        "utc_date": "2026-12-01",
+        "visits": 1,
+        "science": 30308.3125,
+        "difference": 22403.251953125
+      }
+    ],
+    "source_ids": [
+      "171202779918368803",
+      "171211594976460816",
+      "171281928917876806"
+    ],
+    "next_steps": [
+      "Check original photometric errors and source flags",
+      "Inspect science/reference/difference cutouts",
+      "Check catalog identity and blending",
+      "Query available radio survey coverage and positional counterparts from Pavilion, retaining separation, frequency, resolution, sensitivity and observation epoch"
+    ]
+  }
+}

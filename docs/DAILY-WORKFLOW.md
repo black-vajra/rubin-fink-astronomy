@@ -1,5 +1,7 @@
 # Daily research record
 
+Current December 1 additions: the installed cumulative user timer imports newly received local data automatically. Review `~/rubin-live/cumulative/latest.html` and export with `~/rubin-live/operations/rubin-cumulative --export-review`. The catch-up portal request is still manual; preserve the submitted configuration, actual topic, final job count/status where available and verification receipt. The cumulative store retains older observations and reuses a 90-observed-day window, rather than resetting science to one topic/night. Keep data freshness, completeness, computation-budget exhaustion and scientific validation separate. See [December 1 operations](OPERATIONS.md) and [host evidence](../reports/2026/12/01/host-validation.md).
+
 1. Verify job completion and observation freshness separately. Record observing epochs, API query time, generation time, host, source selection and errors.
 2. Save new reports under `reports/YYYY/MM/DD/`. Preserve supplied originals and identify fresh computations versus carried-forward results.
 3. Save query responses in a dated `data/snapshots/YYYY-MM-DD/` directory. Keep large raw packets outside Git history, with a committed inventory and a verified durable archive.

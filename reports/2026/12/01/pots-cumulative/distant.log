@@ -1,0 +1,7 @@
+[2026-12-01T22:58:57+00:00] Imported 0 existing record versions into analysis; originals preserved.
+[2026-12-01T22:58:57+00:00] RUBIN DISTANT WATCH 0.2.3 | /home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/distant
+[2026-12-01T22:58:57+00:00] Selected sky patches; unknown-body hypotheses only. No inferred planet masses.
+[2026-12-01T22:58:58+00:00] AVRO IMPORT: 11231 packets | 1470 known Solar System | 9761 without a Solar System match | 11231 inserted | 0 updated | 0 unchanged
+[2026-12-01T22:59:03+00:00] DISTANT WATCH: 11231 stored | 5249 eligible | 0 unverified linkage proposals
+[2026-12-01T22:59:03+00:00] Evidence updates: 0
+[2026-12-01T22:59:03+00:00] REPORT: /home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/distant/reports/20261201T225903130905Z/index.html

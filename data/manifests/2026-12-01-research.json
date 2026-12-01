@@ -1,0 +1,295 @@
+{
+  "date_America_New_York": "2026-12-01",
+  "source_archives": [
+    {
+      "uploaded_name": "rubin-catchup-analysis-2026-12-01.tar.gz",
+      "sha256": "eb48963863c77905127889185dccff8af94748da75b4b6ec336316b8678b314f",
+      "bytes": 13572,
+      "extracted_to": "reports/2026/12/01/pots-catchup"
+    },
+    {
+      "uploaded_name": "rubin-cumulative-review-20261201T225751023084Z.tar.gz",
+      "sha256": "0d794f3b3dafb20c23b059f2b23c844fe4f401d53d8ce284eaba463b77c25655",
+      "bytes": 622316,
+      "extracted_to": "reports/2026/12/01/pots-cumulative"
+    }
+  ],
+  "raw_Avro_and_live_databases": "Remain on Pots; not included in this checkout",
+  "files": [
+    {
+      "path": "updates/2026-12-01/README.md",
+      "bytes": 1167,
+      "sha256": "01467264457f8b537d1a9fcc1b6e46e30cd191fc8d7095dbd62188ff1b220a1b"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/README.md",
+      "bytes": 6459,
+      "sha256": "bcd3f57fb7754a1e0f6ac68cbb1dbaf3dfb3927480048f5d401617865244755b"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/VALIDATION.md",
+      "bytes": 1061,
+      "sha256": "46476437a03f20f17460ab5ed04d3631130f5272da51c54be8e8b22f96b8cd23"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/install.sh",
+      "bytes": 858,
+      "sha256": "fd5f11991b9ddf0cf7f17c2e9662022bd3ab39da7a19f0382d115efcb97fb937"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/rubin-catchup",
+      "bytes": 130,
+      "sha256": "ce1a252542b403ef4fdb0fdfda250b6efc34bf50249d3d29c2aba77a5bcf306c"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/rubin-catchup.py",
+      "bytes": 17908,
+      "sha256": "0afc6358282aed2cb440fc9c99fd108cc17416d19ac5147e4657d53671fa95e5"
+    },
+    {
+      "path": "updates/2026-12-01/catchup/test-catchup.py",
+      "bytes": 9309,
+      "sha256": "9416dc62c875464559057c914af7ad0265fa3ca40ed8ee323278017927914de1"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/README.md",
+      "bytes": 10845,
+      "sha256": "7c4557bb75f1afd3d6e923e30a4bd4c7b5a19018895c0134145c7d97172677cc"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/SHA256SUMS",
+      "bytes": 733,
+      "sha256": "6ea3c850a47afce1622d4450a2982d4e382670d7e6c95286c7afc0b74ea2313a"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/VALIDATION.md",
+      "bytes": 1424,
+      "sha256": "b7593f021a17d86ceb3e4755743dce2b78d657ecd8716cac8317c48ee7668373"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/cumulative.py",
+      "bytes": 33729,
+      "sha256": "d9e777ed53719ec2c79deb7d9f283dd5076f814769ef1bf540af0934c9ba9f96"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/extragalactic_scan.py",
+      "bytes": 11168,
+      "sha256": "18429c893997a65d180189a14bb3a93205d7ec11038609eaeeed28444feae7c0"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/install.py",
+      "bytes": 4810,
+      "sha256": "6f851248286c3d8e683fd5c180e803c716e03bfca0240d87dbf127c51d75b6f0"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/install.sh",
+      "bytes": 163,
+      "sha256": "1c9ca7f060c7a4def0f33245b8574e3fd8bda4333eb0d59f3c5c24a452b84e11"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/integration-check.py",
+      "bytes": 2804,
+      "sha256": "f4ca3134d3eb9d0cc88c9d7976794f0241a671877ab8f9aa7b53bc2d0b4bbb4c"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/rubin-cumulative",
+      "bytes": 138,
+      "sha256": "7642146de01ec5e9b5692ecd1e19de270180c21dff5048e6d57044e6231caad5"
+    },
+    {
+      "path": "updates/2026-12-01/cumulative/test-cumulative.py",
+      "bytes": 10580,
+      "sha256": "b3822d445dfad2e45565612452cdcf4b313ba1e8841fe4eebfe8662224f6f74e"
+    },
+    {
+      "path": "reports/2026/12/01/catchup-retrieval-receipt.json",
+      "bytes": 27232,
+      "sha256": "af3a541a2a56218b4063c4a8f672fdeb8971ea0202c548cc7559b800db0c76fb"
+    },
+    {
+      "path": "reports/2026/12/01/host-validation.md",
+      "bytes": 2829,
+      "sha256": "b02697a10d6562a672afd3bb12c98620917903ff2763645914507b26b083da67"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/analysis.log",
+      "bytes": 838,
+      "sha256": "f690029b7885e87dcfa0af15c03c3c979b8f14996836e64bfe5e91ec46657c2b"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/index.html",
+      "bytes": 8551,
+      "sha256": "6c8e19bb08dda1726cca856ab97e6ed7dd513a4759e97dd36279f6ae19a11b72"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/observations.csv",
+      "bytes": 70,
+      "sha256": "f7be440276f7f4c31df5b880eab6a5c6c5b727e80d4d63d57cd5c8583f28e219"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/report.json",
+      "bytes": 14650,
+      "sha256": "e1dc6c3616aa6be6e58f5eac32fc2cae5d40e72eccf1bbb9fd4aeff549c00767"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/distant-analysis/reports/latest.html",
+      "bytes": 111,
+      "sha256": "0245a7cde76a6f936236f55dddaed77d2700e9a07d6f3cbf7c3e334b001c8410"
+    },
+    {
+      "path": "reports/2026/12/01/pots-catchup/report.json",
+      "bytes": 27232,
+      "sha256": "af3a541a2a56218b4063c4a8f672fdeb8971ea0202c548cc7559b800db0c76fb"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/distant/reports/20261201T225903130905Z/index.html",
+      "bytes": 12224,
+      "sha256": "7f54057a762c74739fff7905aefeaa3059fae3aba11e98f2382592aebfa2aa74"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/distant/reports/20261201T225903130905Z/observations.csv",
+      "bytes": 70,
+      "sha256": "f7be440276f7f4c31df5b880eab6a5c6c5b727e80d4d63d57cd5c8583f28e219"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/distant/reports/20261201T225903130905Z/report.json",
+      "bytes": 27326,
+      "sha256": "be5746a7bf85511eb1b29c2756397f98517fd65d40ddf3d5c32bdd2bfabf564f"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/distant/reports/latest.html",
+      "bytes": 111,
+      "sha256": "2a66dfe731c66db72ccee490d2d06898ced1f4bef5f1225dee26b8cac8aad79c"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/distant.log",
+      "bytes": 796,
+      "sha256": "10343d6527dec5c3d5595ceee4143146f2371a779dd9a9f76888cf047d007c8c"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic/all-scored.csv",
+      "bytes": 403082,
+      "sha256": "fba20130fd72788f457cddc6bbadf8deed6fd04465794286b93889e7b2f239b0"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic/report.html",
+      "bytes": 8881,
+      "sha256": "cc3d3023419b9a524688f3a7af9347b14be5238b63c3c137514d6e97cdaabc94"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic/report.md",
+      "bytes": 8513,
+      "sha256": "e82e87abc959e21e9568e41b91bb689aecf0d5943eddf209a45b71c5318e2b9a"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic/results.json",
+      "bytes": 168865,
+      "sha256": "1d1ac9fb0efbe3c005e05d987b23aa93d377fa473140d4a08bcf44ca0101c5c5"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic/shortlist.csv",
+      "bytes": 88575,
+      "sha256": "87749a7c4401d994a228e37e6fe209c2727fe26be176cdbe54c113ed1e348813"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/extragalactic.log",
+      "bytes": 698,
+      "sha256": "9b45cf9d0ad37b1225d1d4f3b559d28b037edf6af8b1898f8914a35307544f99"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/index.html",
+      "bytes": 92820,
+      "sha256": "1b126ba287fc27e27a57393a90233c3b52d18092c080eac1fd333a8f0fee7d58"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/report.json",
+      "bytes": 73846,
+      "sha256": "9f5e122e44ad4384d910cdeed600051b4f28306638a8cc2bd67d7036bd527302"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/170653056044630027-photometry.csv",
+      "bytes": 568,
+      "sha256": "6c49c408f867bf1a46d6d5f1e868d2f069fcb3785f107ec5623f8d4b421e84ee"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/170653056044630027-response.json",
+      "bytes": 19373,
+      "sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/170653056044630027-retained-response.json",
+      "bytes": 19373,
+      "sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/171141216913588260-photometry.csv",
+      "bytes": 827,
+      "sha256": "289be16a0d96d5984172a9d7d3c7d863d910f74571b39b4465b876bb454f7589"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/171141216913588260-response.json",
+      "bytes": 30946,
+      "sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/171141216913588260-retained-response.json",
+      "bytes": 30946,
+      "sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313774266976305153-photometry.csv",
+      "bytes": 928,
+      "sha256": "3360183bf43ede9aa3aff4a9d0fd2ac54c41005b78737e254d19faae44a71bb0"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313774266976305153-response.json",
+      "bytes": 34638,
+      "sha256": "c03f4784f7ae0e1a843204cc765e58f0d7b64dccd7eee8d06725be794977c708"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313774266976305153-retained-response.json",
+      "bytes": 34638,
+      "sha256": "c03f4784f7ae0e1a843204cc765e58f0d7b64dccd7eee8d06725be794977c708"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313862200773574662-photometry.csv",
+      "bytes": 37420,
+      "sha256": "c2953532d7e2aab44eda86c3dcb5b2b173dda554dc198cce09231de115113cf9"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313862200773574662-response.json",
+      "bytes": 1657684,
+      "sha256": "a4fa647f3ce85dd12d3a7cd91e86d602dbc9cf04e8c26f1e15fc0216dd7212f9"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/313862200773574662-retained-response.json",
+      "bytes": 1657684,
+      "sha256": "a4fa647f3ce85dd12d3a7cd91e86d602dbc9cf04e8c26f1e15fc0216dd7212f9"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/report.html",
+      "bytes": 77329,
+      "sha256": "577803bab9953891c485c06ca27f36080bee8e844af32f2042515ddb9a2255a9"
+    },
+    {
+      "path": "reports/2026/12/01/pots-cumulative/watchlist/report.json",
+      "bytes": 61685,
+      "sha256": "a7dee6eab01cf4a8209a9c471fa73126eea399aef308c84f277b5e91b6dab88f"
+    },
+    {
+      "path": "reports/2026/12/01/radio-handoff.md",
+      "bytes": 1948,
+      "sha256": "3bd5d350140aa4860102a346d4748d65addc33fe3ae61ded59c8ab45ca4283fa"
+    },
+    {
+      "path": "reports/2026/12/01/research-results.md",
+      "bytes": 3123,
+      "sha256": "522bb5b55e6fd921da9d9c2fd77ab94641e14f11ff7dda1c8076fd38372dd71f"
+    },
+    {
+      "path": "reports/2026/12/01/review.html",
+      "bytes": 91147,
+      "sha256": "90f0e69a94e132a7ae4154210f038ebd90ff7fa718decc82c9aac3967977f194"
+    }
+  ]
+}

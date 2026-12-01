@@ -1,0 +1,6122 @@
+{
+  "generated_utc": "2026-12-01T22:59:40.120087+00:00",
+  "database": "/home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/extragalactic-input.sqlite3",
+  "database_bytes": 38096896,
+  "source_index_schema": 1,
+  "utc_span": [
+    "2026-10-30",
+    "2026-12-01"
+  ],
+  "ordered_source_rows_sha256": "6fea4a89f8eebcd0e430e7dc2c6db219209ab4792da2ea66b72377a9f6fee120",
+  "script_sha256": "18429c893997a65d180189a14bb3a93205d7ec11038609eaeeed28444feae7c0",
+  "parameters": {
+    "database": "/home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/extragalactic-input.sqlite3",
+    "output": "/home/pepper/rubin-live/cumulative/runs/20261201T225751023084Z/extragalactic",
+    "min_visits": 3,
+    "min_nights": 3,
+    "min_abs_b": 20,
+    "max_scatter": 2,
+    "min_fraction": 0.2,
+    "min_amplitude": 1000,
+    "top": 100
+  },
+  "counts": {
+    "all_source_rows_read": 257868,
+    "object_groups_seen": 124900,
+    "missing_object_id_rows": 63852,
+    "too_few_visits": 133225,
+    "too_few_nights": 6746,
+    "scored": 2157,
+    "scored_object_filter_groups": 2157,
+    "candidate_object_filter_groups": 477,
+    "candidate_unique_objects": 429
+  },
+  "shortlist": [
+    {
+      "object_id": "170666303755911200",
+      "band": "i",
+      "ra": 34.43816728113339,
+      "dec": -5.4979419588175995,
+      "galactic_b_deg": -60.16852362788547,
+      "max_offset_arcsec": 0.27284880874401374,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 7673.707763671875,
+      "difference_fraction": 2.7527973589651467,
+      "science_amplitude_njy": 10718.326171875,
+      "score": 5.505594717930293,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 36402.326171875,
+          "difference": -2819.622314453125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 40868.462890625,
+          "difference": 2755.5848388671875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 47120.65234375,
+          "difference": 4854.08544921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 36819.2265625,
+          "difference": -2294.637939453125
+        }
+      ],
+      "source_ids": [
+        "171141216140787808",
+        "171141237265924223",
+        "171145624616435717",
+        "171145626285768825",
+        "171176412454584339",
+        "171193991318470807"
+      ]
+    },
+    {
+      "object_id": "171193975370678326",
+      "band": "g",
+      "ra": 10.017381127789125,
+      "dec": -43.807846879181966,
+      "galactic_b_deg": -73.16341570091518,
+      "max_offset_arcsec": 0.06387488991480784,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 18758.440673828125,
+      "difference_fraction": 2.9313024554787486,
+      "science_amplitude_njy": 19150.89453125,
+      "score": 5.077164785240599,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 11157.41796875,
+          "difference": 3644.811279296875
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 23612.353515625,
+          "difference": 6399.353515625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 30308.3125,
+          "difference": 22403.251953125
+        }
+      ],
+      "source_ids": [
+        "171202779918368803",
+        "171211594976460816",
+        "171281928917876806"
+      ]
+    },
+    {
+      "object_id": "170666303758532619",
+      "band": "i",
+      "ra": 34.910792908481994,
+      "dec": -5.0653593367957575,
+      "galactic_b_deg": -59.53306926023284,
+      "max_offset_arcsec": 0.3196630960426026,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 4232.7412109375,
+      "difference_fraction": 2.2484587754864895,
+      "science_amplitude_njy": 2828.1630859375,
+      "score": 3.894444837866703,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 14802.1083984375,
+          "difference": 2350.2333984375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 16082.3046875,
+          "difference": 1740.0421142578125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 13254.1416015625,
+          "difference": -1882.5078125
+        }
+      ],
+      "source_ids": [
+        "171141216410271862",
+        "171145626176192661",
+        "171202791192133803"
+      ]
+    },
+    {
+      "object_id": "171145624623251627",
+      "band": "i",
+      "ra": 35.35702512615165,
+      "dec": -5.060411783070361,
+      "galactic_b_deg": -59.23493598885001,
+      "max_offset_arcsec": 0.42838553761214165,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 2613.2001953125,
+      "difference_fraction": 2.137160694750516,
+      "science_amplitude_njy": 1483.09619140625,
+      "score": 3.701670907247094,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 10269.10986328125,
+          "difference": -1390.456298828125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 11251.26953125,
+          "difference": 1222.743896484375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 11752.2060546875,
+          "difference": 1013.552978515625
+        }
+      ],
+      "source_ids": [
+        "171145624623251627",
+        "171145626179862645",
+        "171198395190345754",
+        "171281944106500199"
+      ]
+    },
+    {
+      "object_id": "313756671444779044",
+      "band": "i",
+      "ra": 52.001265294899866,
+      "dec": -27.120576317019385,
+      "galactic_b_deg": -55.30909794475189,
+      "max_offset_arcsec": 0.09778619289816975,
+      "sources": 5,
+      "visits": 5,
+      "nights": 3,
+      "difference_amplitude_njy": 37577.033203125,
+      "difference_fraction": 2.0643196973044287,
+      "science_amplitude_njy": 44972.5625,
+      "score": 3.575506598796476,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 2,
+          "science": 166602.171875,
+          "difference": 18203.107421875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 121629.609375,
+          "difference": -19373.92578125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 127871.421875,
+          "difference": -13054.7060546875
+        }
+      ],
+      "source_ids": [
+        "171167620832690204",
+        "171167620966907907",
+        "171185213420863635",
+        "171194008017567883",
+        "171194008172757180"
+      ]
+    },
+    {
+      "object_id": "170666303780552739",
+      "band": "i",
+      "ra": 34.98512909996155,
+      "dec": -5.556595480847041,
+      "galactic_b_deg": -59.85164222651354,
+      "max_offset_arcsec": 0.14443247531047287,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 218526.23046875,
+      "difference_fraction": 1.782780492388424,
+      "science_amplitude_njy": 201587.875,
+      "score": 3.565560984776848,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 2,
+          "science": 557369.0625,
+          "difference": -270949.546875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 758956.9375,
+          "difference": -52423.31640625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 735455.4375,
+          "difference": -93966.33203125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 647243.5,
+          "difference": -151185.8125
+        }
+      ],
+      "source_ids": [
+        "171167604805730365",
+        "171167604938375246",
+        "171176412461924421",
+        "171211595739299894",
+        "171211595873517631",
+        "171281944101781661"
+      ]
+    },
+    {
+      "object_id": "313708289176633440",
+      "band": "g",
+      "ra": 62.73099138494369,
+      "dec": -48.92788728602733,
+      "galactic_b_deg": -46.105615022742086,
+      "max_offset_arcsec": 0.06905492387024866,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 3066.8272094726562,
+      "difference_fraction": 1.7831703113369861,
+      "science_amplitude_njy": 2607.2119140625,
+      "score": 3.088541577784073,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 13858.9169921875,
+          "difference": -1719.8734130859375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 14132.185546875,
+          "difference": -2079.090576171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 16466.12890625,
+          "difference": 987.7366333007812
+        }
+      ],
+      "source_ids": [
+        "171194008839651466",
+        "171202807462887529",
+        "171281956407345186"
+      ]
+    },
+    {
+      "object_id": "170666303733891176",
+      "band": "i",
+      "ra": 34.96731341664345,
+      "dec": -4.155514149797582,
+      "galactic_b_deg": -58.807080842302426,
+      "max_offset_arcsec": 0.5574675456315015,
+      "sources": 16,
+      "visits": 16,
+      "nights": 9,
+      "difference_amplitude_njy": 4864.79150390625,
+      "difference_fraction": 1.0037971246513366,
+      "science_amplitude_njy": 14082.005859375,
+      "score": 3.0113913739540097,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 39653.703125,
+          "difference": 3711.96923828125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 48017.484375,
+          "difference": 3017.5791015625
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 49034.1171875,
+          "difference": 3987.08984375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 49170.078125,
+          "difference": 4781.87353515625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 49261.40625,
+          "difference": 5592.812255859375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 47795.34375,
+          "difference": 4846.38916015625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 49756.890625,
+          "difference": 5931.8408203125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 53735.708984375,
+          "difference": 5929.118896484375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 50806.61328125,
+          "difference": 7882.37060546875
+        }
+      ],
+      "source_ids": [
+        "171141215989792787",
+        "171141216124010515",
+        "171141216256655459",
+        "171141216390873175",
+        "171141237660188733",
+        "171145626163609632",
+        "171176412440428579",
+        "171185198226997253",
+        "171185198361739279",
+        "171193991344685181",
+        "171193991479427121",
+        "171198395356545041",
+        "171202791220445211",
+        "171211595770757142",
+        "171211595904450586",
+        "171281944082382964"
+      ]
+    },
+    {
+      "object_id": "171141215991365650",
+      "band": "i",
+      "ra": 34.868907489090965,
+      "dec": -4.461357646475017,
+      "galactic_b_deg": -59.10359004210616,
+      "max_offset_arcsec": 0.1443477489439687,
+      "sources": 13,
+      "visits": 13,
+      "nights": 8,
+      "difference_amplitude_njy": 2647.708251953125,
+      "difference_fraction": 0.9968965943015133,
+      "science_amplitude_njy": 5146.38818359375,
+      "score": 2.819649367889499,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 10921.54638671875,
+          "difference": 3971.7772216796875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 10797.208984375,
+          "difference": 3617.4111328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 13338.3671875,
+          "difference": 3578.37548828125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 11239.486328125,
+          "difference": 2712.617919921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 9220.69287109375,
+          "difference": 2599.2835693359375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 8531.947265625,
+          "difference": 2510.35205078125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 9309.484375,
+          "difference": 2576.75927734375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 8191.97900390625,
+          "difference": 1324.0689697265625
+        }
+      ],
+      "source_ids": [
+        "171141215991365650",
+        "171141216125583373",
+        "171141216254558266",
+        "171141216388775997",
+        "171145626159415401",
+        "171176412441477150",
+        "171185198206025737",
+        "171185198340767767",
+        "171193991341015110",
+        "171193991478902785",
+        "171198395352350831",
+        "171202791218348045",
+        "171281944082907215"
+      ]
+    },
+    {
+      "object_id": "171141216390348802",
+      "band": "z",
+      "ra": 34.77516330630183,
+      "dec": -4.62575109761161,
+      "galactic_b_deg": -59.28926102124862,
+      "max_offset_arcsec": 0.3040948265898814,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 146440.2265625,
+      "difference_fraction": 1.596245265705934,
+      "science_amplitude_njy": 171627.5,
+      "score": 2.76477790154396,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 688340.625,
+          "difference": -91740.4296875
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 638020.875,
+          "difference": -97905.1796875
+        },
+        {
+          "utc_date": "2026-11-30",
+          "visits": 1,
+          "science": 809648.375,
+          "difference": 48535.046875
+        }
+      ],
+      "source_ids": [
+        "171145619181666429",
+        "171207188834943097",
+        "171277640928854069"
+      ]
+    },
+    {
+      "object_id": "171141212412051479",
+      "band": "i",
+      "ra": 8.925296243273927,
+      "dec": -43.88402926138318,
+      "galactic_b_deg": -72.9463784288447,
+      "max_offset_arcsec": 0.23406706659843782,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 2293.3079223632812,
+      "difference_fraction": 1.5582601410239152,
+      "science_amplitude_njy": 3000.1876220703125,
+      "score": 2.698985735662865,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 1998.446044921875,
+          "difference": 1471.7105712890625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 4308.73779296875,
+          "difference": 3189.818115234375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 1308.5501708984375,
+          "difference": 896.5101928710938
+        }
+      ],
+      "source_ids": [
+        "171202780369780747",
+        "171211595497603141",
+        "171281929364570118"
+      ]
+    },
+    {
+      "object_id": "171141215981404207",
+      "band": "i",
+      "ra": 34.00926390504562,
+      "dec": -4.679066543416896,
+      "galactic_b_deg": -59.82214050444669,
+      "max_offset_arcsec": 0.2560595129122345,
+      "sources": 12,
+      "visits": 12,
+      "nights": 6,
+      "difference_amplitude_njy": 1834.2889404296875,
+      "difference_fraction": 1.003525932428686,
+      "science_amplitude_njy": 1814.31005859375,
+      "score": 2.458126478100991,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 4868.173828125,
+          "difference": 3062.850341796875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 5065.4658203125,
+          "difference": 3299.242431640625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 3823.2515869140625,
+          "difference": 1895.6651000976562
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 3503.30419921875,
+          "difference": 1760.0230712890625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 3251.15576171875,
+          "difference": 1464.9534912109375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 3329.518310546875,
+          "difference": 1522.4869384765625
+        }
+      ],
+      "source_ids": [
+        "171141215981404207",
+        "171141216115621947",
+        "171141216248266841",
+        "171141216382484557",
+        "171141237230796880",
+        "171145626132676730",
+        "171185198186102834",
+        "171185198320844867",
+        "171193991320043631",
+        "171198395144208404",
+        "171198395331903513",
+        "171281944060887080"
+      ]
+    },
+    {
+      "object_id": "171141215985598619",
+      "band": "i",
+      "ra": 34.59392983649291,
+      "dec": -4.51004607833309,
+      "galactic_b_deg": -59.31824552616066,
+      "max_offset_arcsec": 0.34795569851310504,
+      "sources": 8,
+      "visits": 8,
+      "nights": 7,
+      "difference_amplitude_njy": 1295.9754638671875,
+      "difference_fraction": 0.840959235387261,
+      "science_amplitude_njy": 3633.31201171875,
+      "score": 2.2249689995777215,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 8013.849365234375,
+          "difference": -2380.74462890625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 6907.30908203125,
+          "difference": -1449.6351318359375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 9824.1435546875,
+          "difference": -1541.068115234375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 10102.5888671875,
+          "difference": -1706.01220703125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 9681.599609375,
+          "difference": -1416.8001708984375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 8462.9609375,
+          "difference": -1710.596435546875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 10540.62109375,
+          "difference": -1084.7691650390625
+        }
+      ],
+      "source_ids": [
+        "171141215985598619",
+        "171141216388251761",
+        "171145626158891147",
+        "171185198339719273",
+        "171193991461601457",
+        "171198395351826592",
+        "171202791198425248",
+        "171281944081334464"
+      ]
+    },
+    {
+      "object_id": "171141215992414216",
+      "band": "i",
+      "ra": 35.35436845481254,
+      "dec": -4.226537306310898,
+      "galactic_b_deg": -58.610031323895576,
+      "max_offset_arcsec": 0.25566475148430484,
+      "sources": 11,
+      "visits": 11,
+      "nights": 6,
+      "difference_amplitude_njy": 3664.98291015625,
+      "difference_fraction": 0.8568703739949443,
+      "science_amplitude_njy": 3659.517578125,
+      "score": 2.0988951919954015,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 29237.650390625,
+          "difference": 4089.5111083984375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 30299.150390625,
+          "difference": 3666.6435546875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 31339.5234375,
+          "difference": 4236.947509765625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 31166.3623046875,
+          "difference": 4317.398681640625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 30970.69921875,
+          "difference": 4343.81201171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 32897.16796875,
+          "difference": 7331.62646484375
+        }
+      ],
+      "source_ids": [
+        "171141215992414216",
+        "171141216126631946",
+        "171141216259276871",
+        "171141216393494590",
+        "171145626165706813",
+        "171185198228045875",
+        "171185198362787885",
+        "171193991366705250",
+        "171193991501447182",
+        "171198395358642250",
+        "171281944089198640"
+      ]
+    },
+    {
+      "object_id": "171141216009715872",
+      "band": "i",
+      "ra": 35.103273058581145,
+      "dec": -5.042166059050934,
+      "galactic_b_deg": -59.389048822088526,
+      "max_offset_arcsec": 0.2690097761996197,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 5511.393310546875,
+      "difference_fraction": 0.8511446830064223,
+      "science_amplitude_njy": 7746.515625,
+      "score": 2.0848701706486708,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 84033.3671875,
+          "difference": -9500.732421875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 84346.3203125,
+          "difference": -5450.955078125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 87795.3984375,
+          "difference": -7014.26806640625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 81105.42578125,
+          "difference": -7035.793701171875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 83078.4296875,
+          "difference": -3989.339111328125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 80048.8828125,
+          "difference": -5936.27587890625
+        }
+      ],
+      "source_ids": [
+        "171141216009715872",
+        "171141216143933594",
+        "171141216412368993",
+        "171145626177765483",
+        "171185198200258712",
+        "171193991337869416",
+        "171193991474184341",
+        "171198395169374411",
+        "171202791193706652"
+      ]
+    },
+    {
+      "object_id": "171185198230143070",
+      "band": "i",
+      "ra": 35.52367114609057,
+      "dec": -3.80199257397271,
+      "galactic_b_deg": -58.17803134119878,
+      "max_offset_arcsec": 0.312960960849064,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1467.54345703125,
+      "difference_fraction": 1.1922126318777049,
+      "science_amplitude_njy": 2286.467041015625,
+      "score": 2.064972851837595,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 3306.94140625,
+          "difference": 1230.9410400390625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 5566.0458984375,
+          "difference": 2654.45166015625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 3279.578857421875,
+          "difference": 1186.908203125
+        }
+      ],
+      "source_ids": [
+        "171202791243513860",
+        "171211595792252972",
+        "171281944088150094"
+      ]
+    },
+    {
+      "object_id": "171141216007094313",
+      "band": "i",
+      "ra": 34.3395079564555,
+      "dec": -4.989151117781263,
+      "galactic_b_deg": -59.84755352510502,
+      "max_offset_arcsec": 0.20703092571472412,
+      "sources": 16,
+      "visits": 16,
+      "nights": 8,
+      "difference_amplitude_njy": 3901.23291015625,
+      "difference_fraction": 0.7285613445601905,
+      "science_amplitude_njy": 4029.364501953125,
+      "score": 2.060682668995598,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 5660.23681640625,
+          "difference": 5374.58642578125
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 2,
+          "science": 6508.005859375,
+          "difference": 5787.516357421875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 6722.6689453125,
+          "difference": 6319.564453125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 5940.387939453125,
+          "difference": 5489.212890625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 5648.312255859375,
+          "difference": 5334.82861328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 5491.4091796875,
+          "difference": 5189.63134765625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 5219.11474609375,
+          "difference": 4755.05908203125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 2693.304443359375,
+          "difference": 2418.33154296875
+        }
+      ],
+      "source_ids": [
+        "171141216007094313",
+        "171141216141312038",
+        "171141216251412524",
+        "171141216385630256",
+        "171141237249146941",
+        "171167604808876052",
+        "171167604927365170",
+        "171176412433088533",
+        "171185198187151363",
+        "171185198321369093",
+        "171193991322664988",
+        "171193991455834176",
+        "171198395162034195",
+        "171211595749261316",
+        "171211595879809029",
+        "171281944078188569"
+      ]
+    },
+    {
+      "object_id": "170666303762726925",
+      "band": "i",
+      "ra": 35.332974815483844,
+      "dec": -4.996861431328977,
+      "galactic_b_deg": -59.2034149788301,
+      "max_offset_arcsec": 0.1827866024049097,
+      "sources": 9,
+      "visits": 9,
+      "nights": 7,
+      "difference_amplitude_njy": 2186.4999389648438,
+      "difference_fraction": 0.7735401302871163,
+      "science_amplitude_njy": 3465.3349609375,
+      "score": 2.046594813868212,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 26897.3154296875,
+          "difference": 2092.9746704101562
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 30362.650390625,
+          "difference": 3064.11376953125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 28476.8984375,
+          "difference": 2381.0802001953125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 27701.232421875,
+          "difference": 3088.982421875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 28952.689453125,
+          "difference": 2316.8779296875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 28755.615234375,
+          "difference": 2826.61474609375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 30260.48046875,
+          "difference": 4279.474609375
+        }
+      ],
+      "source_ids": [
+        "171145624623251460",
+        "171145626178289772",
+        "171176412461400087",
+        "171185198201307217",
+        "171185198336049210",
+        "171193991361986628",
+        "171198395169898642",
+        "171202791193182383",
+        "171281944106500163"
+      ]
+    },
+    {
+      "object_id": "170666303717113910",
+      "band": "i",
+      "ra": 34.4768041127715,
+      "dec": -4.065984386396755,
+      "galactic_b_deg": -59.05263153786102,
+      "max_offset_arcsec": 0.1820944341356521,
+      "sources": 13,
+      "visits": 13,
+      "nights": 7,
+      "difference_amplitude_njy": 3285.041748046875,
+      "difference_fraction": 0.7566937337321485,
+      "science_amplitude_njy": 4519.20703125,
+      "score": 2.0020234380961925,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 37776.3203125,
+          "difference": 5504.404296875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 37500.37109375,
+          "difference": 6399.3388671875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 37242.23046875,
+          "difference": 4169.0250244140625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 35246.66796875,
+          "difference": 4055.117431640625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 34349.609375,
+          "difference": 4341.3095703125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 35161.91015625,
+          "difference": 5226.84521484375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 33257.11328125,
+          "difference": 3114.297119140625
+        }
+      ],
+      "source_ids": [
+        "171141215968821351",
+        "171141216103039068",
+        "171141216237256739",
+        "171141216371474475",
+        "171141237639217232",
+        "171145626137395278",
+        "171185198209171513",
+        "171185198343389257",
+        "171193991327907933",
+        "171193991462649916",
+        "171198395335049301",
+        "171202791223066629",
+        "171281944066129936"
+      ]
+    },
+    {
+      "object_id": "171167586534817887",
+      "band": "r",
+      "ra": 53.50304521312596,
+      "dec": -28.308783925798366,
+      "galactic_b_deg": -54.171912811157085,
+      "max_offset_arcsec": 0.13750595247928263,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 1035.7750244140625,
+      "difference_fraction": 1.133422704022025,
+      "science_amplitude_njy": 1165.587890625,
+      "score": 1.963145709818249,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 5345.5927734375,
+          "difference": 1761.787109375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 4180.0048828125,
+          "difference": 913.8470764160156
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 4189.9619140625,
+          "difference": 726.0120849609375
+        }
+      ],
+      "source_ids": [
+        "171167586534817887",
+        "171198427663695951",
+        "171198427797913704",
+        "171207219860733995"
+      ]
+    },
+    {
+      "object_id": "171141216137117859",
+      "band": "i",
+      "ra": 34.014386245127326,
+      "dec": -5.24494087041227,
+      "galactic_b_deg": -60.25221880802799,
+      "max_offset_arcsec": 0.26886736957115376,
+      "sources": 10,
+      "visits": 10,
+      "nights": 7,
+      "difference_amplitude_njy": 1983.2537841796875,
+      "difference_fraction": 0.7347481825097822,
+      "science_amplitude_njy": 572.7024154663086,
+      "score": 1.9439609671775815,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 48.02055358886719,
+          "difference": -2843.0364990234375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 137.23965454101562,
+          "difference": -2016.4498291015625
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": -242.1478271484375,
+          "difference": -3999.70361328125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 185.23722076416016,
+          "difference": -2778.0946044921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 330.5545883178711,
+          "difference": -2404.2435302734375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": -241.33181762695312,
+          "difference": -2699.229248046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 80.62187957763672,
+          "difference": -2456.271240234375
+        }
+      ],
+      "source_ids": [
+        "171141216137117859",
+        "171141216250888409",
+        "171145626282098975",
+        "171167604925792332",
+        "171185198180335737",
+        "171185198318223518",
+        "171193991315849418",
+        "171193991453737152",
+        "171198395160985787",
+        "171281944072946081"
+      ]
+    },
+    {
+      "object_id": "170666303759056917",
+      "band": "i",
+      "ra": 35.089578185976,
+      "dec": -5.050880094687101,
+      "galactic_b_deg": -59.404608411248006,
+      "max_offset_arcsec": 0.09947235895450818,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 1398.1785888671875,
+      "difference_fraction": 0.9477746960018197,
+      "science_amplitude_njy": 1254.525390625,
+      "score": 1.8955493920036395,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 10426.734375,
+          "difference": 2596.707763671875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 9318.47998046875,
+          "difference": 1505.9364013671875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 9418.99609375,
+          "difference": 1444.5086669921875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 9172.208984375,
+          "difference": 1198.5291748046875
+        }
+      ],
+      "source_ids": [
+        "171141216412368920",
+        "171145624621154386",
+        "171145626177765406",
+        "171193991337869351",
+        "171193991474184295",
+        "171198395169374295"
+      ]
+    },
+    {
+      "object_id": "171141215992414254",
+      "band": "i",
+      "ra": 35.46997317198784,
+      "dec": -4.291148228432968,
+      "galactic_b_deg": -58.58332596620147,
+      "max_offset_arcsec": 0.09960740622005426,
+      "sources": 11,
+      "visits": 11,
+      "nights": 8,
+      "difference_amplitude_njy": 6461.4267578125,
+      "difference_fraction": 0.6653701847026726,
+      "science_amplitude_njy": 20423.37841796875,
+      "score": 1.8819510784104219,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 28387.509765625,
+          "difference": 10961.7978515625
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 20736.248046875,
+          "difference": 9761.0537109375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 17126.7900390625,
+          "difference": 10559.91015625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 14717.853515625,
+          "difference": 9968.76318359375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 13904.255859375,
+          "difference": 9660.9970703125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 12853.75,
+          "difference": 9019.7109375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 21821.0947265625,
+          "difference": 8212.453369140625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 7964.13134765625,
+          "difference": 4500.37109375
+        }
+      ],
+      "source_ids": [
+        "171167604969832480",
+        "171176412444098593",
+        "171185198228045908",
+        "171185198362263639",
+        "171193991368278027",
+        "171193991500922971",
+        "171198395360215047",
+        "171202791220969526",
+        "171211595790155777",
+        "171211595900256307",
+        "171281944089198713"
+      ]
+    },
+    {
+      "object_id": "171141216007618582",
+      "band": "i",
+      "ra": 34.68529552355444,
+      "dec": -4.80689705956401,
+      "galactic_b_deg": -59.48506781239743,
+      "max_offset_arcsec": 0.29763516627018277,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1971.51611328125,
+      "difference_fraction": 0.8348526341134657,
+      "science_amplitude_njy": 3838.322265625,
+      "score": 1.8667872410724693,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 38183.23828125,
+          "difference": 4054.67578125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 41970.5078125,
+          "difference": 2295.82177734375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 41933.64453125,
+          "difference": 2361.513916015625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 42021.560546875,
+          "difference": 2083.15966796875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 41404.7421875,
+          "difference": 3032.604248046875
+        }
+      ],
+      "source_ids": [
+        "171141216007618582",
+        "171145626160463907",
+        "171185198337097822",
+        "171198395165704255",
+        "171198395353399347",
+        "171281944079237233"
+      ]
+    },
+    {
+      "object_id": "171141216250888376",
+      "band": "i",
+      "ra": 34.00145784427787,
+      "dec": -5.1369281515089344,
+      "galactic_b_deg": -60.178127857284274,
+      "max_offset_arcsec": 0.24353615295306114,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1204.45068359375,
+      "difference_fraction": 0.8326400896533275,
+      "science_amplitude_njy": 1242.30810546875,
+      "score": 1.8618398412563597,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 3719.141845703125,
+          "difference": -2316.0439453125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 4586.66162109375,
+          "difference": -1322.8670654296875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 4961.449951171875,
+          "difference": -1482.9107666015625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 4593.62744140625,
+          "difference": -1111.59326171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 4460.3115234375,
+          "difference": -1446.544189453125
+        }
+      ],
+      "source_ids": [
+        "171141216250888376",
+        "171145626282623171",
+        "171193991315849415",
+        "171193991453737151",
+        "171198395145257236",
+        "171281944072945983"
+      ]
+    },
+    {
+      "object_id": "313756671458410539",
+      "band": "r",
+      "ra": 54.10513547038676,
+      "dec": -28.175939735613756,
+      "galactic_b_deg": -53.628018566399234,
+      "max_offset_arcsec": 0.1929833907765149,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 4683.37890625,
+      "difference_fraction": 1.0638573274371874,
+      "science_amplitude_njy": 14719.1875,
+      "score": 1.8426549431256478,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 42801.30078125,
+          "difference": 8072.6484375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 35953.921875,
+          "difference": 3389.26953125
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 28082.11328125,
+          "difference": 4402.26220703125
+        }
+      ],
+      "source_ids": [
+        "171167586539536394",
+        "171198427816263818",
+        "171207219882229831"
+      ]
+    },
+    {
+      "object_id": "170666303740706837",
+      "band": "i",
+      "ra": 35.324947590298514,
+      "dec": -4.517120786076106,
+      "galactic_b_deg": -58.84868874137972,
+      "max_offset_arcsec": 0.2558758966968876,
+      "sources": 8,
+      "visits": 8,
+      "nights": 4,
+      "difference_amplitude_njy": 1879.0008544921875,
+      "difference_fraction": 0.9180356564821747,
+      "science_amplitude_njy": 4356.3212890625,
+      "score": 1.8360713129643493,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 13992.318359375,
+          "difference": 2861.3311767578125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 13872.974609375,
+          "difference": 2743.8917236328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 12498.302734375,
+          "difference": 1349.633056640625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 9635.9970703125,
+          "difference": 982.330322265625
+        }
+      ],
+      "source_ids": [
+        "171141216012337171",
+        "171141216146554894",
+        "171141216260325465",
+        "171141216394543181",
+        "171145624623775826",
+        "171145626180911145",
+        "171198395359690813",
+        "171281944105975818"
+      ]
+    },
+    {
+      "object_id": "171202780073558038",
+      "band": "g",
+      "ra": 9.810247983041151,
+      "dec": -44.05635947098191,
+      "galactic_b_deg": -72.89460192259838,
+      "max_offset_arcsec": 0.1727089969413812,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 7431.900329589844,
+      "difference_fraction": 1.0586179005614165,
+      "science_amplitude_njy": 7290.655822753906,
+      "score": 1.8335799895742708,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 1701.0599975585938,
+          "difference": 1051.0029907226562
+        },
+        {
+          "utc_date": "2026-11-27",
+          "visits": 1,
+          "science": 8991.7158203125,
+          "difference": 8482.9033203125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 7575.17138671875,
+          "difference": 7020.38037109375
+        }
+      ],
+      "source_ids": [
+        "171211594956013572",
+        "171211595090755650",
+        "171264334472151071",
+        "171281928938848312"
+      ]
+    },
+    {
+      "object_id": "170666303763251238",
+      "band": "i",
+      "ra": 35.47987896325627,
+      "dec": -5.051101904946376,
+      "galactic_b_deg": -59.14641854828593,
+      "max_offset_arcsec": 0.18869650295316232,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 4043.75048828125,
+      "difference_fraction": 0.8128402558459938,
+      "science_amplitude_njy": 4070.453125,
+      "score": 1.8175660669199631,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 72995.4375,
+          "difference": 4113.98095703125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 73743.90625,
+          "difference": 4974.84033203125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 72318.83984375,
+          "difference": 4976.17626953125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 72306.703125,
+          "difference": 4586.72314453125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 76377.15625,
+          "difference": 8157.7314453125
+        }
+      ],
+      "source_ids": [
+        "171176412465070135",
+        "171185198221754375",
+        "171193991359889413",
+        "171193991496204343",
+        "171198395190345788",
+        "171281944108072976"
+      ]
+    },
+    {
+      "object_id": "171141216280248356",
+      "band": "i",
+      "ra": 35.26934690314788,
+      "dec": -4.711086270864326,
+      "galactic_b_deg": -59.031169787332836,
+      "max_offset_arcsec": 0.6030515858930331,
+      "sources": 6,
+      "visits": 6,
+      "nights": 6,
+      "difference_amplitude_njy": 1694.84375,
+      "difference_fraction": 0.7239880917741842,
+      "science_amplitude_njy": 13766.4921875,
+      "score": 1.7734014046980302,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 26066.109375,
+          "difference": 3526.066162109375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 37277.65234375,
+          "difference": 2290.659423828125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 39832.6015625,
+          "difference": 2007.417236328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 30766.369140625,
+          "difference": 2391.306396484375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 33567.49609375,
+          "difference": 2588.924560546875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 36475.45703125,
+          "difference": 1831.222412109375
+        }
+      ],
+      "source_ids": [
+        "171141216280248356",
+        "171185198357020674",
+        "171193991362510872",
+        "171198395356020837",
+        "171202791214153817",
+        "171281944105451599"
+      ]
+    },
+    {
+      "object_id": "171141216036978784",
+      "band": "i",
+      "ra": 35.419170782311426,
+      "dec": -5.5843080198708765,
+      "galactic_b_deg": -59.58236095590617,
+      "max_offset_arcsec": 0.14719969212872583,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1641.0550537109375,
+      "difference_fraction": 0.7832929068224762,
+      "science_amplitude_njy": 2422.705078125,
+      "score": 1.7514961859484657,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 13182.232421875,
+          "difference": -1923.163330078125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 12670.79833984375,
+          "difference": -2123.0429077148438
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 11300.466796875,
+          "difference": -2095.072021484375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 11772.8193359375,
+          "difference": -1650.9979248046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 10759.52734375,
+          "difference": -3292.052978515625
+        }
+      ],
+      "source_ids": [
+        "171176412617637964",
+        "171185198195540074",
+        "171185198330282088",
+        "171198395192443008",
+        "171202791187415230",
+        "171281944124326052"
+      ]
+    },
+    {
+      "object_id": "171141216115621917",
+      "band": "i",
+      "ra": 34.02562477056733,
+      "dec": -4.605700329273548,
+      "galactic_b_deg": -59.75525932728522,
+      "max_offset_arcsec": 0.1793553538486479,
+      "sources": 8,
+      "visits": 8,
+      "nights": 7,
+      "difference_amplitude_njy": 5784.62158203125,
+      "difference_fraction": 0.6590206786293017,
+      "science_amplitude_njy": 50604.525390625,
+      "score": 1.7436048245021512,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 46235.41015625,
+          "difference": 4914.25048828125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 38646.37109375,
+          "difference": 4381.44189453125
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 82339.7265625,
+          "difference": 8777.6025390625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 51226.44921875,
+          "difference": 10106.419921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 39894.2578125,
+          "difference": 9236.30859375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 33771.125,
+          "difference": 10166.0634765625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 31735.201171875,
+          "difference": 5758.56494140625
+        }
+      ],
+      "source_ids": [
+        "171141216115621917",
+        "171141216382484530",
+        "171145626132676706",
+        "171167604928413741",
+        "171185198186627123",
+        "171193991320043643",
+        "171202791198949382",
+        "171281944061411369"
+      ]
+    },
+    {
+      "object_id": "171145617687969959",
+      "band": "i",
+      "ra": 36.45025629664784,
+      "dec": -5.285072955890162,
+      "galactic_b_deg": -58.665195218243156,
+      "max_offset_arcsec": 0.0931030232317867,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1898.4970703125,
+      "difference_fraction": 1.003299779883503,
+      "science_amplitude_njy": 1417.216796875,
+      "score": 1.7377661939808982,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 8401.068359375,
+          "difference": -1413.991455078125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 6983.8515625,
+          "difference": -3312.488525390625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 7760.6025390625,
+          "difference": -1892.2530517578125
+        }
+      ],
+      "source_ids": [
+        "171202791211532444",
+        "171211595759222846",
+        "171281944132714680"
+      ]
+    },
+    {
+      "object_id": "171145626181435434",
+      "band": "i",
+      "ra": 35.54077164735042,
+      "dec": -4.3542424924931185,
+      "galactic_b_deg": -58.58445791021886,
+      "max_offset_arcsec": 0.11542198145238997,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1502.1998291015625,
+      "difference_fraction": 0.9921234913496508,
+      "science_amplitude_njy": 1656.89013671875,
+      "score": 1.7184082944002166,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 4632.60400390625,
+          "difference": 1502.4573974609375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 6228.20263671875,
+          "difference": 3004.6572265625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 4571.3125,
+          "difference": 1514.1258544921875
+        }
+      ],
+      "source_ids": [
+        "171202791220969534",
+        "171211595769708598",
+        "171281944109645868"
+      ]
+    },
+    {
+      "object_id": "171141215992414210",
+      "band": "i",
+      "ra": 35.35162881470577,
+      "dec": -4.21433712989633,
+      "galactic_b_deg": -58.60258402824869,
+      "max_offset_arcsec": 0.4333136597373715,
+      "sources": 13,
+      "visits": 13,
+      "nights": 8,
+      "difference_amplitude_njy": 1207.9718017578125,
+      "difference_fraction": 0.6067305567593246,
+      "science_amplitude_njy": 1065.54345703125,
+      "score": 1.7160931641504318,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 16690.0869140625,
+          "difference": 2899.6005859375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 17345.888671875,
+          "difference": 2023.2198486328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 17167.794921875,
+          "difference": 1958.6854248046875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 17049.4794921875,
+          "difference": 2170.9797973632812
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 16280.34521484375,
+          "difference": 1893.022705078125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 16911.56640625,
+          "difference": 1691.6287841796875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 16847.064453125,
+          "difference": 1741.8143310546875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 16991.947265625,
+          "difference": 2313.0263671875
+        }
+      ],
+      "source_ids": [
+        "171141215992414210",
+        "171141216126631938",
+        "171141216259276863",
+        "171141216393494584",
+        "171145626165706810",
+        "171176412442525762",
+        "171185198228045879",
+        "171185198362787888",
+        "171193991366705247",
+        "171193991501447180",
+        "171198395358642246",
+        "171202791221493820",
+        "171281944089198634"
+      ]
+    },
+    {
+      "object_id": "313835835759788099",
+      "band": "r",
+      "ra": 52.51047792008745,
+      "dec": -27.816236707585865,
+      "galactic_b_deg": -54.96892423520963,
+      "max_offset_arcsec": 0.6322945394343632,
+      "sources": 5,
+      "visits": 5,
+      "nights": 4,
+      "difference_amplitude_njy": 1962.3765869140625,
+      "difference_fraction": 0.8508088029276336,
+      "science_amplitude_njy": 15850.65625,
+      "score": 1.7016176058552672,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 32379.1796875,
+          "difference": 3647.3553466796875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 25952.58984375,
+          "difference": 1684.978759765625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 22441.39453125,
+          "difference": 2302.733642578125
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 16528.5234375,
+          "difference": 2310.233642578125
+        }
+      ],
+      "source_ids": [
+        "171185231999533120",
+        "171185232224976951",
+        "171198427799486487",
+        "171202773226356805",
+        "171207219865976978"
+      ]
+    },
+    {
+      "object_id": "171141215985598524",
+      "band": "i",
+      "ra": 34.53507705708443,
+      "dec": -4.45381787354005,
+      "galactic_b_deg": -59.3131197415998,
+      "max_offset_arcsec": 0.24572066344138815,
+      "sources": 12,
+      "visits": 12,
+      "nights": 8,
+      "difference_amplitude_njy": 3127.77294921875,
+      "difference_fraction": 0.5944472356632762,
+      "science_amplitude_njy": 7660.865234375,
+      "score": 1.6813506855804012,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 27303.439453125,
+          "difference": 2877.523193359375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 27058.650390625,
+          "difference": 2911.807861328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 33430.39453125,
+          "difference": 5263.08154296875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 32474.625,
+          "difference": 5260.21728515625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 32232.7890625,
+          "difference": 5816.364013671875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 31621.548828125,
+          "difference": 5666.89990234375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 34719.515625,
+          "difference": 6005.296142578125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 30311.677734375,
+          "difference": 4024.17822265625
+        }
+      ],
+      "source_ids": [
+        "171141215985598524",
+        "171141216252461163",
+        "171141216386678890",
+        "171145626157318247",
+        "171176412436234271",
+        "171185198203404389",
+        "171193991339442186",
+        "171193991461601362",
+        "171202791198425108",
+        "171211595771281443",
+        "171211595905499155",
+        "171281944081334344"
+      ]
+    },
+    {
+      "object_id": "171185198222802980",
+      "band": "i",
+      "ra": 35.315192349288466,
+      "dec": -4.624669459531746,
+      "galactic_b_deg": -58.93606282330497,
+      "max_offset_arcsec": 0.1935386810588429,
+      "sources": 7,
+      "visits": 7,
+      "nights": 5,
+      "difference_amplitude_njy": 1871.4100341796875,
+      "difference_fraction": 0.7503733367243223,
+      "science_amplitude_njy": 2158.885009765625,
+      "score": 1.677885789418924,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 2232.9739990234375,
+          "difference": 2331.70361328125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 2498.037109375,
+          "difference": 2600.8048095703125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 2349.18505859375,
+          "difference": 2493.971923828125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 3882.3896484375,
+          "difference": 3677.929443359375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 1723.504638671875,
+          "difference": 1806.5194091796875
+        }
+      ],
+      "source_ids": [
+        "171185198222802980",
+        "171185198357020721",
+        "171193991362510908",
+        "171193991476805744",
+        "171198395356020811",
+        "171211595898683407",
+        "171281944105451577"
+      ]
+    },
+    {
+      "object_id": "171141215984025733",
+      "band": "i",
+      "ra": 34.50934913702664,
+      "dec": -4.275994074101695,
+      "galactic_b_deg": -59.19335833047456,
+      "max_offset_arcsec": 0.14983089553531148,
+      "sources": 10,
+      "visits": 10,
+      "nights": 7,
+      "difference_amplitude_njy": 1380.2637939453125,
+      "difference_fraction": 0.6217779193829864,
+      "science_amplitude_njy": 701.06494140625,
+      "score": 1.6450697453985497,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 5808.0087890625,
+          "difference": -2575.03564453125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 5975.19580078125,
+          "difference": -2341.222900390625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 6016.167724609375,
+          "difference": -2129.0789794921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 5821.9619140625,
+          "difference": -2219.8662109375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 5816.02587890625,
+          "difference": -2396.444091796875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 5971.486328125,
+          "difference": -2131.353759765625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 6509.07373046875,
+          "difference": -1194.7718505859375
+        }
+      ],
+      "source_ids": [
+        "171141215984025733",
+        "171141216252461177",
+        "171141237252292779",
+        "171145626157842565",
+        "171185198205501566",
+        "171185198343389300",
+        "171193991462125709",
+        "171198395336622238",
+        "171202791202095250",
+        "171281944065605827"
+      ]
+    },
+    {
+      "object_id": "313967752438087854",
+      "band": "r",
+      "ra": 52.83939126772433,
+      "dec": -28.08072262239646,
+      "galactic_b_deg": -54.71921924111738,
+      "max_offset_arcsec": 0.4331436145269819,
+      "sources": 5,
+      "visits": 5,
+      "nights": 4,
+      "difference_amplitude_njy": 1717.4683837890625,
+      "difference_fraction": 0.8083805781602754,
+      "science_amplitude_njy": 4855.77978515625,
+      "score": 1.6167611563205508,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 17911.130859375,
+          "difference": 3039.619384765625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 17181.455078125,
+          "difference": 2796.687255859375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 13055.35107421875,
+          "difference": 1322.1510009765625
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 16811.5625,
+          "difference": 1452.470703125
+        }
+      ],
+      "source_ids": [
+        "171167586530623496",
+        "171185232224452615",
+        "171198427661598811",
+        "171198427795816554",
+        "171207219863355403"
+      ]
+    },
+    {
+      "object_id": "170666303732318257",
+      "band": "i",
+      "ra": 34.36287038851482,
+      "dec": -4.810153379486059,
+      "galactic_b_deg": -59.69609473897833,
+      "max_offset_arcsec": 0.3194460999728096,
+      "sources": 14,
+      "visits": 14,
+      "nights": 8,
+      "difference_amplitude_njy": 1987.06298828125,
+      "difference_fraction": 0.5520574662696117,
+      "science_amplitude_njy": 5753.720703125,
+      "score": 1.5614543120156248,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 32657.501953125,
+          "difference": 4292.59765625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 33498.890625,
+          "difference": 3443.573486328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 37899.58984375,
+          "difference": 4424.4765625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 34507.607421875,
+          "difference": 3558.67626953125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 32444.4931640625,
+          "difference": 3640.077880859375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 32145.869140625,
+          "difference": 3144.0244140625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 32283.044921875,
+          "difference": 3675.123046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 32439.80859375,
+          "difference": 2437.41357421875
+        }
+      ],
+      "source_ids": [
+        "171141215986647104",
+        "171141216120864839",
+        "171141216253509747",
+        "171141216387727450",
+        "171141237252816928",
+        "171145626158366760",
+        "171176412435185729",
+        "171185198187151414",
+        "171185198321893433",
+        "171193991322665000",
+        "171193991456358508",
+        "171198395146305608",
+        "171202791195279433",
+        "171281944077140082"
+      ]
+    },
+    {
+      "object_id": "171141215991890024",
+      "band": "i",
+      "ra": 35.192666980777744,
+      "dec": -4.354248046527308,
+      "galactic_b_deg": -58.81206997677952,
+      "max_offset_arcsec": 0.42180608835841643,
+      "sources": 11,
+      "visits": 11,
+      "nights": 7,
+      "difference_amplitude_njy": 1154.5164794921875,
+      "difference_fraction": 0.5899331059150471,
+      "science_amplitude_njy": 1170.900390625,
+      "score": 1.560816288415142,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 11317.1142578125,
+          "difference": -2166.21728515625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 11584.75,
+          "difference": -1472.2176513671875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 11100.80859375,
+          "difference": -1957.0294799804688
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 12220.2421875,
+          "difference": -1913.61181640625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 11658.9365234375,
+          "difference": -2318.859375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 11934.1728515625,
+          "difference": -1762.68212890625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 11049.341796875,
+          "difference": -2626.734130859375
+        }
+      ],
+      "source_ids": [
+        "171141215991890024",
+        "171141216126107790",
+        "171141216392970379",
+        "171145626165182577",
+        "171185198226473060",
+        "171185198361215066",
+        "171193991342588036",
+        "171193991480475748",
+        "171198395358118015",
+        "171202791219921044",
+        "171281944085528724"
+      ]
+    },
+    {
+      "object_id": "170666303867584537",
+      "band": "i",
+      "ra": 34.60456873623787,
+      "dec": -4.069041379265534,
+      "galactic_b_deg": -58.97359376179016,
+      "max_offset_arcsec": 0.2181818557560702,
+      "sources": 10,
+      "visits": 10,
+      "nights": 7,
+      "difference_amplitude_njy": 1681.2298583984375,
+      "difference_fraction": 0.5861400110379221,
+      "science_amplitude_njy": 1787.7734375,
+      "score": 1.550780702670996,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 19735.1513671875,
+          "difference": 3196.1907958984375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 19434.447265625,
+          "difference": 3622.3408203125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 20251.578125,
+          "difference": 2991.50146484375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 18463.8046875,
+          "difference": 1941.1109619140625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 18840.169921875,
+          "difference": 2868.3076171875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 18855.908203125,
+          "difference": 2283.317626953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 18721.234375,
+          "difference": 2183.179443359375
+        }
+      ],
+      "source_ids": [
+        "171141215984549918",
+        "171141216118767644",
+        "171141216237256775",
+        "171141216371474506",
+        "171145626141065346",
+        "171185198344962062",
+        "171193991343636531",
+        "171198395335573631",
+        "171202791222542398",
+        "171281944066130012"
+      ]
+    },
+    {
+      "object_id": "171141237252292787",
+      "band": "i",
+      "ra": 34.52567238831821,
+      "dec": -4.277984162929914,
+      "galactic_b_deg": -59.18444689548547,
+      "max_offset_arcsec": 0.26038904876762836,
+      "sources": 7,
+      "visits": 7,
+      "nights": 6,
+      "difference_amplitude_njy": 1382.758056640625,
+      "difference_fraction": 0.6320222836799317,
+      "science_amplitude_njy": 2927.541015625,
+      "score": 1.5481321010843927,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 26503.740234375,
+          "difference": -2841.086181640625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 28074.2734375,
+          "difference": -2224.736083984375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 27698.001953125,
+          "difference": -2512.0570068359375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 25146.732421875,
+          "difference": -1998.1019287109375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 26558.291015625,
+          "difference": -2150.92626953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 28024.240234375,
+          "difference": -1458.328125
+        }
+      ],
+      "source_ids": [
+        "171141237252292787",
+        "171145626157842569",
+        "171193991343112309",
+        "171193991462125711",
+        "171198395336622241",
+        "171202791202095253",
+        "171281944065605835"
+      ]
+    },
+    {
+      "object_id": "171141215967772788",
+      "band": "i",
+      "ra": 34.02050508947309,
+      "dec": -4.239350026953541,
+      "galactic_b_deg": -59.4755724908919,
+      "max_offset_arcsec": 0.22813527936391303,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 1217.004638671875,
+      "difference_fraction": 0.6138843926311351,
+      "science_amplitude_njy": 1652.24609375,
+      "score": 1.5037035230046467,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 11123.14599609375,
+          "difference": 2558.9903564453125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 11333.447265625,
+          "difference": 2416.5654296875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 9962.189453125,
+          "difference": 1548.3656005859375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 10740.5146484375,
+          "difference": 1499.502197265625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 10837.271484375,
+          "difference": 2583.2626953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 9681.201171875,
+          "difference": 1366.258056640625
+        }
+      ],
+      "source_ids": [
+        "171141215967772788",
+        "171141216101990512",
+        "171141216236208145",
+        "171141237229748661",
+        "171145626135298184",
+        "171193991324238503",
+        "171198395329282897",
+        "171202791201046556",
+        "171281944060362775"
+      ]
+    },
+    {
+      "object_id": "171141216165429327",
+      "band": "i",
+      "ra": 34.99994705292196,
+      "dec": -5.5136770693042605,
+      "galactic_b_deg": -59.809833033353414,
+      "max_offset_arcsec": 0.208666636701533,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1201.162109375,
+      "difference_fraction": 0.6674951633341383,
+      "science_amplitude_njy": 3020.7373046875,
+      "score": 1.4925645598674584,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 11476.8525390625,
+          "difference": 2667.208740234375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 9857.1220703125,
+          "difference": 2120.321044921875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 9535.5791015625,
+          "difference": 1799.5068359375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 9128.912109375,
+          "difference": 1466.046630859375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 8456.115234375,
+          "difference": 1780.2142333984375
+        }
+      ],
+      "source_ids": [
+        "171141216165429327",
+        "171141216279199835",
+        "171145624618532968",
+        "171193991336820741",
+        "171198395185627228",
+        "171202791190036532"
+      ]
+    },
+    {
+      "object_id": "171141215990317149",
+      "band": "i",
+      "ra": 35.0567269432069,
+      "dec": -4.272240716683962,
+      "galactic_b_deg": -58.83815410182783,
+      "max_offset_arcsec": 0.16459979048054568,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1665.925048828125,
+      "difference_fraction": 0.8600237729343214,
+      "science_amplitude_njy": 1288.90234375,
+      "score": 1.489604870439324,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 21925.806640625,
+          "difference": 3092.775634765625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 23214.708984375,
+          "difference": 1937.068603515625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 23130.609375,
+          "difference": 1426.8505859375
+        }
+      ],
+      "source_ids": [
+        "171141215990317149",
+        "171193991346257962",
+        "171202791219920920"
+      ]
+    },
+    {
+      "object_id": "171141216008667235",
+      "band": "i",
+      "ra": 34.58540863442222,
+      "dec": -5.074059868128173,
+      "galactic_b_deg": -59.75241243253551,
+      "max_offset_arcsec": 0.16923744336657923,
+      "sources": 14,
+      "visits": 14,
+      "nights": 8,
+      "difference_amplitude_njy": 2972.04345703125,
+      "difference_fraction": 0.5198416462017238,
+      "science_amplitude_njy": 7560.078125,
+      "score": 1.470334212689668,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 45045.19140625,
+          "difference": -5379.376953125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 45851.216796875,
+          "difference": -4892.60791015625
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 51137.4921875,
+          "difference": -6233.94921875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 45645.36328125,
+          "difference": -6754.5703125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 45550.8046875,
+          "difference": -5567.074462890625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 44213.6953125,
+          "difference": -5578.04296875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 44638.3984375,
+          "difference": -5856.37548828125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 43577.4140625,
+          "difference": -7864.6513671875
+        }
+      ],
+      "source_ids": [
+        "171141216008667235",
+        "171141216142884964",
+        "171141216275529827",
+        "171141216409747556",
+        "171141237254389945",
+        "171145624615387289",
+        "171145626159939798",
+        "171176412438331465",
+        "171185198183481482",
+        "171193991334723680",
+        "171193991456882820",
+        "171198395163607160",
+        "171202791194230920",
+        "171281944080285843"
+      ]
+    },
+    {
+      "object_id": "170666303717113900",
+      "band": "i",
+      "ra": 34.32759869903214,
+      "dec": -4.061742470378323,
+      "galactic_b_deg": -59.14406488256188,
+      "max_offset_arcsec": 0.27649139506705045,
+      "sources": 13,
+      "visits": 13,
+      "nights": 7,
+      "difference_amplitude_njy": 1301.957763671875,
+      "difference_fraction": 0.5532652315726494,
+      "science_amplitude_njy": 2120.669921875,
+      "score": 1.4638022117997915,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 30918.7265625,
+          "difference": 3197.577880859375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 29698.685546875,
+          "difference": 2353.225341796875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 29979.5947265625,
+          "difference": 2628.537353515625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 29886.6552734375,
+          "difference": 2292.82861328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 31819.35546875,
+          "difference": 2482.401123046875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 30565.560546875,
+          "difference": 2133.244873046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 30109.7109375,
+          "difference": 1895.6201171875
+        }
+      ],
+      "source_ids": [
+        "171141215968297034",
+        "171141216102514762",
+        "171141216236732417",
+        "171141216370950145",
+        "171141237638692886",
+        "171145626137395208",
+        "171185198207598687",
+        "171185198343913485",
+        "171193991327907869",
+        "171193991461077082",
+        "171198395335049231",
+        "171202791202619507",
+        "171281944064032857"
+      ]
+    },
+    {
+      "object_id": "171145624618532929",
+      "band": "i",
+      "ra": 34.91802281671373,
+      "dec": -5.5103055821405595,
+      "galactic_b_deg": -59.86165691598062,
+      "max_offset_arcsec": 0.24416127550334926,
+      "sources": 4,
+      "visits": 4,
+      "nights": 4,
+      "difference_amplitude_njy": 1063.5694580078125,
+      "difference_fraction": 0.7272386342996949,
+      "science_amplitude_njy": 2437.774658203125,
+      "score": 1.4544772685993899,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 2799.503173828125,
+          "difference": 1335.2071533203125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 5220.41796875,
+          "difference": 2398.776611328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 2882.30859375,
+          "difference": 1450.1246337890625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 2782.643310546875,
+          "difference": 1474.8284912109375
+        }
+      ],
+      "source_ids": [
+        "171145624618532929",
+        "171176412460351530",
+        "171198395185627189",
+        "171202791190036494"
+      ]
+    },
+    {
+      "object_id": "171141216033308688",
+      "band": "i",
+      "ra": 35.1897518851859,
+      "dec": -5.59209393859968,
+      "galactic_b_deg": -59.741724366074486,
+      "max_offset_arcsec": 0.2267618395796666,
+      "sources": 8,
+      "visits": 8,
+      "nights": 6,
+      "difference_amplitude_njy": 1314.9908447265625,
+      "difference_fraction": 0.5933746689658979,
+      "science_amplitude_njy": 839.462646484375,
+      "score": 1.4534651652593304,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 5567.671875,
+          "difference": 2258.560302734375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 6143.926025390625,
+          "difference": 1917.7613525390625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 6113.3857421875,
+          "difference": 2537.1741943359375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 5996.75732421875,
+          "difference": 2267.16552734375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 5522.17724609375,
+          "difference": 2173.684326171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 5304.46337890625,
+          "difference": 1222.183349609375
+        }
+      ],
+      "source_ids": [
+        "171172011916656740",
+        "171185198194491467",
+        "171185198328709180",
+        "171193991336820825",
+        "171193991471562770",
+        "171198395190870074",
+        "171202791189512275",
+        "171281944103878739"
+      ]
+    },
+    {
+      "object_id": "171141237265924176",
+      "band": "i",
+      "ra": 34.49453257343034,
+      "dec": -5.618379376583932,
+      "galactic_b_deg": -60.222083179205086,
+      "max_offset_arcsec": 0.2269901753932228,
+      "sources": 10,
+      "visits": 10,
+      "nights": 7,
+      "difference_amplitude_njy": 1260.8990478515625,
+      "difference_fraction": 0.5481801441458003,
+      "science_amplitude_njy": 2402.7607421875,
+      "score": 1.4503483350733275,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 10584.9189453125,
+          "difference": 1873.3536376953125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 11836.26220703125,
+          "difference": 2218.8206787109375
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 12741.8173828125,
+          "difference": 2667.54541015625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 12060.5615234375,
+          "difference": 2126.0371704101562
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 12898.94970703125,
+          "difference": 2917.5191650390625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 12187.01953125,
+          "difference": 2300.154541015625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 12987.6796875,
+          "difference": 3134.252685546875
+        }
+      ],
+      "source_ids": [
+        "171141237265924176",
+        "171145624616435798",
+        "171145626306215947",
+        "171176412454584379",
+        "171185198180859936",
+        "171185198315601948",
+        "171193991317946462",
+        "171193991452688401",
+        "171198395164131432",
+        "171281944096538693"
+      ]
+    },
+    {
+      "object_id": "170666303717638322",
+      "band": "i",
+      "ra": 34.661377858167604,
+      "dec": -4.090810183110936,
+      "galactic_b_deg": -58.95403146739224,
+      "max_offset_arcsec": 0.239489021724268,
+      "sources": 14,
+      "visits": 14,
+      "nights": 9,
+      "difference_amplitude_njy": 1983.92138671875,
+      "difference_fraction": 0.48067078843833644,
+      "science_amplitude_njy": 910.0859375,
+      "score": 1.4420123653150094,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 16130.66162109375,
+          "difference": -3163.92236328125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 16269.6728515625,
+          "difference": -3572.365966796875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 2,
+          "science": 16137.27392578125,
+          "difference": -4076.9600830078125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 16076.6572265625,
+          "difference": -4127.401611328125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 15758.2119140625,
+          "difference": -4154.162109375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 15638.2314453125,
+          "difference": -3929.24169921875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 15761.357421875,
+          "difference": -4174.64501953125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 15359.5869140625,
+          "difference": -5147.84375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 15435.119140625,
+          "difference": -4239.810546875
+        }
+      ],
+      "source_ids": [
+        "171141215984550034",
+        "171141216118767765",
+        "171141216237256885",
+        "171141216371474612",
+        "171145626161512587",
+        "171176412424175725",
+        "171176412558917736",
+        "171185198207074415",
+        "171185198344962166",
+        "171193991343636676",
+        "171198395337146516",
+        "171202791222542528",
+        "171211595774951474",
+        "171281944066130200"
+      ]
+    },
+    {
+      "object_id": "170028497481760921",
+      "band": "g",
+      "ra": 62.178636444873206,
+      "dec": -49.349378053813574,
+      "galactic_b_deg": -46.37563049024007,
+      "max_offset_arcsec": 0.09715631000758788,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 4546.9833984375,
+      "difference_fraction": 0.8302978372826226,
+      "science_amplitude_njy": 6289.2021484375,
+      "score": 1.4381180395880586,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 15185.66796875,
+          "difference": 5476.328125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 17858.947265625,
+          "difference": 5642.6376953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 11569.7451171875,
+          "difference": 1095.654296875
+        }
+      ],
+      "source_ids": [
+        "171194008846991381",
+        "171202807465509126",
+        "171281956408394096"
+      ]
+    },
+    {
+      "object_id": "171141216235683962",
+      "band": "i",
+      "ra": 34.370823658171794,
+      "dec": -3.871363898217974,
+      "galactic_b_deg": -58.96950844570339,
+      "max_offset_arcsec": 0.2362856177293347,
+      "sources": 4,
+      "visits": 4,
+      "nights": 4,
+      "difference_amplitude_njy": 1073.7503662109375,
+      "difference_fraction": 0.7183581492101698,
+      "science_amplitude_njy": 862.90087890625,
+      "score": 1.4367162984203397,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 5264.31201171875,
+          "difference": -2428.2861328125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 6127.212890625,
+          "difference": -1469.1348876953125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 5373.15283203125,
+          "difference": -1354.5357666015625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 5919.9130859375,
+          "difference": -1520.322021484375
+        }
+      ],
+      "source_ids": [
+        "171141216235683962",
+        "171145626139492507",
+        "171193991327907964",
+        "171281944064557181"
+      ]
+    },
+    {
+      "object_id": "171141216522993675",
+      "band": "r",
+      "ra": 52.82366861900141,
+      "dec": -27.34110173092511,
+      "galactic_b_deg": -54.622315677999836,
+      "max_offset_arcsec": 0.057187575642066155,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 1598.0208740234375,
+      "difference_fraction": 0.7106473354403424,
+      "science_amplitude_njy": 2849.1640625,
+      "score": 1.4212946708806848,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 5969.1142578125,
+          "difference": 3505.77099609375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 3447.34326171875,
+          "difference": 2275.8028564453125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 2,
+          "science": 3713.7833251953125,
+          "difference": 2221.56396484375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 3119.9501953125,
+          "difference": 1907.7501220703125
+        }
+      ],
+      "source_ids": [
+        "171185232018407444",
+        "171198427667890305",
+        "171198427803680794",
+        "171202773247852554",
+        "171202816291897352",
+        "171207219890094114"
+      ]
+    },
+    {
+      "object_id": "171141216148127831",
+      "band": "i",
+      "ra": 35.464140258116494,
+      "dec": -4.873744534584718,
+      "galactic_b_deg": -59.02457342446851,
+      "max_offset_arcsec": 0.14349080552604593,
+      "sources": 11,
+      "visits": 11,
+      "nights": 8,
+      "difference_amplitude_njy": 1694.970947265625,
+      "difference_fraction": 0.502379365761519,
+      "science_amplitude_njy": 1644.620361328125,
+      "score": 1.4209434250326678,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 2260.790771484375,
+          "difference": 2159.0947265625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 2457.8740234375,
+          "difference": 2403.921142578125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 3142.223876953125,
+          "difference": 3153.822021484375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 3871.5107421875,
+          "difference": 3854.065673828125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 3717.5679931640625,
+          "difference": 3593.950927734375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 3905.4111328125,
+          "difference": 3776.3974609375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 3503.9208984375,
+          "difference": 3609.686279296875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 2356.41015625,
+          "difference": 2276.430419921875
+        }
+      ],
+      "source_ids": [
+        "171141216148127831",
+        "171145624626921475",
+        "171145626181959793",
+        "171176412465070103",
+        "171185198222278703",
+        "171185198356496414",
+        "171193991363559426",
+        "171193991496728642",
+        "171202791213629551",
+        "171211595762892846",
+        "171281944107024469"
+      ]
+    },
+    {
+      "object_id": "313677517229129746",
+      "band": "r",
+      "ra": 53.615987723510415,
+      "dec": -27.21254862725019,
+      "galactic_b_deg": -53.90658138631339,
+      "max_offset_arcsec": 0.3690163864167285,
+      "sources": 4,
+      "visits": 4,
+      "nights": 4,
+      "difference_amplitude_njy": 1057.8809814453125,
+      "difference_fraction": 0.7060992323126386,
+      "science_amplitude_njy": 1986.208984375,
+      "score": 1.4121984646252772,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 22263.25390625,
+          "difference": 2190.722900390625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 22466.154296875,
+          "difference": 1132.8419189453125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 20479.9453125,
+          "difference": 1666.4755859375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 22403.654296875,
+          "difference": 1329.9332275390625
+        }
+      ],
+      "source_ids": [
+        "171185232036233238",
+        "171198427690959001",
+        "171202773255192677",
+        "171207219889045605"
+      ]
+    },
+    {
+      "object_id": "171145626161512592",
+      "band": "i",
+      "ra": 34.69276780903721,
+      "dec": -4.145998795352886,
+      "galactic_b_deg": -58.97627792573926,
+      "max_offset_arcsec": 0.15708305739246226,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1315.3369140625,
+      "difference_fraction": 0.6309538908581238,
+      "science_amplitude_njy": 1367.962890625,
+      "score": 1.410855790626748,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 8004.0302734375,
+          "difference": -1300.932861328125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 7674.0556640625,
+          "difference": -1820.7938232421875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 6900.679931640625,
+          "difference": -2204.1473388671875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 6923.90185546875,
+          "difference": -2084.679931640625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 6636.0673828125,
+          "difference": -2616.269775390625
+        }
+      ],
+      "source_ids": [
+        "171145626161512592",
+        "171185198207074416",
+        "171193991343112337",
+        "171193991477854387",
+        "171198395337146525",
+        "171281944081858704"
+      ]
+    },
+    {
+      "object_id": "313637935274000406",
+      "band": "i",
+      "ra": 58.94618895930477,
+      "dec": -49.862581073572244,
+      "galactic_b_deg": -48.288539798555874,
+      "max_offset_arcsec": 0.10917080850869389,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 32835.287109375,
+      "difference_fraction": 0.8060239449277019,
+      "science_amplitude_njy": 61599.84375,
+      "score": 1.3960744247318784,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 298478.3125,
+          "difference": 40737.359375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 326805.0,
+          "difference": 44922.28515625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 265205.15625,
+          "difference": 12086.998046875
+        }
+      ],
+      "source_ids": [
+        "171202807592910927",
+        "171211606103425029",
+        "171281956750229549"
+      ]
+    },
+    {
+      "object_id": "171141237231321156",
+      "band": "i",
+      "ra": 34.080653615790844,
+      "dec": -4.42658089829251,
+      "galactic_b_deg": -59.58225041273391,
+      "max_offset_arcsec": 0.16591506977494863,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1315.4578857421875,
+      "difference_fraction": 0.623054427633051,
+      "science_amplitude_njy": 1699.4287109375,
+      "score": 1.3931920538697253,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 18609.287109375,
+          "difference": 2066.60693359375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 19375.53515625,
+          "difference": 2111.304931640625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 19437.4228515625,
+          "difference": 2418.892578125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 17737.994140625,
+          "difference": 1807.1112060546875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 19340.09765625,
+          "difference": 3122.569091796875
+        }
+      ],
+      "source_ids": [
+        "171141237231321156",
+        "171145626136346679",
+        "171193991322140697",
+        "171193991458455643",
+        "171202791199473796",
+        "171281944059838598"
+      ]
+    },
+    {
+      "object_id": "171141215972491429",
+      "band": "i",
+      "ra": 34.737292985634845,
+      "dec": -3.8883327994219394,
+      "galactic_b_deg": -58.74999371801885,
+      "max_offset_arcsec": 0.30523970794562433,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 1010.0028076171875,
+      "difference_fraction": 0.6896787907681932,
+      "science_amplitude_njy": 1047.84716796875,
+      "score": 1.3793575815363863,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 7382.74072265625,
+          "difference": -2180.482421875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 8430.587890625,
+          "difference": -1170.4796142578125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 7641.20166015625,
+          "difference": -1267.874267578125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 7812.6650390625,
+          "difference": -1661.0335693359375
+        }
+      ],
+      "source_ids": [
+        "171141215972491429",
+        "171141216106709139",
+        "171141237658615916",
+        "171198395339243674",
+        "171202791224115334",
+        "171281944066654371"
+      ]
+    },
+    {
+      "object_id": "170666303737561186",
+      "band": "i",
+      "ra": 35.14367765494038,
+      "dec": -4.251074754669313,
+      "galactic_b_deg": -58.76568642775716,
+      "max_offset_arcsec": 0.2039407326819717,
+      "sources": 15,
+      "visits": 15,
+      "nights": 10,
+      "difference_amplitude_njy": 1968.24462890625,
+      "difference_fraction": 0.43546232434976084,
+      "science_amplitude_njy": 1995.6357421875,
+      "score": 1.3770527801362458,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 10732.28857421875,
+          "difference": -4472.192138671875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 10876.0947265625,
+          "difference": -4510.58349609375
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 9324.298828125,
+          "difference": -6124.23486328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 10772.474609375,
+          "difference": -4374.341796875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 10857.8759765625,
+          "difference": -4529.20947265625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 10579.31201171875,
+          "difference": -4714.403076171875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 10705.814453125,
+          "difference": -4693.353515625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 11007.23828125,
+          "difference": -4356.04248046875
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 10627.0341796875,
+          "difference": -4971.2421875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 11319.9345703125,
+          "difference": -4155.990234375
+        }
+      ],
+      "source_ids": [
+        "171141215990317213",
+        "171141216124534917",
+        "171141216258752625",
+        "171141216392970364",
+        "171145626165182562",
+        "171167604968783925",
+        "171176412442001476",
+        "171185198226997361",
+        "171185198361215070",
+        "171193991346258045",
+        "171193991481000090",
+        "171198395358117997",
+        "171202791219921047",
+        "171211595904450616",
+        "171281944083955886"
+      ]
+    },
+    {
+      "object_id": "171141216373571761",
+      "band": "i",
+      "ra": 34.668174423407436,
+      "dec": -3.738507877550659,
+      "galactic_b_deg": -58.67855633488269,
+      "max_offset_arcsec": 0.07680369791507183,
+      "sources": 5,
+      "visits": 5,
+      "nights": 5,
+      "difference_amplitude_njy": 1001.846923828125,
+      "difference_fraction": 0.6154108370279644,
+      "science_amplitude_njy": 1821.0068359375,
+      "score": 1.376100465684573,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 11275.64453125,
+          "difference": -2387.1845703125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 12128.41796875,
+          "difference": -1791.5362548828125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 10355.0537109375,
+          "difference": -1627.931884765625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 12176.060546875,
+          "difference": -1385.337646484375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 11627.009765625,
+          "difference": -1440.74365234375
+        }
+      ],
+      "source_ids": [
+        "171141216373571761",
+        "171145626141589640",
+        "171193991344161039",
+        "171198395339243650",
+        "171202791224639626"
+      ]
+    },
+    {
+      "object_id": "171145619185336378",
+      "band": "z",
+      "ra": 35.08630445087897,
+      "dec": -4.4849676415044755,
+      "galactic_b_deg": -58.980318508118415,
+      "max_offset_arcsec": 0.07855612441177726,
+      "sources": 4,
+      "visits": 4,
+      "nights": 4,
+      "difference_amplitude_njy": 2774.0849609375,
+      "difference_fraction": 0.6871872394922388,
+      "science_amplitude_njy": 1902.1015625,
+      "score": 1.3743744789844776,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 63332.5,
+          "difference": 3589.21826171875
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 64272.70703125,
+          "difference": 3183.11376953125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 64331.73828125,
+          "difference": 5957.19873046875
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 65234.6015625,
+          "difference": 4484.52001953125
+        }
+      ],
+      "source_ids": [
+        "171145619185336378",
+        "171172005693882379",
+        "171198401602387982",
+        "171207188837040152"
+      ]
+    },
+    {
+      "object_id": "171141216569655304",
+      "band": "r",
+      "ra": 52.12544798403061,
+      "dec": -28.64774141110234,
+      "galactic_b_deg": -55.4167606598513,
+      "max_offset_arcsec": 0.037923141559961106,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 3472.4892578125,
+      "difference_fraction": 0.6126184097928558,
+      "science_amplitude_njy": 10886.39453125,
+      "score": 1.3698564085646483,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 18182.384765625,
+          "difference": 8174.49365234375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 14955.0107421875,
+          "difference": 7206.94775390625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 8053.572998046875,
+          "difference": 5546.427734375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 9835.1513671875,
+          "difference": 5668.2744140625
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 7295.990234375,
+          "difference": 4702.00439453125
+        }
+      ],
+      "source_ids": [
+        "171167586543206457",
+        "171185232204529751",
+        "171198427637481497",
+        "171198427771699262",
+        "171202773532540992",
+        "171207219838189657"
+      ]
+    },
+    {
+      "object_id": "171141216010240136",
+      "band": "z",
+      "ra": 34.75945599204281,
+      "dec": -5.429144726847936,
+      "galactic_b_deg": -59.905747532727645,
+      "max_offset_arcsec": 0.17155336254346415,
+      "sources": 8,
+      "visits": 8,
+      "nights": 5,
+      "difference_amplitude_njy": 2130.845703125,
+      "difference_fraction": 0.6103744602805433,
+      "science_amplitude_njy": 3362.10546875,
+      "score": 1.3648387849170402,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 26074.650390625,
+          "difference": -2852.267578125
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 2,
+          "science": 27767.490234375,
+          "difference": -4270.3548583984375
+        },
+        {
+          "utc_date": "2026-11-08",
+          "visits": 1,
+          "science": 28618.396484375,
+          "difference": -4983.11328125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 3,
+          "science": 28410.3046875,
+          "difference": -3491.046630859375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 29436.755859375,
+          "difference": -3180.91796875
+        }
+      ],
+      "source_ids": [
+        "171145617637638346",
+        "171172005666619491",
+        "171172005799788666",
+        "171180792768102457",
+        "171198398654840953",
+        "171198401461878866",
+        "171198401595572342",
+        "171207188966015066"
+      ]
+    },
+    {
+      "object_id": "170666303776358414",
+      "band": "i",
+      "ra": 34.451065601384784,
+      "dec": -5.652702538917005,
+      "galactic_b_deg": -60.27642666183122,
+      "max_offset_arcsec": 0.174307807534781,
+      "sources": 7,
+      "visits": 7,
+      "nights": 6,
+      "difference_amplitude_njy": 2907.4443359375,
+      "difference_fraction": 0.556354792383154,
+      "science_amplitude_njy": 4204.158203125,
+      "score": 1.3627853572908002,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 22531.08984375,
+          "difference": 5802.0546875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 24844.224609375,
+          "difference": 5281.0546875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 23763.755859375,
+          "difference": 5199.604736328125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 23577.525390625,
+          "difference": 5252.15869140625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 22820.75,
+          "difference": 5193.0517578125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 20640.06640625,
+          "difference": 2894.6103515625
+        }
+      ],
+      "source_ids": [
+        "171172011903549576",
+        "171176412454584377",
+        "171185198180859909",
+        "171185198314029154",
+        "171193991317946443",
+        "171198395164131427",
+        "171281944096014388"
+      ]
+    },
+    {
+      "object_id": "171145619181666325",
+      "band": "z",
+      "ra": 34.78918248368472,
+      "dec": -4.655185234186647,
+      "galactic_b_deg": -59.30251660740228,
+      "max_offset_arcsec": 0.07693747619057745,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 2705.97998046875,
+      "difference_fraction": 0.6766185779476629,
+      "science_amplitude_njy": 370.21875,
+      "score": 1.3532371558953258,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 46837.9609375,
+          "difference": 3914.575439453125
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 46862.52734375,
+          "difference": 2794.21826171875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 3,
+          "science": 46744.7421875,
+          "difference": 4083.96337890625
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 47114.9609375,
+          "difference": 5500.1982421875
+        }
+      ],
+      "source_ids": [
+        "171145619181666325",
+        "171172005806080043",
+        "171198398843584550",
+        "171198401465024566",
+        "171198401600290819",
+        "171207188834943017"
+      ]
+    },
+    {
+      "object_id": "171141215997132893",
+      "band": "i",
+      "ra": 35.935718352804805,
+      "dec": -3.969436872881448,
+      "galactic_b_deg": -58.035465092572736,
+      "max_offset_arcsec": 0.09902228898150527,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 3229.9169921875,
+      "difference_fraction": 0.7571699624143288,
+      "science_amplitude_njy": 2624.0859375,
+      "score": 1.3114568448666346,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 28473.671875,
+          "difference": -4265.775390625
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 27216.193359375,
+          "difference": -6705.5341796875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 29840.279296875,
+          "difference": -3475.6171875
+        }
+      ],
+      "source_ids": [
+        "171202791242989712",
+        "171207217810243647",
+        "171281944110694551"
+      ]
+    },
+    {
+      "object_id": "170666303718162517",
+      "band": "i",
+      "ra": 34.881857892018154,
+      "dec": -4.020719806335992,
+      "galactic_b_deg": -58.7590686133063,
+      "max_offset_arcsec": 0.11344733934362829,
+      "sources": 13,
+      "visits": 13,
+      "nights": 9,
+      "difference_amplitude_njy": 1819.05517578125,
+      "difference_fraction": 0.4366162386538143,
+      "science_amplitude_njy": 1774.3028564453125,
+      "score": 1.309848715961443,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 720.4674072265625,
+          "difference": -3347.07861328125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 139.85501098632812,
+          "difference": -3963.201171875
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": -75.30606079101562,
+          "difference": -4166.25634765625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": -376.9800720214844,
+          "difference": -4492.129638671875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 75.21941947937012,
+          "difference": -4059.606689453125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": -97.8975601196289,
+          "difference": -4195.720703125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": -73.81147003173828,
+          "difference": -4228.919921875
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": -1053.83544921875,
+          "difference": -5166.1337890625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 83.70418548583984,
+          "difference": -3943.11865234375
+        }
+      ],
+      "source_ids": [
+        "171141215988220059",
+        "171141216122437760",
+        "171141216375144618",
+        "171145626162036870",
+        "171167604969308212",
+        "171185198227521608",
+        "171185198365409370",
+        "171193991345209469",
+        "171193991479951471",
+        "171198395340816501",
+        "171202791224115338",
+        "171211595774427189",
+        "171281944082382985"
+      ]
+    },
+    {
+      "object_id": "313756678572998841",
+      "band": "r",
+      "ra": 52.079174869382,
+      "dec": -29.06990830302258,
+      "galactic_b_deg": -55.50665413634681,
+      "max_offset_arcsec": 0.17977635114113535,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1959.87353515625,
+      "difference_fraction": 0.5757367902031449,
+      "science_amplitude_njy": 3747.1640625,
+      "score": 1.287386600041767,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 18075.6640625,
+          "difference": 4721.587890625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 17181.841796875,
+          "difference": 4104.90771484375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 15706.01025390625,
+          "difference": 2761.71435546875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 16412.978515625,
+          "difference": 3404.11376953125
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 14328.5,
+          "difference": 2829.171875
+        }
+      ],
+      "source_ids": [
+        "171167586565226544",
+        "171185232202432514",
+        "171198427617558587",
+        "171198427751776327",
+        "171202773528346736",
+        "171207219821936669"
+      ]
+    },
+    {
+      "object_id": "171141211847393357",
+      "band": "g",
+      "ra": 9.939402462372744,
+      "dec": -43.46064253170572,
+      "galactic_b_deg": -73.49756838148626,
+      "max_offset_arcsec": 0.08551811750316168,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 3877.1363525390625,
+      "difference_fraction": 0.7350181748722769,
+      "science_amplitude_njy": 5168.240234375,
+      "score": 1.2730888233653295,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 6683.46728515625,
+          "difference": 5466.392578125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 7825.91552734375,
+          "difference": 5274.885009765625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 2657.67529296875,
+          "difference": 1589.2562255859375
+        }
+      ],
+      "source_ids": [
+        "171202779914698824",
+        "171211594978033714",
+        "171211595114348577",
+        "171281928913682526"
+      ]
+    },
+    {
+      "object_id": "170666303718162516",
+      "band": "i",
+      "ra": 34.9086691763858,
+      "dec": -4.01381655454462,
+      "galactic_b_deg": -58.73657148726454,
+      "max_offset_arcsec": 0.357137556041914,
+      "sources": 13,
+      "visits": 13,
+      "nights": 8,
+      "difference_amplitude_njy": 2039.08642578125,
+      "difference_fraction": 0.4441492819697449,
+      "science_amplitude_njy": 3473.6015625,
+      "score": 1.2562438765597705,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 24834.65234375,
+          "difference": 3291.26953125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 25888.212890625,
+          "difference": 3759.057861328125
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 26447.205078125,
+          "difference": 4150.123046875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 26720.763671875,
+          "difference": 4597.11328125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 27152.5068359375,
+          "difference": 5033.779052734375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 26264.25,
+          "difference": 4584.87353515625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 28308.25390625,
+          "difference": 4955.800048828125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 27398.271484375,
+          "difference": 5330.35595703125
+        }
+      ],
+      "source_ids": [
+        "171141215988219973",
+        "171141216122437689",
+        "171141237660188677",
+        "171145626162036807",
+        "171176412440428546",
+        "171185198227521550",
+        "171185198365409317",
+        "171193991345209430",
+        "171193991479951396",
+        "171198395340816455",
+        "171211595774427176",
+        "171211595904974894",
+        "171281944082382889"
+      ]
+    },
+    {
+      "object_id": "171141216033308708",
+      "band": "i",
+      "ra": 35.25266565907961,
+      "dec": -5.604627982032134,
+      "galactic_b_deg": -59.7089575828876,
+      "max_offset_arcsec": 0.1654710924485537,
+      "sources": 7,
+      "visits": 7,
+      "nights": 6,
+      "difference_amplitude_njy": 1964.0028076171875,
+      "difference_fraction": 0.5118262086995222,
+      "science_amplitude_njy": 3375.375,
+      "score": 1.2537130482970817,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 19735.0693359375,
+          "difference": 3641.0260009765625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 20130.546875,
+          "difference": 3772.622802734375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 19642.3046875,
+          "difference": 3688.796630859375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 20194.078125,
+          "difference": 3901.8681640625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 23017.6796875,
+          "difference": 5605.02880859375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 20630.552734375,
+          "difference": 4398.6494140625
+        }
+      ],
+      "source_ids": [
+        "171185198195539976",
+        "171185198328709204",
+        "171193991471562811",
+        "171198395190870101",
+        "171202791189512294",
+        "171211595738775584",
+        "171281944103878765"
+      ]
+    },
+    {
+      "object_id": "171141216300171393",
+      "band": "i",
+      "ra": 35.22669518690211,
+      "dec": -5.5024295837401995,
+      "galactic_b_deg": -59.65055471187486,
+      "max_offset_arcsec": 0.22566191432679394,
+      "sources": 7,
+      "visits": 7,
+      "nights": 6,
+      "difference_amplitude_njy": 1200.25927734375,
+      "difference_fraction": 0.5073837245889163,
+      "science_amplitude_njy": 1019.93359375,
+      "score": 1.2428312290356756,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 10588.583984375,
+          "difference": -2347.8941650390625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 10977.982421875,
+          "difference": -1990.293212890625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 11353.8955078125,
+          "difference": -2383.275634765625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 10333.9619140625,
+          "difference": -2051.91552734375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 10823.3779296875,
+          "difference": -3190.552490234375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 11046.8388671875,
+          "difference": -2809.824462890625
+        }
+      ],
+      "source_ids": [
+        "171185198196064359",
+        "171185198333952126",
+        "171193991471562928",
+        "171198395190870153",
+        "171202791191085204",
+        "171211595872993337",
+        "171281944103878800"
+      ]
+    },
+    {
+      "object_id": "171145626160463908",
+      "band": "i",
+      "ra": 34.7808279196937,
+      "dec": -4.712385410144214,
+      "galactic_b_deg": -59.351338883658045,
+      "max_offset_arcsec": 0.1674225820168982,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 1371.012451171875,
+      "difference_fraction": 0.5072501394828655,
+      "science_amplitude_njy": 3540.68359375,
+      "score": 1.2425040136886152,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 20686.1875,
+          "difference": 1733.3656005859375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 23766.80859375,
+          "difference": 3104.3780517578125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 21977.5,
+          "difference": 3057.8072509765625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 20786.623046875,
+          "difference": 2629.9610595703125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 20226.125,
+          "difference": 2775.705078125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 20287.833984375,
+          "difference": 2459.892822265625
+        }
+      ],
+      "source_ids": [
+        "171145626160463908",
+        "171185198204452883",
+        "171185198338670630",
+        "171193991340490770",
+        "171193991473659976",
+        "171198395166228537",
+        "171198395353399344",
+        "171202791197900807",
+        "171281944079237239"
+      ]
+    },
+    {
+      "object_id": "170666303764299855",
+      "band": "i",
+      "ra": 35.41001888139755,
+      "dec": -5.388706599721176,
+      "galactic_b_deg": -59.44379291717608,
+      "max_offset_arcsec": 0.18385024436190345,
+      "sources": 5,
+      "visits": 5,
+      "nights": 5,
+      "difference_amplitude_njy": 1244.3292236328125,
+      "difference_fraction": 0.5551950251782433,
+      "science_amplitude_njy": 1086.522216796875,
+      "score": 1.2414538170682592,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 4711.32373046875,
+          "difference": -2123.057861328125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 3692.733154296875,
+          "difference": -3119.959228515625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 4253.15185546875,
+          "difference": -2241.2470703125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 3624.801513671875,
+          "difference": -2993.08251953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 4680.9775390625,
+          "difference": -1875.6300048828125
+        }
+      ],
+      "source_ids": [
+        "171176412462972995",
+        "171185198197637223",
+        "171198395191394446",
+        "171211595874041913",
+        "171281944104403074"
+      ]
+    },
+    {
+      "object_id": "171141216240926854",
+      "band": "i",
+      "ra": 34.70781467706112,
+      "dec": -3.9765018306906037,
+      "galactic_b_deg": -58.8365774708933,
+      "max_offset_arcsec": 0.26475162184423484,
+      "sources": 14,
+      "visits": 14,
+      "nights": 9,
+      "difference_amplitude_njy": 5584.75,
+      "difference_fraction": 0.41345883561429914,
+      "science_amplitude_njy": 9206.890625,
+      "score": 1.2403765068428974,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 76176.0,
+          "difference": -13491.6328125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 79695.453125,
+          "difference": -12058.765625
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 2,
+          "science": 84350.53125,
+          "difference": -13641.44775390625
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 80882.2734375,
+          "difference": -13507.390625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 75143.640625,
+          "difference": -13588.6591796875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 80698.31640625,
+          "difference": -13630.1630859375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 77353.0,
+          "difference": -12881.078125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 83960.17578125,
+          "difference": -13084.89501953125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 77182.5625,
+          "difference": -17643.515625
+        }
+      ],
+      "source_ids": [
+        "171141216240926854",
+        "171141216375144589",
+        "171141237658615925",
+        "171145626141065398",
+        "171167604837187670",
+        "171167604971405384",
+        "171176412424175714",
+        "171185198344962174",
+        "171193991343636687",
+        "171193991478378631",
+        "171198395335573671",
+        "171211595774951477",
+        "171211595908644935",
+        "171281944066654376"
+      ]
+    },
+    {
+      "object_id": "171141216002375837",
+      "band": "i",
+      "ra": 33.8180121813171,
+      "dec": -5.325384118144861,
+      "galactic_b_deg": -60.43998121761721,
+      "max_offset_arcsec": 0.3452482836551379,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 1274.901611328125,
+      "difference_fraction": 0.7136499223963345,
+      "science_amplitude_njy": 807.263671875,
+      "score": 1.2360779244080378,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 17861.04248046875,
+          "difference": 2863.5084228515625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 17593.51171875,
+          "difference": 1588.6068115234375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 18400.775390625,
+          "difference": 1786.452392578125
+        }
+      ],
+      "source_ids": [
+        "171141216002375837",
+        "171141237246525773",
+        "171198395141587350",
+        "171281944072421449"
+      ]
+    },
+    {
+      "object_id": "313756671571656810",
+      "band": "i",
+      "ra": 52.93171370549874,
+      "dec": -28.357362963087162,
+      "galactic_b_deg": -54.676721574452074,
+      "max_offset_arcsec": 0.13482184160797872,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1082.2108154296875,
+      "difference_fraction": 0.7116098456526802,
+      "science_amplitude_njy": 468.7275390625,
+      "score": 1.2325444078366887,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 7423.8876953125,
+          "difference": 1520.7923583984375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 7273.25927734375,
+          "difference": 1227.4342041015625
+        },
+        {
+          "utc_date": "2026-11-27",
+          "visits": 1,
+          "science": 7741.98681640625,
+          "difference": 2309.64501953125
+        }
+      ],
+      "source_ids": [
+        "171185213523623969",
+        "171194008139726885",
+        "171264337155981414"
+      ]
+    },
+    {
+      "object_id": "170666303910051847",
+      "band": "i",
+      "ra": 34.25499882283416,
+      "dec": -5.55307739562405,
+      "galactic_b_deg": -60.32986484193613,
+      "max_offset_arcsec": 0.35496878428579576,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 1031.23388671875,
+      "difference_fraction": 0.4974052738147536,
+      "science_amplitude_njy": 1861.6552734375,
+      "score": 1.218389116215497,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 12728.740234375,
+          "difference": 2168.624755859375
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 11638.8984375,
+          "difference": 1670.501708984375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 13253.087890625,
+          "difference": 2389.3984375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 12936.173828125,
+          "difference": 1955.6271362304688
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 12745.3447265625,
+          "difference": 1977.82861328125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 13500.5537109375,
+          "difference": 2701.735595703125
+        }
+      ],
+      "source_ids": [
+        "171141216140263465",
+        "171141216407126071",
+        "171141237249671270",
+        "171145626285244451",
+        "171185198314553397",
+        "171193991316373630",
+        "171193991451115544",
+        "171198395162558572",
+        "171281944075567195"
+      ]
+    },
+    {
+      "object_id": "313879818606215250",
+      "band": "r",
+      "ra": 51.96093215009912,
+      "dec": -27.312215677463165,
+      "galactic_b_deg": -55.374749825818256,
+      "max_offset_arcsec": 0.061503630256387845,
+      "sources": 5,
+      "visits": 5,
+      "nights": 4,
+      "difference_amplitude_njy": 2239.5634765625,
+      "difference_fraction": 0.608432948806712,
+      "science_amplitude_njy": 657.3544921875,
+      "score": 1.216865897613424,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-09",
+          "visits": 1,
+          "science": 15727.025390625,
+          "difference": -2007.665771484375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 15252.31884765625,
+          "difference": -4247.229248046875
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 15328.50390625,
+          "difference": -3540.474853515625
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 15069.6708984375,
+          "difference": -3821.26806640625
+        }
+      ],
+      "source_ids": [
+        "171185232005824612",
+        "171198427647967500",
+        "171198427783758050",
+        "171202816317063378",
+        "171207219870695711"
+      ]
+    },
+    {
+      "object_id": "171141215985598524",
+      "band": "z",
+      "ra": 34.5351025004002,
+      "dec": -4.45380631196166,
+      "galactic_b_deg": -59.313094558990954,
+      "max_offset_arcsec": 0.12189338467845946,
+      "sources": 8,
+      "visits": 8,
+      "nights": 5,
+      "difference_amplitude_njy": 3838.973876953125,
+      "difference_fraction": 0.5404776391668902,
+      "science_amplitude_njy": 5919.423828125,
+      "score": 1.2085447414957693,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 30189.142578125,
+          "difference": 3826.447998046875
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 2,
+          "science": 33638.4140625,
+          "difference": 6204.7646484375
+        },
+        {
+          "utc_date": "2026-11-08",
+          "visits": 2,
+          "science": 36108.56640625,
+          "difference": 7102.92822265625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 34273.728515625,
+          "difference": 7282.472412109375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 33844.71484375,
+          "difference": 7665.421875
+        }
+      ],
+      "source_ids": [
+        "171145619177996397",
+        "171172005673959490",
+        "171172005808177205",
+        "171180792635981854",
+        "171180792770199574",
+        "171198401449295893",
+        "171198401583513700",
+        "171207188951859295"
+      ]
+    },
+    {
+      "object_id": "171141216142360674",
+      "band": "i",
+      "ra": 34.76083258969975,
+      "dec": -4.774594161189752,
+      "galactic_b_deg": -59.41149631322981,
+      "max_offset_arcsec": 0.34038325280578097,
+      "sources": 12,
+      "visits": 12,
+      "nights": 6,
+      "difference_amplitude_njy": 3028.264892578125,
+      "difference_fraction": 0.4907709514147254,
+      "science_amplitude_njy": 6360.4296875,
+      "score": 1.2021384115463112,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 69949.6953125,
+          "difference": -5698.282470703125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 66944.984375,
+          "difference": -6103.0927734375
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 63589.265625,
+          "difference": -8260.451416015625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 66611.84375,
+          "difference": -6619.7109375
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 68588.41796875,
+          "difference": -6237.75537109375
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 68413.484375,
+          "difference": -5232.1865234375
+        }
+      ],
+      "source_ids": [
+        "171141216142360674",
+        "171141216255606974",
+        "171141216389824682",
+        "171141237254914244",
+        "171145626160464008",
+        "171185198200782955",
+        "171185198338670699",
+        "171193991340490858",
+        "171193991473660040",
+        "171198395166228613",
+        "171198395353399428",
+        "171202791196328150"
+      ]
+    },
+    {
+      "object_id": "171141215984025661",
+      "band": "z",
+      "ra": 34.36269641383275,
+      "dec": -4.262582799853613,
+      "galactic_b_deg": -59.27662491039954,
+      "max_offset_arcsec": 0.5038034042983393,
+      "sources": 6,
+      "visits": 6,
+      "nights": 4,
+      "difference_amplitude_njy": 1675.36083984375,
+      "difference_fraction": 0.6002736549148892,
+      "science_amplitude_njy": 1451.6865234375,
+      "score": 1.2005473098297783,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 14166.4052734375,
+          "difference": 2775.09814453125
+        },
+        {
+          "utc_date": "2026-11-08",
+          "visits": 1,
+          "science": 13688.599609375,
+          "difference": 4126.8798828125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 3,
+          "science": 14096.447265625,
+          "difference": 2806.89208984375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 12714.71875,
+          "difference": 2451.51904296875
+        }
+      ],
+      "source_ids": [
+        "171172005792973207",
+        "171180792620253307",
+        "171198398824186676",
+        "171198401448247322",
+        "171198401582465364",
+        "171207188950810969"
+      ]
+    },
+    {
+      "object_id": "171145597176250405",
+      "band": "g",
+      "ra": 9.259922607918252,
+      "dec": -45.093552397399726,
+      "galactic_b_deg": -71.80586167266348,
+      "max_offset_arcsec": 0.14674626560260476,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 1933.2308959960938,
+      "difference_fraction": 0.6873682405434839,
+      "science_amplitude_njy": 2042.6403198242188,
+      "score": 1.1905567161305395,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 2906.390380859375,
+          "difference": 2839.774658203125
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 2940.456298828125,
+          "difference": 2812.51123046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 897.8159790039062,
+          "difference": 906.5437622070312
+        }
+      ],
+      "source_ids": [
+        "171202779949826104",
+        "171211594932944912",
+        "171211595051958283",
+        "171281928947236944"
+      ]
+    },
+    {
+      "object_id": "313897381661769839",
+      "band": "g",
+      "ra": 9.012050301023258,
+      "dec": -43.75902639179309,
+      "galactic_b_deg": -73.08162028524691,
+      "max_offset_arcsec": 0.1285582743771972,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 1634.9521484375,
+      "difference_fraction": 0.6831744236271403,
+      "science_amplitude_njy": 2034.52734375,
+      "score": 1.1832928121537907,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 6832.46826171875,
+          "difference": 2393.16943359375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 7594.12548828125,
+          "difference": 2892.825927734375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 5559.59814453125,
+          "difference": 1257.873779296875
+        }
+      ],
+      "source_ids": [
+        "171202779941961781",
+        "171211595097047072",
+        "171281928937799757"
+      ]
+    },
+    {
+      "object_id": "170666303772688459",
+      "band": "i",
+      "ra": 36.97761988509554,
+      "dec": -4.759890695043936,
+      "galactic_b_deg": -57.922726588630994,
+      "max_offset_arcsec": 0.20018584982127552,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 2483.448974609375,
+      "difference_fraction": 0.6802228105656808,
+      "science_amplitude_njy": 5608.662109375,
+      "score": 1.1781804683670587,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 23217.236328125,
+          "difference": -3650.9345703125
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 17608.57421875,
+          "difference": -6104.02734375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 23141.583984375,
+          "difference": -3620.578369140625
+        }
+      ],
+      "source_ids": [
+        "171202791235125442",
+        "171207217804476518",
+        "171281944153161858"
+      ]
+    },
+    {
+      "object_id": "171141215986122817",
+      "band": "z",
+      "ra": 34.64893750832692,
+      "dec": -4.370515167552508,
+      "galactic_b_deg": -59.17626395815358,
+      "max_offset_arcsec": 0.31557388788762325,
+      "sources": 7,
+      "visits": 7,
+      "nights": 5,
+      "difference_amplitude_njy": 1775.421142578125,
+      "difference_fraction": 0.5267172210900266,
+      "science_amplitude_njy": 2290.10546875,
+      "score": 1.1777755112770854,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 6313.04248046875,
+          "difference": 3465.311767578125
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 1,
+          "science": 5537.07568359375,
+          "difference": 2458.48388671875
+        },
+        {
+          "utc_date": "2026-11-08",
+          "visits": 2,
+          "science": 7827.18115234375,
+          "difference": 4233.905029296875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 2,
+          "science": 6243.880859375,
+          "difference": 3370.729248046875
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 6056.2666015625,
+          "difference": 3314.72265625
+        }
+      ],
+      "source_ids": [
+        "171145619178520739",
+        "171172005675532322",
+        "171180792635981884",
+        "171180792770723908",
+        "171198398842011651",
+        "171198401449820259",
+        "171207188968112162"
+      ]
+    },
+    {
+      "object_id": "171141237248622752",
+      "band": "i",
+      "ra": 34.00023917466479,
+      "dec": -5.2685966952651215,
+      "galactic_b_deg": -60.279368513971264,
+      "max_offset_arcsec": 0.1799272802691799,
+      "sources": 6,
+      "visits": 6,
+      "nights": 5,
+      "difference_amplitude_njy": 1035.7855224609375,
+      "difference_fraction": 0.5264027244146893,
+      "science_amplitude_njy": 428.110595703125,
+      "score": 1.1770722753323335,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 1,
+          "science": 5148.58154296875,
+          "difference": -2047.2486572265625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 5021.66259765625,
+          "difference": -1447.3538818359375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 5005.333251953125,
+          "difference": -1931.9302368164062
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 5433.44384765625,
+          "difference": -1967.66748046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 5114.7119140625,
+          "difference": -2483.139404296875
+        }
+      ],
+      "source_ids": [
+        "171141237248622752",
+        "171145626282098976",
+        "171193991315849414",
+        "171193991453737148",
+        "171198395160985791",
+        "171281944072421573"
+      ]
+    },
+    {
+      "object_id": "171141216578043980",
+      "band": "r",
+      "ra": 54.01009703152803,
+      "dec": -28.93957422190973,
+      "galactic_b_deg": -53.81444835863058,
+      "max_offset_arcsec": 0.007727593062254666,
+      "sources": 3,
+      "visits": 3,
+      "nights": 3,
+      "difference_amplitude_njy": 9092.0322265625,
+      "difference_fraction": 0.673677677671014,
+      "science_amplitude_njy": 24518.1328125,
+      "score": 1.1668439656512057,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 40406.17578125,
+          "difference": 21173.353515625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 17449.34765625,
+          "difference": 13496.1162109375
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 1,
+          "science": 15888.04296875,
+          "difference": 12081.3212890625
+        }
+      ],
+      "source_ids": [
+        "171167586558410787",
+        "171198427679424526",
+        "171207219854442613"
+      ]
+    },
+    {
+      "object_id": "313730259650347047",
+      "band": "g",
+      "ra": 9.110241142446108,
+      "dec": -43.13909743040951,
+      "galactic_b_deg": -73.7029208966039,
+      "max_offset_arcsec": 0.1514980472041672,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 3823.34423828125,
+      "difference_fraction": 0.6636464918150332,
+      "science_amplitude_njy": 4344.05859375,
+      "score": 1.1494694420884806,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 15677.818359375,
+          "difference": -5007.06982421875
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 16534.8310546875,
+          "difference": -5761.11572265625
+        },
+        {
+          "utc_date": "2026-11-27",
+          "visits": 1,
+          "science": 12190.7724609375,
+          "difference": -8830.4140625
+        }
+      ],
+      "source_ids": [
+        "171202779937243259",
+        "171211594984325169",
+        "171211595120640047",
+        "171264334502035503"
+      ]
+    },
+    {
+      "object_id": "170666303735464004",
+      "band": "i",
+      "ra": 34.88791113173231,
+      "dec": -4.488086162998753,
+      "galactic_b_deg": -59.11159211453094,
+      "max_offset_arcsec": 0.22968225004836615,
+      "sources": 13,
+      "visits": 13,
+      "nights": 8,
+      "difference_amplitude_njy": 2200.6611328125,
+      "difference_fraction": 0.40515910253331305,
+      "science_amplitude_njy": 6774.87890625,
+      "score": 1.1459629954430455,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 52177.50390625,
+          "difference": 6042.298095703125
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 56838.3203125,
+          "difference": 5095.81591796875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 58633.65625,
+          "difference": 4301.91796875
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 57120.83203125,
+          "difference": 5543.85009765625
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 57778.908203125,
+          "difference": 4941.602783203125
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 54779.84765625,
+          "difference": 5319.3447265625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 58952.3828125,
+          "difference": 6095.46826171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 56486.69921875,
+          "difference": 6502.5791015625
+        }
+      ],
+      "source_ids": [
+        "171141215991365669",
+        "171141216125583389",
+        "171141216254558290",
+        "171141216388776021",
+        "171145626160988161",
+        "171176412441477160",
+        "171185198206025740",
+        "171185198340767768",
+        "171193991341015120",
+        "171193991478902801",
+        "171198395353923598",
+        "171202791218348039",
+        "171281944082907238"
+      ]
+    },
+    {
+      "object_id": "171141216003424402",
+      "band": "i",
+      "ra": 34.34026627158403,
+      "dec": -5.108083704155232,
+      "galactic_b_deg": -59.93747540168388,
+      "max_offset_arcsec": 0.22006164635729789,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 1251.2979736328125,
+      "difference_fraction": 0.4653886098835763,
+      "science_amplitude_njy": 3482.271484375,
+      "score": 1.139964626317942,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 2,
+          "science": 27488.53125,
+          "difference": -2495.312744140625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 30387.08984375,
+          "difference": -1897.5650634765625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 30970.802734375,
+          "difference": -2698.9989013671875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 30407.6103515625,
+          "difference": -2760.826904296875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 29459.337890625,
+          "difference": -3148.863037109375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 29703.34765625,
+          "difference": -2678.433837890625
+        }
+      ],
+      "source_ids": [
+        "171141216003424402",
+        "171141237249147011",
+        "171145626156269706",
+        "171185198181908582",
+        "171185198319796333",
+        "171193991318995054",
+        "171193991455309958",
+        "171198395161510066",
+        "171281944078188662"
+      ]
+    },
+    {
+      "object_id": "170666303717113908",
+      "band": "i",
+      "ra": 34.4691707461093,
+      "dec": -4.065513857108144,
+      "galactic_b_deg": -59.05712317202208,
+      "max_offset_arcsec": 0.12391477585435094,
+      "sources": 4,
+      "visits": 4,
+      "nights": 4,
+      "difference_amplitude_njy": 1951.928955078125,
+      "difference_fraction": 0.5684027852451041,
+      "science_amplitude_njy": 1770.84375,
+      "score": 1.1368055704902083,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 33176.09765625,
+          "difference": -3220.401123046875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 32098.943359375,
+          "difference": -3514.75634765625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 31417.12109375,
+          "difference": -3353.362548828125
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 31405.25390625,
+          "difference": -5172.330078125
+        }
+      ],
+      "source_ids": [
+        "171193991327907983",
+        "171198395335049389",
+        "171202791223066765",
+        "171281944066130107"
+      ]
+    },
+    {
+      "object_id": "170666303752765458",
+      "band": "i",
+      "ra": 34.34861359376962,
+      "dec": -5.002682976138996,
+      "galactic_b_deg": -59.85196186578576,
+      "max_offset_arcsec": 0.2286362091734794,
+      "sources": 12,
+      "visits": 12,
+      "nights": 6,
+      "difference_amplitude_njy": 1116.820068359375,
+      "difference_fraction": 0.46262968018646794,
+      "science_amplitude_njy": 1417.8583984375,
+      "score": 1.1332066563238152,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 5,
+          "science": 10041.330078125,
+          "difference": 3175.004638671875
+        },
+        {
+          "utc_date": "2026-11-07",
+          "visits": 1,
+          "science": 10617.9091796875,
+          "difference": 3274.140869140625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 9577.87744140625,
+          "difference": 2442.3935546875
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 9443.06396484375,
+          "difference": 2270.9459228515625
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 1,
+          "science": 9594.9580078125,
+          "difference": 2385.744873046875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 9200.05078125,
+          "difference": 2157.32080078125
+        }
+      ],
+      "source_ids": [
+        "171141216007094321",
+        "171141216141312046",
+        "171141216251412531",
+        "171141216385630264",
+        "171141237249146949",
+        "171176412433088538",
+        "171185198183481345",
+        "171185198321369094",
+        "171193991322664993",
+        "171193991455834178",
+        "171198395162034202",
+        "171281944078188576"
+      ]
+    },
+    {
+      "object_id": "170666303737036886",
+      "band": "i",
+      "ra": 34.97339677130744,
+      "dec": -4.571327663618188,
+      "galactic_b_deg": -59.11922357083053,
+      "max_offset_arcsec": 0.19603286220769547,
+      "sources": 9,
+      "visits": 9,
+      "nights": 6,
+      "difference_amplitude_njy": 1052.366455078125,
+      "difference_fraction": 0.45926738874740863,
+      "science_amplitude_njy": 1437.17578125,
+      "score": 1.1249707579315917,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 3,
+          "science": 14580.6455078125,
+          "difference": -2267.152587890625
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 14855.939453125,
+          "difference": -2458.0244140625
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 15086.484375,
+          "difference": -2315.6524658203125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 13649.30859375,
+          "difference": -2023.7431640625
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 14448.5185546875,
+          "difference": -2113.1171875
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 13948.169921875,
+          "difference": -3076.109619140625
+        }
+      ],
+      "source_ids": [
+        "171141215991365798",
+        "171141216259801229",
+        "171141216394018953",
+        "171145626160988298",
+        "171185198206025834",
+        "171185198340243559",
+        "171193991475232895",
+        "171202791218348217",
+        "171281944084480164"
+      ]
+    },
+    {
+      "object_id": "170666303756959749",
+      "band": "z",
+      "ra": 34.801555778182475,
+      "dec": -4.842553162483127,
+      "galactic_b_deg": -59.436447647193056,
+      "max_offset_arcsec": 0.10635637273569443,
+      "sources": 9,
+      "visits": 9,
+      "nights": 5,
+      "difference_amplitude_njy": 1756.12646484375,
+      "difference_fraction": 0.5008969440811196,
+      "science_amplitude_njy": 2261.54931640625,
+      "score": 1.1200396166872946,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-31",
+          "visits": 1,
+          "science": 11131.2734375,
+          "difference": 3327.53759765625
+        },
+        {
+          "utc_date": "2026-11-06",
+          "visits": 2,
+          "science": 10841.78955078125,
+          "difference": 3085.99658203125
+        },
+        {
+          "utc_date": "2026-11-08",
+          "visits": 1,
+          "science": 13103.3388671875,
+          "difference": 4842.123046875
+        },
+        {
+          "utc_date": "2026-11-12",
+          "visits": 3,
+          "science": 11285.3828125,
+          "difference": 3505.963623046875
+        },
+        {
+          "utc_date": "2026-11-14",
+          "visits": 2,
+          "science": 11855.09423828125,
+          "difference": 4185.583251953125
+        }
+      ],
+      "source_ids": [
+        "171145619181142126",
+        "171172005671338051",
+        "171172005805555748",
+        "171180792638603273",
+        "171198398655365286",
+        "171198401464500346",
+        "171198401600290849",
+        "171207188831273024",
+        "171207188965490736"
+      ]
+    },
+    {
+      "object_id": "170666303737036892",
+      "band": "i",
+      "ra": 35.00097402256658,
+      "dec": -4.663202620742781,
+      "galactic_b_deg": -59.17078717715657,
+      "max_offset_arcsec": 0.2011977073803569,
+      "sources": 15,
+      "visits": 15,
+      "nights": 8,
+      "difference_amplitude_njy": 2722.72412109375,
+      "difference_fraction": 0.3916353728176955,
+      "science_amplitude_njy": 19829.92578125,
+      "score": 1.1077121114876567,
+      "passes_variability_cut": true,
+      "watchlist": false,
+      "nightly": [
+        {
+          "utc_date": "2026-10-30",
+          "visits": 4,
+          "science": 49239.814453125,
+          "difference": -8640.26171875
+        },
+        {
+          "utc_date": "2026-10-31",
+          "visits": 2,
+          "science": 47809.005859375,
+          "difference": -8840.669921875
+        },
+        {
+          "utc_date": "2026-11-05",
+          "visits": 1,
+          "science": 67103.8203125,
+          "difference": -6877.18017578125
+        },
+        {
+          "utc_date": "2026-11-09",
+          "visits": 2,
+          "science": 55409.525390625,
+          "difference": -6264.236328125
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 2,
+          "science": 50952.103515625,
+          "difference": -6906.069580078125
+        },
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 47273.89453125,
+          "difference": -6998.3134765625
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 2,
+          "science": 63586.03125,
+          "difference": -8426.640380859375
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 48635.40234375,
+          "difference": -6117.94580078125
+        }
+      ],
+      "source_ids": [
+        "171141216011812981",
+        "171141216146030695",
+        "171141216256131185",
+        "171141216390348924",
+        "171145624620105847",
+        "171145626160988315",
+        "171167604832469038",
+        "171185198202355799",
+        "171185198340243554",
+        "171193991342063718",
+        "171193991475232900",
+        "171202791197376659",
+        "171211595767087167",
+        "171211595900780598",
+        "171281944084480182"
+      ]
+    }
+  ],
+  "watchlist_scored": [
+    {
+      "object_id": "313774266976305153",
+      "band": "i",
+      "ra": 53.848039964244236,
+      "dec": -28.123248732788916,
+      "galactic_b_deg": -53.84467404252696,
+      "max_offset_arcsec": 0.04910103274094648,
+      "sources": 4,
+      "visits": 4,
+      "nights": 3,
+      "difference_amplitude_njy": 13654.9921875,
+      "difference_fraction": 0.10800864235245212,
+      "science_amplitude_njy": 30791.625,
+      "score": 0.18707645621098273,
+      "passes_variability_cut": false,
+      "watchlist": true,
+      "nightly": [
+        {
+          "utc_date": "2026-11-05",
+          "visits": 2,
+          "science": 657512.78125,
+          "difference": 126424.99609375
+        },
+        {
+          "utc_date": "2026-11-11",
+          "visits": 1,
+          "science": 639227.375,
+          "difference": 136236.9375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 670019.0,
+          "difference": 122581.9453125
+        }
+      ],
+      "source_ids": [
+        "171167620820631557",
+        "171167620953276448",
+        "171194008003936317",
+        "171211605803532319"
+      ]
+    },
+    {
+      "object_id": "313862200773574662",
+      "band": "i",
+      "ra": 64.07983305083364,
+      "dec": -48.07015655957425,
+      "galactic_b_deg": -45.37478323651881,
+      "max_offset_arcsec": 0.05590811132966154,
+      "sources": 5,
+      "visits": 5,
+      "nights": 4,
+      "difference_amplitude_njy": 1550.58203125,
+      "difference_fraction": 0.02450955792583415,
+      "science_amplitude_njy": 23433.46875,
+      "score": 0.0490191158516683,
+      "passes_variability_cut": false,
+      "watchlist": true,
+      "nightly": [
+        {
+          "utc_date": "2026-11-13",
+          "visits": 1,
+          "science": 142192.9375,
+          "difference": 63947.99609375
+        },
+        {
+          "utc_date": "2026-11-15",
+          "visits": 1,
+          "science": 159005.5625,
+          "difference": 63040.36328125
+        },
+        {
+          "utc_date": "2026-11-27",
+          "visits": 2,
+          "science": 135572.09375,
+          "difference": 63488.400390625
+        },
+        {
+          "utc_date": "2026-12-01",
+          "visits": 1,
+          "science": 137839.90625,
+          "difference": 62397.4140625
+        }
+      ],
+      "source_ids": [
+        "171202807700914181",
+        "171211606236069899",
+        "171264337936121862",
+        "171264338070339589",
+        "171281956860854319"
+      ]
+    }
+  ],
+  "limitations": [
+    "Index lacks flux errors, quality flags, template flux, host matches and stellar crossmatches.",
+    "Galactic latitude and positional consistency do not establish an extragalactic identity.",
+    "Score and relative amplitude are heuristic; no statistical significance or false-discovery rate is claimed.",
+    "Alert-only sampling is biased; nondetections and forced photometry are absent. Single-night transients are outside this initial multi-night screen.",
+    "Known SSO labels are excluded, but unlabeled moving objects can remain."
+  ]
+}
