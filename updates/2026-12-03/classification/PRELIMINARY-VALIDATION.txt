@@ -1,0 +1,28 @@
+Rubin/Fink classification patch validation — 2026-12-03
+
+PASS: input bundle SHA-256 matched Pots-provided checksum.
+PASS: Python syntax compilation across 24 Python files.
+PASS: shared identity suite: 6 tests.
+PASS: extragalactic scanner suite: 2 tests, including two null-oid rows.
+PASS: three new distant-watch regression methods (isolated import).
+PASS: one new public-watch classification regression method.
+PASS: one new cumulative classification regression method.
+PASS: direct live Avro smoke test: four disjoint classes and equal-timestamp
+      SSO enrichment.
+PASS: cumulative smoke test: a known SSO association on one detection
+      propagates to another detection sharing the same valid Fink oid.
+PASS: operational distant-watch remains version 0.2.3; its only change is
+      the Avro-import log line updated for the four new counters.
+PASS: cumulative installer hash guard matches the patched operational
+      distant-watch 0.2.3 file.
+
+NOT RUN: full distant-watch, public-watch, and cumulative test suites in this
+execution environment because astropy and fastavro are not installed here.
+Run those suites in the project's existing Pots virtual environments.
+
+NOT RUN: real December 2 archive revalidation. The uploaded source bundle
+contained source files only, not the 32 Avro files or the SQLite database.
+README.md contains a fresh-database validation command for Pots.
+
+NOT PERFORMED: production deployment, database migration, report rewrite,
+or Git commit. All production data remains untouched.

@@ -2,9 +2,12 @@ import importlib.util
 from pathlib import Path
 import tempfile
 import types
+import json
+from unittest.mock import patch
 import unittest
 import numpy as np
 import rw_core as core
+import live_avro as avro
 
 spec=importlib.util.spec_from_file_location('distant',Path(__file__).with_name('rubin-distant-watch.py'))
 d=importlib.util.module_from_spec(spec);spec.loader.exec_module(d)
@@ -41,6 +44,34 @@ FIELD={'label':'synthetic-only','ra':100,'dec':-10,'radius':600}
 
 
 class LinkTests(unittest.TestCase):
+    def test_shared_sso_classification_rejects_invalid_evidence(self):
+        raw = {'r:diaSourceId': '123', 'r:diaObjectId': '456',
+               'r:midpointMjdTai': 61200., 'r:band': 'r',
+               'r:psfFlux': 100., 'r:psfFluxErr': 2.,
+               'r:forced_PsfFlux_flag': False}
+        raw.update({'r:' + flag: False for flag in core.FLAGS})
+        raw['r:ssObjectId'] = True
+        self.assertFalse(core.normalize(raw)['known_sso'])
+        raw['r:ssObjectId'] = '   '
+        self.assertFalse(core.normalize(raw)['known_sso'])
+        raw['r:ssObjectId'] = '12345'
+        self.assertTrue(core.normalize(raw)['known_sso'])
+
+    def test_live_avro_designation_and_sso_id_classification(self):
+        source = {'diaSourceId': 123, 'diaObjectId': 456,
+                  'midpointMjdTai': 61200., 'band': 'r', 'visit': 'v1',
+                  'psfFlux': 100., 'psfFluxErr': 2.,
+                  'scienceFlux': 200., 'scienceFluxErr': 3.,
+                  'forced_PsfFlux_flag': False}
+        source.update({flag: False for flag in core.FLAGS})
+        packet = {'diaSource': source, 'ssSource': {'designation': '  2000 AB  '}}
+        normalized = avro.normalize_alert(packet)
+        self.assertTrue(normalized['known_sso'])
+        self.assertEqual(normalized['designation'], '2000 AB')
+        self.assertIn('ssSource.designation', normalized['sso_evidence'])
+        packet['ssSource'] = {'designation': '   ', 'ssObjectId': True}
+        normalized = avro.normalize_alert(packet)
+        self.assertFalse(normalized['known_sso'])
     def test_recovers_cross_id_distant_body(self):
         rows=synthetic();found,stats=d.link_band(rows,FIELD,args())
         self.assertTrue(found)
@@ -67,6 +98,40 @@ class LinkTests(unittest.TestCase):
         for r in rows:r['visit']='one-visit'
         found,_=d.link_band(rows,FIELD,args())
         self.assertEqual(found,[])
+
+    def test_live_avro_keeps_equal_timestamp_sso_enrichment(self):
+        def packet(designation=None):
+            source = {'diaSourceId': 7001, 'diaObjectId': 8001,
+                      'midpointMjdTai': 61200., 'band': 'r', 'visit': 'v1',
+                      'psfFlux': 100., 'psfFluxErr': 2.,
+                      'scienceFlux': 200., 'scienceFluxErr': 3.,
+                      'forced_PsfFlux_flag': False, 'timeProcessedMjdTai': 10.}
+            source.update({flag: False for flag in core.FLAGS})
+            return {'diaSource': source,
+                    'ssSource': {'designation': designation}}
+
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            db = core.connect(base/'state.sqlite3')
+            first, second = base/'a.avro', base/'b.avro'
+            first.write_bytes(b'first'); second.write_bytes(b'second')
+
+            def fake_reader(stream):
+                return iter([packet(None if stream.name.endswith('a.avro') else '2000 AB')])
+
+            fake_fastavro = types.ModuleType('fastavro')
+            fake_fastavro.reader = fake_reader
+            with patch.dict('sys.modules', {'fastavro': fake_fastavro}):
+                counts = avro.ingest(db, [first, second])
+            saved = json.loads(db.execute(
+                'SELECT normalized FROM rw_measurements WHERE sid=?', ('7001',)).fetchone()[0])
+            self.assertTrue(saved['known_sso'])
+            self.assertEqual(saved['designation'], '2000 AB')
+            self.assertEqual(counts['inserted'], 1)
+            self.assertEqual(counts['updated'], 1)
+            self.assertEqual(counts['non_sso_with_oid'], 1)
+            self.assertEqual(counts['known_sso_with_oid'], 1)
+            db.close()
 
     def test_quality_and_known_sso(self):
         r=synthetic()[0];self.assertTrue(d.eligible(r))

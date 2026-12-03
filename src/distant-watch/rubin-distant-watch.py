@@ -565,8 +565,10 @@ def main():
                 with db:
                     core.meta(db, 'dw_avro_import', '1')
                 core.log(f"AVRO IMPORT: {results['packets']} packets | "
-                         f"{results['known_sso']} known Solar System | "
-                         f"{results['unassociated']} without a Solar System match | "
+                         f"SSO with/without Fink oid: {results['known_sso_with_oid']}/"
+                         f"{results['known_sso_without_oid']} | "
+                         f"non-SSO with/without Fink oid: {results['non_sso_with_oid']}/"
+                         f"{results['non_sso_without_oid']} | "
                          f"{results['inserted']} inserted | {results['updated']} updated | "
                          f"{results['unchanged']} unchanged")
                 for error in results['errors']:

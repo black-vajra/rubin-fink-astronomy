@@ -1,0 +1,7 @@
+# Validation · 2026-12-01
+
+- Ten offline behavioral checks passed with Python 3.12, Astropy 8.0.3 and fastavro 1.13.1. These cover storage, provenance, source revisions, rollback, quality gates, success-receipt discovery, cache/error handling and installation restoration.
+- The real reviewed distant-watch 0.2.3 backend was run on synthetic data in a temporary installation. Combining six old observations with a new catch-up night produced seven visits, seven night bins, an eight-day span, and five tested seed pairs. No discovery was asserted. The existing extragalactic scanner scored the corresponding multi-night group.
+- A repeat with unchanged files skipped report regeneration. A subsequent withdrawal was imported, and a rebuilt derived analysis contained six points with a five-day span, returning to insufficient temporal coverage. This confirms that old eligible points do not survive source withdrawals in a stale derived database.
+- Shell syntax and Python compilation checks passed. systemd-analyze accepted the service/timer definitions with the test-machine Python executable substituted for the Pots-only interpreter path.
+- No live Fink request or Pots installation was performed during these tests. The supplied archive contains analysis products, not original Avro measurements, so actual cumulative counts require the first run on Pots. Existing scientific thresholds and source scope are retained.

@@ -10,6 +10,8 @@ from datetime import datetime,timezone
 from html import escape
 from pathlib import Path
 
+from rubin_identity import normalize_identifier
+
 WATCH={'171141216913588260','313774266976305153','313862200773574662','170653056044630027'}
 EMPTY={'','0','None','null','-1'}
 
@@ -75,12 +77,32 @@ def run(args):
     try:
         total=con.execute('SELECT COUNT(*) FROM sources').fetchone()[0]
         span=con.execute('SELECT MIN(utc_night),MAX(utc_night) FROM sources').fetchone()
-        rows=con.execute('SELECT sid,object_id,band,visit,mjd,utc_night,ra,dec,sso,science,difference FROM sources ORDER BY object_id,band,mjd,sid')
-        for oid,group in itertools.groupby(rows,key=lambda r:str(r['object_id'])):
-            object_rows=list(group);counts['all_source_rows_read']+=len(object_rows);counts['object_groups_seen']+=1
-            for row in object_rows:row_hash.update((json.dumps(list(row),separators=(',',':'))+'\n').encode())
-            if counts['object_groups_seen']%10000==0:print(f"Read {counts['all_source_rows_read']:,}/{total:,} rows; grouped {counts['object_groups_seen']:,} objects",flush=True)
-            if oid in EMPTY:counts['missing_object_id_rows']+=len(object_rows);continue
+        # Hash every source row, including rows without a usable object ID.
+        hash_rows = con.execute(
+            'SELECT sid,object_id,band,visit,mjd,utc_night,ra,dec,sso,science,difference '
+            'FROM sources ORDER BY object_id,band,mjd,sid')
+        for row in hash_rows:
+            row_hash.update((json.dumps(list(row),separators=(',',':'))+'\\n').encode())
+        counts['all_source_rows_read'] = total
+
+        # A missing/invalid object ID is not a shared identity. Give each such
+        # detection its own group key so unrelated detections are never grouped.
+        rows=con.execute(
+            'SELECT sid,object_id,band,visit,mjd,utc_night,ra,dec,sso,science,difference '
+            'FROM sources ORDER BY CAST(object_id AS INTEGER),object_id,band,mjd,sid')
+        def group_key(row):
+            oid = normalize_identifier(row['object_id'])
+            return ('object', oid) if oid is not None else ('missing', str(row['sid']))
+
+        for key,group in itertools.groupby(rows,key=group_key):
+            object_rows=list(group)
+            if key[0] == 'missing':
+                counts['missing_object_id_rows'] += len(object_rows)
+                continue
+            oid = key[1]
+            counts['object_groups_seen'] += 1
+            if counts['object_groups_seen']%10000==0:
+                print(f"Grouped {counts['object_groups_seen']:,} objects",flush=True)
             if any(str(r['sso']) not in EMPTY for r in object_rows):counts['known_sso_object_groups']+=1;continue
             for band,by_band in itertools.groupby(object_rows,key=lambda r:r['band']):
                 if band not in ('u','g','r','i','z','y'):counts['invalid_filter_groups']+=1;continue

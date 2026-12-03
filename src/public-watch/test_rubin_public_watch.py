@@ -49,6 +49,15 @@ class RegressionTests(unittest.TestCase):
         r['r:diaObjectId'] = 9e18
         with self.assertRaises(ValueError): w.normalize(r)
 
+    def test_shared_sso_classification_validates_positive_evidence(self):
+        r = measurement(0)
+        r['r:ssObjectId'] = True
+        self.assertFalse(w.normalize(r)['known_sso'])
+        r['r:ssObjectId'] = '   '
+        self.assertFalse(w.normalize(r)['known_sso'])
+        r['r:ssObjectId'] = '12345'
+        self.assertTrue(w.normalize(r)['known_sso'])
+
     def test_quality_rejects_saturation_and_unknown(self):
         r = measurement(0); r['r:pixelFlags_saturatedCenter'] = True
         self.assertFalse(w.normalize(r)['usable'])

@@ -23,6 +23,8 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
+from rubin_identity import classify_detection, classify_sso, normalize_identifier
+
 try:
     import numpy as np
     from astropy.time import Time
@@ -80,15 +82,10 @@ def num(value):
 
 
 def ident(value, optional=False):
-    # Never round an identifier through floating point.
+    # Shared Avro-compatible signed-64-bit policy; never round through float.
     if value is None and optional:
         return None
-    if isinstance(value, bool) or not isinstance(value, (str, int)):
-        raise ValueError('Missing/unsafe integer identifier (float IDs rejected)')
-    value = str(value)
-    if not value.isascii() or not value.isdecimal() or len(value) > 30:
-        raise ValueError('Invalid identifier')
-    return value
+    return normalize_identifier(value, required=True, allow_zero=True)
 
 
 def canonical(value):
@@ -142,14 +139,13 @@ def normalize(row):
         reasons.append('invalid_band')
     matches = {k: v for k, v in row.items() if k.startswith('f:xm_') and
                v is not None and str(v).strip() not in ('', 'Fail', 'Unknown')}
-    ssid = row.get('r:ssObjectId')
-    known_sso = ssid is not None and str(ssid) not in ('0', '-1', 'None', '')
+    sso = classify_sso(row)
     science_good = row.get('r:forced_PsfFlux_flag') is False and not any(
         row.get('r:' + key) is True for key in
         ('forced_PsfFlux_flag_edge', 'forced_PsfFlux_flag_noGoodPixels'))
     return dict(values, sid=sid, oid=oid, band=band, science_usable=science_good,
                 visit=str(row.get('r:visit') or ''), bad=reasons, missing=missing,
-                usable=not reasons and not missing, matches=matches, known_sso=known_sso)
+                usable=not reasons and not missing, matches=matches, **sso)
 
 
 def connect(path):
