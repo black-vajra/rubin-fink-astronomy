@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Euclid engineering status report
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/rubin-fink-astronomy
+ExecStart=%h/rubin-euclid/venv/bin/python -u %h/rubin-fink-astronomy/src/euclid/euclid_daily.py --report-only
+TimeoutStartSec=5min
+Restart=no
+Nice=10

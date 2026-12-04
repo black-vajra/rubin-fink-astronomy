@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily Euclid acquisition at 14:00 fixed EST
+
+[Timer]
+OnCalendar=*-*-* 19:00:00 UTC
+Persistent=true
+AccuracySec=1s
+Unit=rubin-euclid.service
+
+[Install]
+WantedBy=timers.target
