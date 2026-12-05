@@ -1,0 +1,96 @@
+=== AUDIT TIMESTAMP ===
+Sat Dec  5 11:03:32 PM UTC 2026
+
+=== REPOSITORY VERSION ===
+a74ae95 Implement and validate provenance-aware historical scientific enrichment
+
+=== TRACKED ACQUISITION FILES ===
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/data/sso-schema.json
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-2026-11-15/reports/20261115T144121587410Z/index.html
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-2026-11-15/reports/20261115T144121587410Z/observations.csv
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-2026-11-15/reports/20261115T144121587410Z/report.json
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-2026-11-15/reports/latest.html
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T112905951952Z/index.html
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T112905951952Z/observations.csv
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T112905951952Z/report.json
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T113041657017Z/index.html
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T113041657017Z/observations.csv
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/20261114T113041657017Z/report.json
+archive/hosts/pots/2026-11-20-125031/rubin-live/distant-transfer-test/reports/latest.html
+archive/hosts/pots/2026-11-20-125031/rubin-quasar/rubin-quasar-collector.service
+archive/hosts/pots/2026-11-20-125031/systemd/user/rubin-collector.service
+archive/hosts/pots/2026-11-20-125031/systemd/user/rubin-quasar-collector-start.timer
+archive/hosts/pots/2026-11-20-125031/systemd/user/rubin-quasar-collector-stop.timer
+archive/hosts/pots/2026-11-20-125031/systemd/user/rubin-quasar-collector-window.service
+archive/hosts/pots/2026-11-20-125031/systemd/user/rubin-quasar-collector.service
+config/examples/pots-field-transfer.yml
+data/snapshots/2026-11-19/sso-schema.json
+data/snapshots/2026-11-20/sso-schema.json
+docs/research/psa001/scripts/schema_inventory.py
+reports/2026/12/01/catchup-retrieval-receipt.json
+reports/2026/12/01/pots-catchup/analysis.log
+reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/index.html
+reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/observations.csv
+reports/2026/12/01/pots-catchup/distant-analysis/reports/20261201T222312700205Z/report.json
+reports/2026/12/01/pots-catchup/distant-analysis/reports/latest.html
+reports/2026/12/01/pots-catchup/report.json
+src/bright-watch/rubin-quasar-collector.service
+src/enrichment/schema-v1.sql
+src/euclid/schema.sql
+updates/2026-12-01/catchup/README.md
+updates/2026-12-01/catchup/VALIDATION.md
+updates/2026-12-01/catchup/install.sh
+updates/2026-12-01/catchup/rubin-catchup
+updates/2026-12-01/catchup/rubin-catchup.py
+updates/2026-12-01/catchup/test-catchup.py
+
+=== REPOSITORY FIELD CONFIGURATION ===
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/download-compact.sh:8:"$python" "$HOME/rubin-live/venv/bin/finkctl" transfer -survey lsst   -topic "$topic" -outdir "$project_dir/alerts/$topic" -outformat avro   --dump_schemas --verbose
+archive/operations/download-compact-2026-11-19.sh:8:"$python" "$HOME/rubin-live/venv/bin/finkctl" transfer -survey lsst   -topic "$topic" -outdir "$project_dir/alerts/$topic" -outformat avro   --dump_schemas --verbose
+config/examples/pots-field-transfer.yml:6:content:
+config/examples/pots-field-transfer.yml:7:  - diaSource
+config/examples/pots-field-transfer.yml:9:  - diaSource.ra BETWEEN 33.48 AND 35.51
+config/examples/pots-field-transfer.yml:10:  - diaSource.dec BETWEEN -5.66 AND -3.65
+
+=== SYSTEM SERVICES ===
+
+=== SYSTEM TIMERS ===
+
+=== USER SERVICES ===
+rubin-collector.service                                                    enabled   enabled
+rubin-cumulative.service                                                   static    -
+rubin-euclid-report.service                                                static    -
+rubin-euclid.service                                                       static    -
+rubin-health-check.service                                                 static    -
+rubin-morning-research.service                                             static    -
+rubin-quasar-collector-window.service                                      static    -
+rubin-quasar-collector.service                                             disabled  enabled
+rubin-quasar-report.service                                                static    -
+rubin-report.service                                                       static    -
+rubin-science-report.service                                               static    -
+rubin-cumulative.timer                                                     enabled   enabled
+rubin-euclid-report.timer                                                  enabled   enabled
+rubin-euclid.timer                                                         enabled   enabled
+rubin-health-check.timer                                                   enabled   enabled
+rubin-morning-research.timer                                               disabled  enabled
+rubin-quasar-collector-start.timer                                         enabled   enabled
+rubin-quasar-collector-stop.timer                                          enabled   enabled
+rubin-quasar-report.timer                                                  disabled  enabled
+rubin-report.timer                                                         disabled  enabled
+rubin-science-report.timer                                                 enabled   enabled
+
+=== USER TIMERS ===
+Sat 2026-12-05 18:18:13 EST    14min Sat 2026-12-05 18:03:13 EST      19s ago rubin-cumulative.timer                        rubin-cumulative.service
+Sun 2026-12-06 09:00:00 EST      14h Sat 2026-12-05 09:00:00 EST       9h ago rubin-health-check.timer                      rubin-health-check.service
+Sun 2026-12-06 13:00:00 EST      18h Sat 2026-12-05 13:00:00 EST  5h 3min ago rubin-quasar-collector-stop.timer             rubin-quasar-collector-window.service
+Sun 2026-12-06 13:00:00 EST      18h Sat 2026-12-05 13:00:00 EST  5h 3min ago rubin-science-report.timer                    rubin-science-report.service
+Sun 2026-12-06 14:00:00 EST      19h Sat 2026-12-05 14:00:00 EST  4h 3min ago rubin-euclid.timer                            rubin-euclid.service
+Sun 2026-12-06 17:00:00 EST      22h Sat 2026-12-05 17:00:00 EST  1h 3min ago rubin-quasar-collector-start.timer            rubin-quasar-collector-window.service
+Sun 2026-12-06 18:00:00 EST      23h Sat 2026-12-05 18:00:00 EST 3min 32s ago rubin-euclid-report.timer                     rubin-euclid-report.service
+
+=== RUNTIME CONFIGURATION INVENTORY ===
+/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/submitted-config.yml
+/home/pepper/rubin-live/catchup/2026-12-01/request.yml
+/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/submitted-config.yml
+/home/pepper/rubin-live/catchup/2026-12-02/request.yml
+/home/pepper/rubin-live/research/psa001/pilot/request.yml

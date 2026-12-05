@@ -1,0 +1,227 @@
+=== CONTINUOUS COLLECTOR ===
+ExecStart={ path=/home/pepper/rubin-live/venv/bin/python ; argv[]=/home/pepper/rubin-live/venv/bin/python /home/pepper/rubin-live/operations/collect.py ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+WorkingDirectory=!/home/pepper
+ActiveState=active
+SubState=running
+FragmentPath=/home/pepper/.config/systemd/user/rubin-collector.service
+
+=== BRIGHT COLLECTOR ===
+ExecStart={ path=/home/pepper/rubin-live/venv/bin/python ; argv[]=/home/pepper/rubin-live/venv/bin/python /home/pepper/rubin-quasar/collect.py ; ignore_errors=no ; start_time=[Sat 2026-12-05 17:00:00 EST] ; stop_time=[n/a] ; pid=969248 ; code=(null) ; status=0/0 }
+WorkingDirectory=!/home/pepper
+ActiveState=active
+SubState=running
+FragmentPath=/home/pepper/.config/systemd/user/rubin-quasar-collector.service
+
+=== CATCHUP FIELD GENERATION ===
+45-
+46-def default_day():
+47-    local = datetime.now(EASTERN)
+48-    return (local.date() if local.hour >= 9 else local.date()-timedelta(days=1)).isoformat()
+49-
+50-
+51-def request_config(day):
+52-    from astropy.time import Time
+53-    start, end = window(day)
+54-    return dict(dates=dict(startdate=start.date().isoformat(), stopdate=end.date().isoformat()),
+55:                filters=[], blocks=[], content=['diaSource', 'ssSource', 'xm'],
+56:                extra_cond=[f'diaSource.midpointMjdTai >= {Time(start).tai.mjd:.12f}',
+57:                            f'diaSource.midpointMjdTai < {Time(end).tai.mjd:.12f}'],
+58-                catalog_filename='')
+59-
+60-
+61-def plan(args, folder):
+62-    import yaml
+63-    config = request_config(args.report_date)
+64-    path = folder/'request.yml'
+65-    atomic(path, yaml.safe_dump(config, sort_keys=False))
+66-    start, end = window(args.report_date)
+67-    print(f'Report date: {args.report_date} (Eastern morning ending the observation window)')
+68-    print(f'Observations: {start.isoformat()} through {end.isoformat()} (end exclusive)')
+69-    print('PORTAL:', PORTAL)
+70-    print('UPLOAD CONFIG:', path)
+71:    print('Request: all alerts within that window; diaSource, ssSource and xm only.')
+72-    print('Review the portal volume estimate, download its final configuration, then submit.')
+73-    print('Wait until Fink starts sending data. Keep the topic and final job count/status.')
+74-    print('Then run the same launcher with: fetch --report-date', args.report_date,
+75-          '--topic TOPIC --config /path/to/final-configuration.yml')
+76-    if args.open:
+77-        subprocess.run(['xdg-open', PORTAL], check=True)
+78-
+79-
+80-def client_command(home, topic, destination):
+81-    for binary, prefix in [('finkctl', ['transfer']), ('fink_datatransfer', [])]:
+82-        candidate = home/'rubin-live/venv/bin'/binary
+83-        executable = str(candidate) if candidate.is_file() else shutil.which(binary)
+84-        if executable:
+85-            return [executable, *prefix, '-survey', 'lsst', '-topic', topic,
+86-                    '-outdir', str(destination), '-outformat', 'avro',
+87:                    '-nconsumers', '2', '--dump_schemas', '--verbose']
+88-    raise ValueError('Fink transfer client missing in ~/rubin-live/venv/bin and PATH')
+89-
+90-
+91-def inspect(directory, day):
+92-    from astropy.time import Time
+93-    from fastavro import reader
+94-    start, end = window(day)
+95-    lo, hi = Time(start).tai.mjd, Time(end).tai.mjd
+96-    future = Time(datetime.now(timezone.utc)).tai.mjd + 60/86400
+97-    records, hashes, errors = {}, [], []
+98-    packets = 0
+99-    for path in sorted(directory.rglob('*.avro')):
+100-        hashes.append(dict(file=str(path.relative_to(directory)), bytes=path.stat().st_size,
+101-                           sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+102-        pending = []
+103-        try:
+104-            with path.open('rb') as stream:
+105-                for packet in reader(stream):
+106:                    source = packet.get('diaSource')
+107-                    if not isinstance(source, dict):
+108:                        raise ValueError('missing nested diaSource; choose diaSource root content')
+109:                    sid = source.get('diaSourceId')
+110-                    if type(sid) is not int or sid <= 0:
+111:                        raise ValueError('invalid integer diaSourceId')
+112-                    mjd = source.get('midpointMjdTai')
+113-                    if isinstance(mjd, bool) or not isinstance(mjd, (float, int)) or not math.isfinite(mjd) or not 50000 < mjd < 100000:
+114-                        raise ValueError('invalid midpointMjdTai')
+115-                    processed = float(source.get('timeProcessedMjdTai') or 0)
+116-                    withdrawn = float(source.get('timeWithdrawnMjdTai') or 0)
+117-                    if not math.isfinite(processed) or not math.isfinite(withdrawn):
+118-                        raise ValueError('nonfinite processing/withdrawal epoch')
+119-                    pending.append((str(sid), processed, packet))
+120-        except Exception as exc:
+121-            errors.append(dict(file=str(path.relative_to(directory)), error=f'{type(exc).__name__}: {exc}'))
+122-            continue
+123-        packets += len(pending)
+124-        for sid, processed, packet in pending:
+125-            previous = records.get(sid)
+126-            if previous is None or processed >= previous[0]:
+127-                records[sid] = (processed, packet)
+128-    selected, outside, withdrawn, future_rows = [], 0, 0, 0
+129-    for _, packet in records.values():
+130:        source = packet['diaSource']
+131-        mjd = source['midpointMjdTai']
+132-        if float(source.get('timeWithdrawnMjdTai') or 0) > 0:
+133-            withdrawn += 1
+134-        elif mjd > future:
+135-            future_rows += 1
+136-        elif lo <= mjd < hi:
+137-            selected.append(packet)
+138-        else:
+139-            outside += 1
+140:    selected.sort(key=lambda p: p['diaSource']['midpointMjdTai'])
+141-    stats = dict(files=len(hashes), readable_packets=packets, distinct_source_ids=len(records),
+142-                 target_window_detections=len(selected), outside_window=outside,
+143-                 withdrawn=withdrawn, future_timestamp_rows=future_rows, file_errors=errors,
+144:                 bands=dict(Counter(str(p['diaSource'].get('band', 'unknown')) for p in selected)),
+145:                 earliest_observation_utc=Time(selected[0]['diaSource']['midpointMjdTai'], format='mjd', scale='tai').utc.isot+'Z' if selected else None,
+146:                 latest_observation_utc=Time(selected[-1]['diaSource']['midpointMjdTai'], format='mjd', scale='tai').utc.isot+'Z' if selected else None,
+147-                 inventory=hashes)
+148-    return stats, selected
+149-
+150-
+151-def export_selection(packets, path):
+152-    # One container per source schema: Fink transfer chunks can evolve independently.
+153-    from fastavro import reader, writer
+154-    def fingerprint(packet):
+155-        return hashlib.sha256(json.dumps(packet, sort_keys=True, default=str).encode()).digest()
+156:    by_id = {p['diaSource']['diaSourceId']: fingerprint(p) for p in packets}
+157-    exported = set()
+158-    path.mkdir(parents=True, exist_ok=True)
+159-    for source_path in sorted((path.parent/'raw').rglob('*.avro')):
+160-        with source_path.open('rb') as stream:
+161-            source = reader(stream)
+162-            wanted = []
+163-            for packet in source:
+164:                sid = packet.get('diaSource', {}).get('diaSourceId')
+165-                if sid not in exported and by_id.get(sid) == fingerprint(packet):
+166-                    wanted.append(packet); exported.add(sid)
+167-            if wanted:
+168-                target = path/(hashlib.sha256(str(source_path).encode()).hexdigest()+'.avro')
+169-                with target.open('wb') as output:
+170-                    writer(output, source.writer_schema, wanted)
+171-
+172-
+173-def analyze(home, folder, selection, fields):
+174-    backend = home/'rubin-live/search/rubin-distant-watch.py'
+--
+183-                scope='Existing configured sky fields; selected observation window only. One night may be insufficient for linking.',
+184-                log=str(folder/'analysis.log'))
+185-
+186-
+187-def save_report(folder, manifest, packets):
+188-    from astropy.time import Time
+189-    manifest['finished_utc'] = now()
+190-    atomic(folder/'report.json', json.dumps(manifest, indent=2, allow_nan=False))
+191-    rows = []
+192-    for packet in reversed(packets[-200:]):
+193:        source = packet['diaSource']; oid = source.get('diaObjectId')
+194:        values = [str(source['diaSourceId']),
+195-                  Time(source['midpointMjdTai'], format='mjd', scale='tai').utc.isot+'Z',
+196-                  str(source.get('band') or ''), str(oid or ''), str(source.get('ssObjectId') or '')]
+197-        rows.append('<tr>'+''.join('<td>'+html.escape(x)+'</td>' for x in values)+'</tr>')
+198-    details = html.escape(json.dumps(manifest, indent=2))
+199-    link = '<p><a href="distant-analysis/reports/latest.html">Distant-object analysis</a></p>' if manifest.get('analysis', {}).get('returncode') == 0 else ''
+200-    doc = ('<!doctype html><meta charset="utf-8"><title>Rubin catch-up '+manifest['report_date']+'</title>'
+201-           '<style>body{font:16px system-ui;max-width:1100px;margin:2rem auto;padding:1rem}td,th{padding:.5rem;text-align:left}pre{white-space:pre-wrap}</style>'
+202-           '<h1>Rubin archive catch-up · '+manifest['report_date']+'</h1><p>'+html.escape(manifest['status'])+'</p>'
+203-           '<p>Retrieval time and observation dates are separate. No confirmed discoveries. This is a retrieval inventory; '
+204-           'the optional analysis uses only the configured fields. Counts do not prove full-survey or full-night completeness.</p>'
+
+=== HISTORICAL TRANSFER EXAMPLE ===
+dates:
+  startdate: '2026-11-01'
+  stopdate: '2026-11-13'
+filters: []
+blocks: []
+content:
+  - diaSource
+extra_cond:
+  - diaSource.ra BETWEEN 33.48 AND 35.51
+  - diaSource.dec BETWEEN -5.66 AND -3.65
+catalog_filename: ""
+
+=== RECENT REQUEST CONTENT ===
+--- /home/pepper/rubin-live/catchup/2026-12-01/request.yml ---
+content:
+- diaSource
+--- /home/pepper/rubin-live/catchup/2026-12-02/request.yml ---
+content:
+- diaSource
+
+=== DEPLOYED CATCHUP COMMAND ===
+
+=== CURRENT COLLECTOR SCHEMAS ===
+
+Directory: /home/pepper/rubin-live/alerts/unattended
+171286337165983866.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171286337193246811.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171286337164410906.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171286337163886699.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171286337160740892.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+
+Directory: /home/pepper/rubin-quasar/alerts
+171281956860854319.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171281956488085536.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171281956447715386.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171281956492804189.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []
+171281928965062712.avro
+Fields: brokerEndProcessTimestamp, brokerIngestMjd, brokerStartProcessTimestamp, clf, cutoutDifference, cutoutScience, cutoutTemplate, diaObject, diaSource, diaSourceId, fink_broker_version, fink_science_version, lc_features, lsst_schema_version, misc, mpc_orbits, observation_reason, pred, prvDiaForcedSources, prvDiaSources, publisher, ssSource, target_name, xm
+Missing core fields: []

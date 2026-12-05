@@ -102,7 +102,18 @@ def inspect(directory, day):
         pending = []
         try:
             with path.open('rb') as stream:
-                for packet in reader(stream):
+                avro = reader(stream)
+                required = {'diaSource', 'ssSource', 'xm'}
+                fields = {
+                    field['name']
+                    for field in avro.writer_schema.get('fields', [])
+                }
+                missing = required - fields
+                if missing:
+                    raise ValueError(
+                        f'Missing required Avro structures: {sorted(missing)}'
+                    )
+                for packet in avro:
                     source = packet.get('diaSource')
                     if not isinstance(source, dict):
                         raise ValueError('missing nested diaSource; choose diaSource root content')

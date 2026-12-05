@@ -105,3 +105,94 @@ Archive completeness remains unverified. Findings from the
 current local population must not be generalized to the
 entire Rubin alert population without supporting evidence.
 
+
+---
+
+## PSA-001 Resolution — 2026-12-05
+
+Status: PRINCIPAL INVESTIGATION COMPLETE
+
+### Established findings
+
+The dominant cause of missing supplemental Solar
+System and catalog metadata was historical acquisition
+projection, rather than demonstrated local corruption.
+
+All 13,124 registered acquisition files passed
+checksum verification.
+
+Of 313,779 active detections:
+
+- 60,906 lacked supplemental SSO identification.
+- 289,617 lacked acquired catalog metadata.
+- 31,125 distinct SSO identities were affected.
+
+### Experimental validation
+
+A controlled historical acquisition recovered all
+248 targeted detections from Fink.
+
+All 17 targeted supplemental SSO identifications
+were recovered.
+
+All 248 targets supplied usable cross-match values
+under the existing descriptive metadata heuristic.
+
+Seven null-versus-absent schema differences were
+identified and accommodated by a restrictive
+compatibility policy.
+
+### Engineering resolution
+
+An independent provenance-aware enrichment layer
+was implemented and operationally validated.
+
+- 248 enriched detections
+- 265 supplemental records
+- 10 registered recovery files
+- Zero enrichment conflicts
+- Zero duplicate insertions on repeat import
+- Successful read-only retrieval of every target
+
+Historical catch-up validation now requires the
+following Avro writer-schema structures:
+
+- diaSource
+- ssSource
+- xm
+
+Null supplemental values remain acceptable.
+
+All 16 catch-up regression tests passed.
+Deployment integrity verified on Pots.
+Both continuous collectors remained active.
+
+### Scientific limitations
+
+Missing acquired metadata must not be interpreted
+as evidence of an uncatalogued astronomical object.
+
+Catalog metadata availability is not proof of
+a confirmed astronomical association.
+
+The historical pilot establishes engineering
+feasibility, not population-wide recovery rates.
+
+### Deferred engineering work
+
+- Bulk historical metadata recovery.
+- Production scanner integration with enrichment.
+- Comprehensive importer failure-injection testing.
+- Automated continuous-stream schema monitoring.
+- Scientific validation of individual catalog matches.
+
+### Supporting documentation
+
+docs/research/psa001/
+src/enrichment/
+
+Principal enrichment implementation commit:
+a74ae95
+
+PSA-002 remains open and is the next principal
+structural research investigation.

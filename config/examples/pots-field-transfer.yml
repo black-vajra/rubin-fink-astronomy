@@ -5,6 +5,8 @@ filters: []
 blocks: []
 content:
   - diaSource
+  - ssSource
+  - xm
 extra_cond:
   - diaSource.ra BETWEEN 33.48 AND 35.51
   - diaSource.dec BETWEEN -5.66 AND -3.65

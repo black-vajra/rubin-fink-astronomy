@@ -28,15 +28,40 @@ SCHEMA = {'type': 'record', 'name': 'Alert', 'fields': [{'name': 'diaSource', 't
         {'name': 'band', 'type': 'string'}]}}]}
 
 
+# Standard fixtures must contain the required root structures.
+# Nullable fields represent observations without associations.
+SCHEMA["fields"].extend([
+    {
+        "name": "ssSource",
+        "type": ["null", {
+            "type": "record",
+            "name": "SolarSource",
+            "fields": [
+                {"name": "ssObjectId", "type": "long"}
+            ]
+        }],
+        "default": None,
+    },
+    {
+        "name": "xm",
+        "type": ["null", {
+            "type": "map",
+            "values": "string"
+        }],
+        "default": None,
+    },
+])
+
+
 def packet(sid=SID, utc='2026-12-01T04:00:00', processed=1., withdrawn=0.):
     return {'diaSource': dict(diaSourceId=sid, midpointMjdTai=float(Time(utc, scale='utc').tai.mjd),
                               timeProcessedMjdTai=processed, timeWithdrawnMjdTai=withdrawn, band='g')}
 
 
-def avro(path, packets):
+def avro(path, packets, schema=SCHEMA):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('wb') as stream:
-        writer(stream, SCHEMA, packets)
+        writer(stream, schema, packets)
 
 
 class Checks(unittest.TestCase):
@@ -183,6 +208,134 @@ class Checks(unittest.TestCase):
             other.write_text(yaml.safe_dump(value))
             with self.assertRaises(ValueError):
                 self.run_fetch(root, config=other)
+
+
+
+    def reduced_schema(self, missing):
+        return {
+            **SCHEMA,
+            "fields": [
+                field for field in SCHEMA["fields"]
+                if field["name"] != missing
+            ],
+        }
+
+    def test_complete_schema_with_null_metadata(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            avro(root/"complete.avro", [packet()])
+
+            stats, selected = c.inspect(root, "2026-12-01")
+
+            self.assertEqual(stats["readable_packets"], 1)
+            self.assertFalse(stats["file_errors"])
+            self.assertEqual(len(selected), 1)
+            self.assertIn("ssSource", selected[0])
+            self.assertIn("xm", selected[0])
+            self.assertIsNone(selected[0]["ssSource"])
+            self.assertIsNone(selected[0]["xm"])
+
+    def test_missing_ssSource_schema_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root/"reduced.avro"
+
+            avro(path, [packet()],
+                 self.reduced_schema("ssSource"))
+
+            original = path.read_bytes()
+            stats, selected = c.inspect(root, "2026-12-01")
+
+            self.assertEqual(stats["readable_packets"], 0)
+            self.assertEqual(len(stats["file_errors"]), 1)
+            self.assertIn(
+                "ssSource",
+                stats["file_errors"][0]["error"],
+            )
+            self.assertFalse(selected)
+            self.assertEqual(path.read_bytes(), original)
+
+    def test_missing_xm_schema_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root/"reduced.avro"
+
+            avro(path, [packet()],
+                 self.reduced_schema("xm"))
+
+            original = path.read_bytes()
+            stats, selected = c.inspect(root, "2026-12-01")
+
+            self.assertEqual(stats["readable_packets"], 0)
+            self.assertEqual(len(stats["file_errors"]), 1)
+            self.assertIn(
+                "xm",
+                stats["file_errors"][0]["error"],
+            )
+            self.assertFalse(selected)
+            self.assertEqual(path.read_bytes(), original)
+
+    def test_mixed_complete_and_incomplete_schemas(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+
+            complete = root/"complete.avro"
+            incomplete = root/"incomplete.avro"
+
+            avro(complete, [packet()])
+            avro(incomplete, [packet(SID+1)],
+                 self.reduced_schema("xm"))
+
+            before = {
+                path: path.read_bytes()
+                for path in (complete, incomplete)
+            }
+
+            stats, selected = c.inspect(root, "2026-12-01")
+
+            self.assertEqual(stats["readable_packets"], 1)
+            self.assertEqual(len(stats["file_errors"]), 1)
+            self.assertEqual(len(selected), 1)
+            self.assertEqual(
+                selected[0]["diaSource"]["diaSourceId"],
+                SID,
+            )
+
+            for path, original in before.items():
+                self.assertEqual(path.read_bytes(), original)
+
+    def test_incomplete_schema_blocks_reconciliation(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+
+            raw = (
+                root/"catchup"
+                /"ftransfer_lsst_2026-12-01_1"/"raw"
+            )
+
+            avro(raw/"complete.avro", [packet()])
+
+            incomplete = raw/"incomplete.avro"
+
+            avro(incomplete, [packet(SID+1)],
+                 self.reduced_schema("ssSource"))
+
+            original = incomplete.read_bytes()
+
+            code, manifest = self.run_fetch(
+                root,
+                expected_count=1,
+                job_finished=True,
+            )
+
+            # Even a matching readable-packet count must
+            # not conceal a rejected acquisition file.
+            self.assertEqual(code, 2)
+            self.assertEqual(
+                len(manifest["verification"]["file_errors"]),
+                1,
+            )
+            self.assertEqual(incomplete.read_bytes(), original)
 
 
 if __name__ == '__main__':
