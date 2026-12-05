@@ -1,0 +1,906 @@
+{
+  "investigation": "PSA-001",
+  "phase": "1C",
+  "generated_utc": "2026-12-05T15:29:30.150634+00:00",
+  "known_sso": 64448,
+  "by_visit_date": {
+    "20261029": {
+      "total": 280,
+      "complete": 280,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261030": {
+      "total": 125,
+      "complete": 125,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261104": {
+      "total": 148,
+      "complete": 115,
+      "missing": 33,
+      "complete_percent": 77.7027
+    },
+    "20261105": {
+      "total": 181,
+      "complete": 160,
+      "missing": 21,
+      "complete_percent": 88.3978
+    },
+    "20261106": {
+      "total": 156,
+      "complete": 145,
+      "missing": 11,
+      "complete_percent": 92.9487
+    },
+    "20261107": {
+      "total": 175,
+      "complete": 158,
+      "missing": 17,
+      "complete_percent": 90.2857
+    },
+    "20261108": {
+      "total": 148,
+      "complete": 112,
+      "missing": 36,
+      "complete_percent": 75.6757
+    },
+    "20261109": {
+      "total": 142,
+      "complete": 142,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261110": {
+      "total": 260,
+      "complete": 242,
+      "missing": 18,
+      "complete_percent": 93.0769
+    },
+    "20261111": {
+      "total": 827,
+      "complete": 783,
+      "missing": 44,
+      "complete_percent": 94.6796
+    },
+    "20261112": {
+      "total": 17314,
+      "complete": 201,
+      "missing": 17113,
+      "complete_percent": 1.1609
+    },
+    "20261113": {
+      "total": 13294,
+      "complete": 198,
+      "missing": 13096,
+      "complete_percent": 1.4894
+    },
+    "20261114": {
+      "total": 30900,
+      "complete": 383,
+      "missing": 30517,
+      "complete_percent": 1.2395
+    },
+    "20261127": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261129": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261130": {
+      "total": 207,
+      "complete": 207,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261201": {
+      "total": 289,
+      "complete": 289,
+      "missing": 0,
+      "complete_percent": 100.0
+    }
+  },
+  "by_transfer": {
+    "archive-selection:archive-validation-input": {
+      "total": 1409,
+      "complete": 1409,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-14_441855": {
+      "total": 46,
+      "complete": 0,
+      "missing": 46,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-14_761422": {
+      "total": 155,
+      "complete": 0,
+      "missing": 155,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-15_677795": {
+      "total": 172,
+      "complete": 0,
+      "missing": 172,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-16_279371": {
+      "total": 17113,
+      "complete": 0,
+      "missing": 17113,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-16_296945": {
+      "total": 13096,
+      "complete": 0,
+      "missing": 13096,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-11-18_944532": {
+      "total": 30517,
+      "complete": 0,
+      "missing": 30517,
+      "complete_percent": 0.0
+    },
+    "archive-selection:ftransfer_lsst_2026-12-01_14476": {
+      "total": 207,
+      "complete": 207,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "archive-selection:ftransfer_lsst_2026-12-03_130252": {
+      "total": 289,
+      "complete": 289,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "sampled-stream:other:/home/pepper/rubin-live/alerts/unattended": {
+      "total": 1641,
+      "complete": 1641,
+      "missing": 0,
+      "complete_percent": 100.0
+    }
+  },
+  "by_filter_and_origin": {
+    "archive-selection+sampled-stream:i": {
+      "total": 3,
+      "complete": 3,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "archive-selection+sampled-stream:z": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "archive-selection:g": {
+      "total": 263,
+      "complete": 2,
+      "missing": 261,
+      "complete_percent": 0.7605
+    },
+    "archive-selection:i": {
+      "total": 44157,
+      "complete": 1157,
+      "missing": 43000,
+      "complete_percent": 2.6202
+    },
+    "archive-selection:r": {
+      "total": 16987,
+      "complete": 0,
+      "missing": 16987,
+      "complete_percent": 0.0
+    },
+    "archive-selection:u": {
+      "total": 264,
+      "complete": 0,
+      "missing": 264,
+      "complete_percent": 0.0
+    },
+    "archive-selection:z": {
+      "total": 1136,
+      "complete": 742,
+      "missing": 394,
+      "complete_percent": 65.3169
+    },
+    "sampled-stream:g": {
+      "total": 6,
+      "complete": 6,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "sampled-stream:i": {
+      "total": 1168,
+      "complete": 1168,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "sampled-stream:r": {
+      "total": 340,
+      "complete": 340,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "sampled-stream:u": {
+      "total": 6,
+      "complete": 6,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "sampled-stream:z": {
+      "total": 117,
+      "complete": 117,
+      "missing": 0,
+      "complete_percent": 100.0
+    }
+  },
+  "by_visit_date_and_origin": {
+    "20261029:archive-selection": {
+      "total": 280,
+      "complete": 280,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261030:archive-selection": {
+      "total": 125,
+      "complete": 125,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261104:archive-selection": {
+      "total": 148,
+      "complete": 115,
+      "missing": 33,
+      "complete_percent": 77.7027
+    },
+    "20261105:archive-selection": {
+      "total": 117,
+      "complete": 96,
+      "missing": 21,
+      "complete_percent": 82.0513
+    },
+    "20261105:sampled-stream": {
+      "total": 64,
+      "complete": 64,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261106:archive-selection": {
+      "total": 70,
+      "complete": 59,
+      "missing": 11,
+      "complete_percent": 84.2857
+    },
+    "20261106:sampled-stream": {
+      "total": 86,
+      "complete": 86,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261107:archive-selection": {
+      "total": 96,
+      "complete": 79,
+      "missing": 17,
+      "complete_percent": 82.2917
+    },
+    "20261107:sampled-stream": {
+      "total": 79,
+      "complete": 79,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261108:archive-selection": {
+      "total": 144,
+      "complete": 108,
+      "missing": 36,
+      "complete_percent": 75.0
+    },
+    "20261108:sampled-stream": {
+      "total": 4,
+      "complete": 4,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261109:sampled-stream": {
+      "total": 142,
+      "complete": 142,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261110:archive-selection": {
+      "total": 133,
+      "complete": 115,
+      "missing": 18,
+      "complete_percent": 86.4662
+    },
+    "20261110:sampled-stream": {
+      "total": 127,
+      "complete": 127,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261111:archive-selection": {
+      "total": 255,
+      "complete": 211,
+      "missing": 44,
+      "complete_percent": 82.7451
+    },
+    "20261111:sampled-stream": {
+      "total": 572,
+      "complete": 572,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261112:archive-selection": {
+      "total": 17159,
+      "complete": 46,
+      "missing": 17113,
+      "complete_percent": 0.2681
+    },
+    "20261112:sampled-stream": {
+      "total": 155,
+      "complete": 155,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261113:archive-selection": {
+      "total": 13172,
+      "complete": 76,
+      "missing": 13096,
+      "complete_percent": 0.577
+    },
+    "20261113:sampled-stream": {
+      "total": 122,
+      "complete": 122,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261114:archive-selection": {
+      "total": 30616,
+      "complete": 99,
+      "missing": 30517,
+      "complete_percent": 0.3234
+    },
+    "20261114:sampled-stream": {
+      "total": 284,
+      "complete": 284,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261127:sampled-stream": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261129:sampled-stream": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261130:archive-selection": {
+      "total": 204,
+      "complete": 204,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261130:archive-selection+sampled-stream": {
+      "total": 3,
+      "complete": 3,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261201:archive-selection": {
+      "total": 288,
+      "complete": 288,
+      "missing": 0,
+      "complete_percent": 100.0
+    },
+    "20261201:archive-selection+sampled-stream": {
+      "total": 1,
+      "complete": 1,
+      "missing": 0,
+      "complete_percent": 100.0
+    }
+  },
+  "examples": {
+    "archive-selection:archive-validation-input:complete": [
+      {
+        "sid": "171141215989792808",
+        "visit": "2026102900239",
+        "band": "i",
+        "processed_mjd_tai": 61343.13821663233,
+        "payload_sha256": "b3bdc232628db0f41c211195ad114a9056170dc9130b4aae0eb4f6770109bfd8",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/archive-validation-input/20261130T162724675018Z/packets/008c38b725571875f42127bb.avro",
+            "file_sha256": "e637332981f4b5a00ffdda1d4eee87fcfca6e96d63b796786d037b67f730a4a5"
+          }
+        ]
+      },
+      {
+        "sid": "171141215989792811",
+        "visit": "2026102900239",
+        "band": "i",
+        "processed_mjd_tai": 61343.13821663233,
+        "payload_sha256": "e81fc3dadef1eabdcc20ff4387c8f286aa832bed60defadb706af18c2b1b7384",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/archive-validation-input/20261130T162724675018Z/packets/008c38b725571875f42127bb.avro",
+            "file_sha256": "e637332981f4b5a00ffdda1d4eee87fcfca6e96d63b796786d037b67f730a4a5"
+          }
+        ]
+      },
+      {
+        "sid": "171141215981404183",
+        "visit": "2026102900239",
+        "band": "i",
+        "processed_mjd_tai": 61343.137782618534,
+        "payload_sha256": "7841d69373798b067732117b6caa75cad8e458e999d05122cf1138b93163bd06",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/archive-validation-input/20261130T162724675018Z/packets/0217695f4882fa4d6fb10da0.avro",
+            "file_sha256": "67706f2eb0e0a9869d766f9f1ede458325bc1953584a59932e5b3a2fb07577b6"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-14_441855:missing": [
+      {
+        "sid": "171167586533244957",
+        "visit": "2026110400107",
+        "band": "r",
+        "processed_mjd_tai": 61349.11173366828,
+        "payload_sha256": "26ee958d114b176522be39236c7dcadfc20282b66e250b2b5beac06a3d29f090",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-3-924231285.avro",
+            "file_sha256": "3e49ecce433cb2190ac4241f3f9a9c59dfc4968bdd0f11247b977fa9e24e1a3f"
+          }
+        ]
+      },
+      {
+        "sid": "171167586528002087",
+        "visit": "2026110400107",
+        "band": "r",
+        "processed_mjd_tai": 61349.111746303024,
+        "payload_sha256": "3245660d52a01e5d70a04cc329e21258711e7503a9e73e2cc17026b388d00ad0",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-4-209652396.avro",
+            "file_sha256": "ae159b3c02cdd78e93ce6ef5dc71c30d498ae1129b27a64cabe34fb88270dc34"
+          }
+        ]
+      },
+      {
+        "sid": "171167586551070727",
+        "visit": "2026110400107",
+        "band": "r",
+        "processed_mjd_tai": 61349.111768761344,
+        "payload_sha256": "45ed3d50ccfd546ba37dff37bdb6a57e51898c430a3114dbb05ed2c6ab6d5a6a",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-8-209652396.avro",
+            "file_sha256": "1eaa299a9eec59ab4e471e292178133874eccfb1ae250796dcd11fc3adc4fc4a"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-15_677795:missing": [
+      {
+        "sid": "171167604786331942",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "bc441c5626fa96fa6dfe803d4fc8efd6f2625da905147791e3acd625048fcd13",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-1-924231285.avro",
+            "file_sha256": "2250ecc1bbf6ee84103a46c117e910dbbd1c94ab7bc6a22b0c4207a21cf1fa08"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-1-398764591.avro",
+            "file_sha256": "27d4bb68c3146aa9c0a14923fe4339758ce633afd6a2b891d8f73c5c3bc3a4fd"
+          }
+        ]
+      },
+      {
+        "sid": "171167604786331915",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "d128405159ac6f3be02d63c1f7a775150ff412ac333a721d469c2364cfa46f44",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-10-924231285.avro",
+            "file_sha256": "2a9037b980de67e4021b62bba2875ffc0ad77d42c7efd8d4fbfa89d90aed5648"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-8-398764591.avro",
+            "file_sha256": "8d9e9ec2e144d61181f519c1b307a56abd9bc5cae846edee4b984b3896861f81"
+          }
+        ]
+      },
+      {
+        "sid": "171167604786331929",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "22a975cd931ff5569ad32b102102e27e43ed2ae4890b18535ab1480a158b303d",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-10-924231285.avro",
+            "file_sha256": "2a9037b980de67e4021b62bba2875ffc0ad77d42c7efd8d4fbfa89d90aed5648"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-1-398764591.avro",
+            "file_sha256": "27d4bb68c3146aa9c0a14923fe4339758ce633afd6a2b891d8f73c5c3bc3a4fd"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-14_761422:missing": [
+      {
+        "sid": "171167604786331942",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "bc441c5626fa96fa6dfe803d4fc8efd6f2625da905147791e3acd625048fcd13",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-1-924231285.avro",
+            "file_sha256": "2250ecc1bbf6ee84103a46c117e910dbbd1c94ab7bc6a22b0c4207a21cf1fa08"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-1-398764591.avro",
+            "file_sha256": "27d4bb68c3146aa9c0a14923fe4339758ce633afd6a2b891d8f73c5c3bc3a4fd"
+          }
+        ]
+      },
+      {
+        "sid": "171167604786331915",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "d128405159ac6f3be02d63c1f7a775150ff412ac333a721d469c2364cfa46f44",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-10-924231285.avro",
+            "file_sha256": "2a9037b980de67e4021b62bba2875ffc0ad77d42c7efd8d4fbfa89d90aed5648"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-8-398764591.avro",
+            "file_sha256": "8d9e9ec2e144d61181f519c1b307a56abd9bc5cae846edee4b984b3896861f81"
+          }
+        ]
+      },
+      {
+        "sid": "171167604786331929",
+        "visit": "2026110400243",
+        "band": "i",
+        "processed_mjd_tai": 61349.17947631254,
+        "payload_sha256": "22a975cd931ff5569ad32b102102e27e43ed2ae4890b18535ab1480a158b303d",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-10-924231285.avro",
+            "file_sha256": "2a9037b980de67e4021b62bba2875ffc0ad77d42c7efd8d4fbfa89d90aed5648"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-1-398764591.avro",
+            "file_sha256": "27d4bb68c3146aa9c0a14923fe4339758ce633afd6a2b891d8f73c5c3bc3a4fd"
+          }
+        ]
+      }
+    ],
+    "sampled-stream:other:/home/pepper/rubin-live/alerts/unattended:complete": [
+      {
+        "sid": "171171972898619445",
+        "visit": "2026110500020",
+        "band": "i",
+        "processed_mjd_tai": 61350.04891265148,
+        "payload_sha256": "e9741c6e3c623f2f18cb0818cc704b9b2fdfa3c4c86aa8c4b7cddb77f7c2602b",
+        "origins": [
+          {
+            "kind": "sampled-stream",
+            "path": "/home/pepper/rubin-live/alerts/unattended/171171972898619445.avro",
+            "file_sha256": "4ffe54fe233de0ec911d4d1802400ccf44895c3bf0f64f766f1ea1ca3bc69c82"
+          }
+        ]
+      },
+      {
+        "sid": "171171972900716612",
+        "visit": "2026110500020",
+        "band": "i",
+        "processed_mjd_tai": 61350.04892720774,
+        "payload_sha256": "e86ad68e209abf57354ef4300320bfeb54e5f7e033f184f75be88ad300496262",
+        "origins": [
+          {
+            "kind": "sampled-stream",
+            "path": "/home/pepper/rubin-live/alerts/unattended/171171972900716612.avro",
+            "file_sha256": "18582c0af1cefe7996411ba38e168ebdca2f12cc287d479737290907d0c43d00"
+          }
+        ]
+      },
+      {
+        "sid": "171171972949999754",
+        "visit": "2026110500020",
+        "band": "i",
+        "processed_mjd_tai": 61350.049194954154,
+        "payload_sha256": "d448a3454da1f0efd77251145d75966e14415e2af4d8a3c8bc7cef323659dd31",
+        "origins": [
+          {
+            "kind": "sampled-stream",
+            "path": "/home/pepper/rubin-live/alerts/unattended/171171972949999754.avro",
+            "file_sha256": "02493c00407893a8c2d850fee4be9302ce47191ff2d1684d0829d9e13439749e"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-16_279371:missing": [
+      {
+        "sid": "171202759688192041",
+        "visit": "2026111200023",
+        "band": "i",
+        "processed_mjd_tai": 61357.017496039334,
+        "payload_sha256": "dc54c9143ac8892652a2b96f7092414befa9e1ba9766e6885bee1c64ef9e7aa4",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_279371/part-1-354849523.avro",
+            "file_sha256": "17855c071dc0662f4573662740e218f1f3b9580cc7d8e9359bba5f8bdf73d9be"
+          }
+        ]
+      },
+      {
+        "sid": "171202759645200442",
+        "visit": "2026111200023",
+        "band": "i",
+        "processed_mjd_tai": 61357.01750882396,
+        "payload_sha256": "2596111e343cf3892bf7fb18c6949ca379ff27315587fc328da8ddd2e8e245c6",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_279371/part-1-354849523.avro",
+            "file_sha256": "17855c071dc0662f4573662740e218f1f3b9580cc7d8e9359bba5f8bdf73d9be"
+          }
+        ]
+      },
+      {
+        "sid": "171202759644676136",
+        "visit": "2026111200023",
+        "band": "i",
+        "processed_mjd_tai": 61357.0174875676,
+        "payload_sha256": "81fd5ed978c0617954ab45f6eab5043f125157a94fa85d92559b0c73bb83bf07",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_279371/part-1-354849523.avro",
+            "file_sha256": "17855c071dc0662f4573662740e218f1f3b9580cc7d8e9359bba5f8bdf73d9be"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-16_296945:missing": [
+      {
+        "sid": "171207156947746824",
+        "visit": "2026111300017",
+        "band": "i",
+        "processed_mjd_tai": 61358.01198070636,
+        "payload_sha256": "a232c1b9d8bc482b0895445300b719bf3926779e901365a59496354e077aa7c8",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_296945/part-1-160516793.avro",
+            "file_sha256": "2d2d51bf29f1c33267fc4a231884c7c2fb6302a41f2e56a2438b6bbb5bf5f7ea"
+          }
+        ]
+      },
+      {
+        "sid": "171207156889550915",
+        "visit": "2026111300017",
+        "band": "i",
+        "processed_mjd_tai": 61358.01198222897,
+        "payload_sha256": "ea6027bfa948a7738888a88f0d086d517dfbc9620768725c27e1287521f25fcc",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_296945/part-1-160516793.avro",
+            "file_sha256": "2d2d51bf29f1c33267fc4a231884c7c2fb6302a41f2e56a2438b6bbb5bf5f7ea"
+          }
+        ]
+      },
+      {
+        "sid": "171207156889550930",
+        "visit": "2026111300017",
+        "band": "i",
+        "processed_mjd_tai": 61358.01198222897,
+        "payload_sha256": "90b0a454dd159043926f2d83e71eca388c649202e2dbf37288559d4e57bed568",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_296945/part-1-160516793.avro",
+            "file_sha256": "2d2d51bf29f1c33267fc4a231884c7c2fb6302a41f2e56a2438b6bbb5bf5f7ea"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-11-18_944532:missing": [
+      {
+        "sid": "171211554925576235",
+        "visit": "2026111400017",
+        "band": "i",
+        "processed_mjd_tai": 61359.01273521382,
+        "payload_sha256": "dad42dea38e59659b4ccad6aed4678702c1c23101b0bb937c3afcdd5e1d6ad6b",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-18_944532/part-1-179207654.avro",
+            "file_sha256": "a3debe3aa5595e9160add15c7507ec0e00e44d51e70fffd88b74620e61c6a014"
+          }
+        ]
+      },
+      {
+        "sid": "171211554981150812",
+        "visit": "2026111400017",
+        "band": "i",
+        "processed_mjd_tai": 61359.01274726345,
+        "payload_sha256": "2aaacbe5e4ed027f0620350c6b42bc5c8d1f7481c9c9c46b49129eb719be8323",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-18_944532/part-1-179207654.avro",
+            "file_sha256": "a3debe3aa5595e9160add15c7507ec0e00e44d51e70fffd88b74620e61c6a014"
+          }
+        ]
+      },
+      {
+        "sid": "171211554961227788",
+        "visit": "2026111400017",
+        "band": "i",
+        "processed_mjd_tai": 61359.012754400304,
+        "payload_sha256": "827c586f382c980ff5a191adbed230c3c3cbc0cb22d04c98360986d19cfda8b7",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-18_944532/part-1-179207654.avro",
+            "file_sha256": "a3debe3aa5595e9160add15c7507ec0e00e44d51e70fffd88b74620e61c6a014"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-12-01_14476:complete": [
+      {
+        "sid": "171281928923119625",
+        "visit": "2026113000056",
+        "band": "g",
+        "processed_mjd_tai": 61375.051320511724,
+        "payload_sha256": "4770f7d472b9388706fdcbe0ada466ec40a22d4a713f3243f6c81203a9ae1e7e",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-1-292249176.avro",
+            "file_sha256": "91b946c58b75cc363a4f1a142a49bce7fb2f145155baab7f4ceed36e6a228c4e"
+          }
+        ]
+      },
+      {
+        "sid": "171281929188409474",
+        "visit": "2026113000058",
+        "band": "i",
+        "processed_mjd_tai": 61375.053846435614,
+        "payload_sha256": "e070b61b876c297b3747a14768405f3e1dde819e58727778263a3ece7a5db926",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-2-573126970.avro",
+            "file_sha256": "35cc63ef95680d9555bcd32f4ca7e901b934b908e5178e5327a14bab61824c88"
+          }
+        ]
+      },
+      {
+        "sid": "171281944079761441",
+        "visit": "2026113000169",
+        "band": "i",
+        "processed_mjd_tai": 61375.112801496885,
+        "payload_sha256": "b22d464ed5f79470cc7e2cc168ec97526c6c5e87e30d58bbdb057b9822179169",
+        "origins": [
+          {
+            "kind": "sampled-stream",
+            "path": "/home/pepper/rubin-live/alerts/unattended/171281944079761441.avro",
+            "file_sha256": "96869e135daff1f348988035443aa0046deaba946c9793f8836ac427e194ff35"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-2-463622907.avro",
+            "file_sha256": "1664846da8c68ad8f60da9414d35de8ad802a5b65011c4b45996ed0af6c721b8"
+          }
+        ]
+      }
+    ],
+    "archive-selection:ftransfer_lsst_2026-12-03_130252:complete": [
+      {
+        "sid": "171286337062174834",
+        "visit": "2026120100131",
+        "band": "z",
+        "processed_mjd_tai": 61376.10634901443,
+        "payload_sha256": "a94084eff62d9f19f2873b8ffd4deb20fef96df6331521c31d4d1ff26accc883",
+        "origins": [
+          {
+            "kind": "sampled-stream",
+            "path": "/home/pepper/rubin-live/alerts/unattended/171286337062174834.avro",
+            "file_sha256": "c924e3f50bfafe0e841f7f6b89cdd4c9bd56fb97c405b14eede83aa316dfa886"
+          },
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/raw/part-2-209652396.avro",
+            "file_sha256": "c6f61b64423a893b88158fb1f0e97bbfe2fc4c4d4c738cda77f4990aa35113ff"
+          }
+        ]
+      },
+      {
+        "sid": "171286337061651834",
+        "visit": "2026120100131",
+        "band": "z",
+        "processed_mjd_tai": 61376.106175480585,
+        "payload_sha256": "9079623602901f43f39a38e66767ef8aac53f04cf1e86541f71759bf45687a1f",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/raw/part-1-204159575.avro",
+            "file_sha256": "83cce3e12104ba93e258076acdcec3f1f490fe7f16466f812146abcaf23b2770"
+          }
+        ]
+      },
+      {
+        "sid": "171286337042251856",
+        "visit": "2026120100131",
+        "band": "z",
+        "processed_mjd_tai": 61376.10628488809,
+        "payload_sha256": "412c4c207cc5f5821376e1c7ba3661f1182344d7c1f99526bfa8620eeb7d00e4",
+        "origins": [
+          {
+            "kind": "archive-selection",
+            "path": "/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/raw/part-1-204159575.avro",
+            "file_sha256": "83cce3e12104ba93e258076acdcec3f1f490fe7f16466f812146abcaf23b2770"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Visit date derived from Rubin visit identifier.",
+    "Transfer populations can overlap.",
+    "Transfer counts must not be summed as unique detections.",
+    "Counts describe normalized canonical payloads.",
+    "Processing timestamps are not software version identifiers.",
+    "No database modifications."
+  ]
+}

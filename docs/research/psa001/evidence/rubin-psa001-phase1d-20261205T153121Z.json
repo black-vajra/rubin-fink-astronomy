@@ -1,0 +1,4356 @@
+{
+  "investigation": "PSA-001",
+  "phase": "1D",
+  "generated_utc": "2026-12-05T15:31:22.053577+00:00",
+  "source_report": "/home/pepper/Downloads/rubin-psa001-phase1c-20261205T152923Z.json",
+  "original_files_examined": 22,
+  "summary": {
+    "matched_packet_occurrences": 32,
+    "raw_state:absent": 18,
+    "payload_hash_match": 32,
+    "missing_expected_examples": 0,
+    "verified_files": 22,
+    "schemas_without_ssSource": 10,
+    "raw_state:populated_dictionary": 14,
+    "schemas_with_ssSource": 12
+  },
+  "files": [
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-3-924231285.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171167586533244957",
+          "processed_mjd_tai": 61349.11173366828,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21164728219219781,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "26ee958d114b176522be39236c7dcadfc20282b66e250b2b5beac06a3d29f090",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "3e49ecce433cb2190ac4241f3f9a9c59dfc4968bdd0f11247b977fa9e24e1a3f",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-4-209652396.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171167586528002087",
+          "processed_mjd_tai": 61349.111746303024,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21165827645585473,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "3245660d52a01e5d70a04cc329e21258711e7503a9e73e2cc17026b388d00ad0",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "ae159b3c02cdd78e93ce6ef5dc71c30d498ae1129b27a64cabe34fb88270dc34",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_441855/part-8-209652396.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171167586551070727",
+          "processed_mjd_tai": 61349.111768761344,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163645735089730,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "45ed3d50ccfd546ba37dff37bdb6a57e51898c430a3114dbb05ed2c6ab6d5a6a",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "1eaa299a9eec59ab4e471e292178133874eccfb1ae250796dcd11fc3adc4fc4a",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-1-924231285.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171167604786331942",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21165806238053957,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "bc441c5626fa96fa6dfe803d4fc8efd6f2625da905147791e3acd625048fcd13",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "2250ecc1bbf6ee84103a46c117e910dbbd1c94ab7bc6a22b0c4207a21cf1fa08",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-14_761422/part-10-924231285.avro",
+      "expected_examples": 2,
+      "matches": [
+        {
+          "sid": "171167604786331915",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163628842660691,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "d128405159ac6f3be02d63c1f7a775150ff412ac333a721d469c2364cfa46f44",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171167604786331929",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21165815013388356,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "22a975cd931ff5569ad32b102102e27e43ed2ae4890b18535ab1480a158b303d",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "2a9037b980de67e4021b62bba2875ffc0ad77d42c7efd8d4fbfa89d90aed5648",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-1-398764591.avro",
+      "expected_examples": 2,
+      "matches": [
+        {
+          "sid": "171167604786331942",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21165806238053957,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "bc441c5626fa96fa6dfe803d4fc8efd6f2625da905147791e3acd625048fcd13",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171167604786331929",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21165815013388356,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "22a975cd931ff5569ad32b102102e27e43ed2ae4890b18535ab1480a158b303d",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "27d4bb68c3146aa9c0a14923fe4339758ce633afd6a2b891d8f73c5c3bc3a4fd",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-15_677795/part-8-398764591.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171167604786331915",
+          "processed_mjd_tai": 61349.17947631254,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163628842660691,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "d128405159ac6f3be02d63c1f7a775150ff412ac333a721d469c2364cfa46f44",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "8d9e9ec2e144d61181f519c1b307a56abd9bc5cae846edee4b984b3896861f81",
+      "checksum_verified": true,
+      "writer_schema_sha256": "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_279371/part-1-354849523.avro",
+      "expected_examples": 3,
+      "matches": [
+        {
+          "sid": "171202759688192041",
+          "processed_mjd_tai": 61357.017496039334,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 20892066733830982,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "dc54c9143ac8892652a2b96f7092414befa9e1ba9766e6885bee1c64ef9e7aa4",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171202759645200442",
+          "processed_mjd_tai": 61357.01750882396,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21164732598530638,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "2596111e343cf3892bf7fb18c6949ca379ff27315587fc328da8ddd2e8e245c6",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171202759644676136",
+          "processed_mjd_tai": 61357.0174875676,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21164728302121046,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "81fd5ed978c0617954ab45f6eab5043f125157a94fa85d92559b0c73bb83bf07",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "17855c071dc0662f4573662740e218f1f3b9580cc7d8e9359bba5f8bdf73d9be",
+      "checksum_verified": true,
+      "writer_schema_sha256": "3f88bb4f6e7f53291b9fa977d76ea407e54a63ca14ecd516711e08f7a6b4613a",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-16_296945/part-1-160516793.avro",
+      "expected_examples": 3,
+      "matches": [
+        {
+          "sid": "171207156947746824",
+          "processed_mjd_tai": 61358.01198070636,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21164723973208142,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "a232c1b9d8bc482b0895445300b719bf3926779e901365a59496354e077aa7c8",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171207156889550915",
+          "processed_mjd_tai": 61358.01198222897,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163607400200018,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "ea6027bfa948a7738888a88f0d086d517dfbc9620768725c27e1287521f25fcc",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171207156889550930",
+          "processed_mjd_tai": 61358.01198222897,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163628876216135,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "90b0a454dd159043926f2d83e71eca388c649202e2dbf37288559d4e57bed568",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "2d2d51bf29f1c33267fc4a231884c7c2fb6302a41f2e56a2438b6bbb5bf5f7ea",
+      "checksum_verified": true,
+      "writer_schema_sha256": "3f88bb4f6e7f53291b9fa977d76ea407e54a63ca14ecd516711e08f7a6b4613a",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/ftransfer_lsst_2026-11-18_944532/part-1-179207654.avro",
+      "expected_examples": 3,
+      "matches": [
+        {
+          "sid": "171211554925576235",
+          "processed_mjd_tai": 61359.01273521382,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 20890954234868305,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "dad42dea38e59659b4ccad6aed4678702c1c23101b0bb937c3afcdd5e1d6ad6b",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171211554981150812",
+          "processed_mjd_tai": 61359.01274726345,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163615654066508,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "2aaacbe5e4ed027f0620350c6b42bc5c8d1f7481c9c9c46b49129eb719be8323",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171211554961227788",
+          "processed_mjd_tai": 61359.012754400304,
+          "raw_ssSource_state": "absent",
+          "raw_primary_id": 21163628842726736,
+          "raw_supplemental_id": null,
+          "raw_designation": null,
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId"
+          ],
+          "normalized_ssSource_state": "empty_dictionary",
+          "normalized_payload_sha256": "827c586f382c980ff5a191adbed230c3c3cbc0cb22d04c98360986d19cfda8b7",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "a3debe3aa5595e9160add15c7507ec0e00e44d51e70fffd88b74620e61c6a014",
+      "checksum_verified": true,
+      "writer_schema_sha256": "3f88bb4f6e7f53291b9fa977d76ea407e54a63ca14ecd516711e08f7a6b4613a",
+      "writer_root_fields": [
+        "diaSource"
+      ],
+      "writer_has_ssSource": false,
+      "writer_ssSource_definition": null,
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/unattended/171171972898619445.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171171972898619445",
+          "processed_mjd_tai": 61350.04891265148,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164723856095566,
+          "raw_supplemental_id": 21164723856095566,
+          "raw_designation": "2014 GN69",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "e9741c6e3c623f2f18cb0818cc704b9b2fdfa3c4c86aa8c4b7cddb77f7c2602b",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "4ffe54fe233de0ec911d4d1802400ccf44895c3bf0f64f766f1ea1ca3bc69c82",
+      "checksum_verified": true,
+      "writer_schema_sha256": "70961bba97c455b3cc830842d77cc94a762c1e9adba4ef6222f203ac07217003",
+      "writer_root_fields": [
+        "diaSourceId",
+        "observation_reason",
+        "target_name",
+        "diaSource",
+        "prvDiaSources",
+        "prvDiaForcedSources",
+        "diaObject",
+        "ssSource",
+        "mpc_orbits",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "brokerIngestMjd",
+        "lsst_schema_version",
+        "brokerStartProcessTimestamp",
+        "fink_broker_version",
+        "fink_science_version",
+        "publisher",
+        "lc_features",
+        "clf",
+        "xm",
+        "pred",
+        "misc",
+        "brokerEndProcessTimestamp"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/unattended/171171972900716612.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171171972900716612",
+          "processed_mjd_tai": 61350.04892720774,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164728286328665,
+          "raw_supplemental_id": 21164728286328665,
+          "raw_designation": "2015 OY157",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "e86ad68e209abf57354ef4300320bfeb54e5f7e033f184f75be88ad300496262",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "18582c0af1cefe7996411ba38e168ebdca2f12cc287d479737290907d0c43d00",
+      "checksum_verified": true,
+      "writer_schema_sha256": "70961bba97c455b3cc830842d77cc94a762c1e9adba4ef6222f203ac07217003",
+      "writer_root_fields": [
+        "diaSourceId",
+        "observation_reason",
+        "target_name",
+        "diaSource",
+        "prvDiaSources",
+        "prvDiaForcedSources",
+        "diaObject",
+        "ssSource",
+        "mpc_orbits",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "brokerIngestMjd",
+        "lsst_schema_version",
+        "brokerStartProcessTimestamp",
+        "fink_broker_version",
+        "fink_science_version",
+        "publisher",
+        "lc_features",
+        "clf",
+        "xm",
+        "pred",
+        "misc",
+        "brokerEndProcessTimestamp"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/unattended/171171972949999754.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171171972949999754",
+          "processed_mjd_tai": 61350.049194954154,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164724125513562,
+          "raw_supplemental_id": 21164724125513562,
+          "raw_designation": "2014 WZ147",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "d448a3454da1f0efd77251145d75966e14415e2af4d8a3c8bc7cef323659dd31",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "02493c00407893a8c2d850fee4be9302ce47191ff2d1684d0829d9e13439749e",
+      "checksum_verified": true,
+      "writer_schema_sha256": "70961bba97c455b3cc830842d77cc94a762c1e9adba4ef6222f203ac07217003",
+      "writer_root_fields": [
+        "diaSourceId",
+        "observation_reason",
+        "target_name",
+        "diaSource",
+        "prvDiaSources",
+        "prvDiaForcedSources",
+        "diaObject",
+        "ssSource",
+        "mpc_orbits",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "brokerIngestMjd",
+        "lsst_schema_version",
+        "brokerStartProcessTimestamp",
+        "fink_broker_version",
+        "fink_science_version",
+        "publisher",
+        "lc_features",
+        "clf",
+        "xm",
+        "pred",
+        "misc",
+        "brokerEndProcessTimestamp"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/unattended/171281944079761441.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171281944079761441",
+          "processed_mjd_tai": 61375.112801496885,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164723991884374,
+          "raw_supplemental_id": 21164723991884374,
+          "raw_designation": "2014 OV232",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "b22d464ed5f79470cc7e2cc168ec97526c6c5e87e30d58bbdb057b9822179169",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "96869e135daff1f348988035443aa0046deaba946c9793f8836ac427e194ff35",
+      "checksum_verified": true,
+      "writer_schema_sha256": "7c0979b25d12240ab1c3011bda9b9d2d2e25546e68ef23b6f49f23052b6ba7d3",
+      "writer_root_fields": [
+        "diaSourceId",
+        "observation_reason",
+        "target_name",
+        "diaSource",
+        "prvDiaSources",
+        "prvDiaForcedSources",
+        "diaObject",
+        "ssSource",
+        "mpc_orbits",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "brokerIngestMjd",
+        "lsst_schema_version",
+        "brokerStartProcessTimestamp",
+        "fink_broker_version",
+        "fink_science_version",
+        "publisher",
+        "lc_features",
+        "clf",
+        "xm",
+        "pred",
+        "misc",
+        "brokerEndProcessTimestamp"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/alerts/unattended/171286337062174834.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171286337062174834",
+          "processed_mjd_tai": 61376.10634901443,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21163637178642771,
+          "raw_supplemental_id": 21163637178642771,
+          "raw_designation": "2007 DS1",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "a94084eff62d9f19f2873b8ffd4deb20fef96df6331521c31d4d1ff26accc883",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "c924e3f50bfafe0e841f7f6b89cdd4c9bd56fb97c405b14eede83aa316dfa886",
+      "checksum_verified": true,
+      "writer_schema_sha256": "7c0979b25d12240ab1c3011bda9b9d2d2e25546e68ef23b6f49f23052b6ba7d3",
+      "writer_root_fields": [
+        "diaSourceId",
+        "observation_reason",
+        "target_name",
+        "diaSource",
+        "prvDiaSources",
+        "prvDiaForcedSources",
+        "diaObject",
+        "ssSource",
+        "mpc_orbits",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "brokerIngestMjd",
+        "lsst_schema_version",
+        "brokerStartProcessTimestamp",
+        "fink_broker_version",
+        "fink_science_version",
+        "publisher",
+        "lc_features",
+        "clf",
+        "xm",
+        "pred",
+        "misc",
+        "brokerEndProcessTimestamp"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/archive-validation-input/20261130T162724675018Z/packets/008c38b725571875f42127bb.avro",
+      "expected_examples": 2,
+      "matches": [
+        {
+          "sid": "171141215989792808",
+          "processed_mjd_tai": 61343.13821663233,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21165827766300740,
+          "raw_supplemental_id": 21165827766300740,
+          "raw_designation": "2025 MD380",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "b3bdc232628db0f41c211195ad114a9056170dc9130b4aae0eb4f6770109bfd8",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171141215989792811",
+          "processed_mjd_tai": 61343.13821663233,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164728403702610,
+          "raw_supplemental_id": 21164728403702610,
+          "raw_designation": "2015 VR143",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "e81fc3dadef1eabdcc20ff4387c8f286aa832bed60defadb706af18c2b1b7384",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "e637332981f4b5a00ffdda1d4eee87fcfca6e96d63b796786d037b67f730a4a5",
+      "checksum_verified": true,
+      "writer_schema_sha256": "2233c5f82ed7ddd368d9ab43010e490a700992c67f32391071230f6a72a35f23",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "mpc_orbits",
+        "diaObject"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/archive-validation-input/20261130T162724675018Z/packets/0217695f4882fa4d6fb10da0.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171141215981404183",
+          "processed_mjd_tai": 61343.137782618534,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21165806103704146,
+          "raw_supplemental_id": 21165806103704146,
+          "raw_designation": "2020 BR22",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "7841d69373798b067732117b6caa75cad8e458e999d05122cf1138b93163bd06",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "67706f2eb0e0a9869d766f9f1ede458325bc1953584a59932e5b3a2fb07577b6",
+      "checksum_verified": true,
+      "writer_schema_sha256": "2233c5f82ed7ddd368d9ab43010e490a700992c67f32391071230f6a72a35f23",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "mpc_orbits",
+        "diaObject"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-1-292249176.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171281928923119625",
+          "processed_mjd_tai": 61375.051320511724,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21163624629612619,
+          "raw_supplemental_id": 21163624629612619,
+          "raw_designation": "2004 XK50",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "4770f7d472b9388706fdcbe0ada466ec40a22d4a713f3243f6c81203a9ae1e7e",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "91b946c58b75cc363a4f1a142a49bce7fb2f145155baab7f4ceed36e6a228c4e",
+      "checksum_verified": true,
+      "writer_schema_sha256": "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-2-463622907.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171281944079761441",
+          "processed_mjd_tai": 61375.112801496885,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164723991884374,
+          "raw_supplemental_id": 21164723991884374,
+          "raw_designation": "2014 OV232",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "b22d464ed5f79470cc7e2cc168ec97526c6c5e87e30d58bbdb057b9822179169",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "1664846da8c68ad8f60da9414d35de8ad802a5b65011c4b45996ed0af6c721b8",
+      "checksum_verified": true,
+      "writer_schema_sha256": "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/raw/part-2-573126970.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171281929188409474",
+          "processed_mjd_tai": 61375.053846435614,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21163624629612619,
+          "raw_supplemental_id": 21163624629612619,
+          "raw_designation": "2004 XK50",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "e070b61b876c297b3747a14768405f3e1dde819e58727778263a3ece7a5db926",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "35cc63ef95680d9555bcd32f4ca7e901b934b908e5178e5327a14bab61824c88",
+      "checksum_verified": true,
+      "writer_schema_sha256": "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/raw/part-1-204159575.avro",
+      "expected_examples": 2,
+      "matches": [
+        {
+          "sid": "171286337061651834",
+          "processed_mjd_tai": 61376.106175480585,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21164745231316819,
+          "raw_supplemental_id": 21164745231316819,
+          "raw_designation": "2019 AS157",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "9079623602901f43f39a38e66767ef8aac53f04cf1e86541f71759bf45687a1f",
+          "stored_payload_reproduced": true
+        },
+        {
+          "sid": "171286337042251856",
+          "processed_mjd_tai": 61376.10628488809,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21163607434212679,
+          "raw_supplemental_id": 21163607434212679,
+          "raw_designation": "2000 WG175",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "412c4c207cc5f5821376e1c7ba3661f1182344d7c1f99526bfa8620eeb7d00e4",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "83cce3e12104ba93e258076acdcec3f1f490fe7f16466f812146abcaf23b2770",
+      "checksum_verified": true,
+      "writer_schema_sha256": "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/raw/part-2-209652396.avro",
+      "expected_examples": 1,
+      "matches": [
+        {
+          "sid": "171286337062174834",
+          "processed_mjd_tai": 61376.10634901443,
+          "raw_ssSource_state": "populated_dictionary",
+          "raw_primary_id": 21163637178642771,
+          "raw_supplemental_id": 21163637178642771,
+          "raw_designation": "2007 DS1",
+          "raw_sso_evidence": [
+            "diaSource.ssObjectId",
+            "ssSource.ssObjectId",
+            "ssSource.designation"
+          ],
+          "normalized_ssSource_state": "populated_dictionary",
+          "normalized_payload_sha256": "a94084eff62d9f19f2873b8ffd4deb20fef96df6331521c31d4d1ff26accc883",
+          "stored_payload_reproduced": true
+        }
+      ],
+      "actual_file_sha256": "c6f61b64423a893b88158fb1f0e97bbfe2fc4c4d4c738cda77f4990aa35113ff",
+      "checksum_verified": true,
+      "writer_schema_sha256": "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2",
+      "writer_root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "writer_has_ssSource": true,
+      "writer_ssSource_definition": {
+        "name": "ssSource",
+        "type": {
+          "type": "record",
+          "name": "topLevelRecord.ssSource",
+          "fields": [
+            {
+              "name": "diaSourceId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "ssObjectId",
+              "type": [
+                "long",
+                "null"
+              ]
+            },
+            {
+              "name": "designation",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            {
+              "name": "eclLambda",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "eclBeta",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLon",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "galLat",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "elongation",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "phaseAngle",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topoRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRange",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helioRangeRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephVmag",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRate",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateRa",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephRateDec",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffset",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetRa",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetDec",
+              "type": [
+                "double",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetAlongTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "ephOffsetCrossTrack",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "helio_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_x",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_y",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_z",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vx",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vy",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vz",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "topo_vtot",
+              "type": [
+                "float",
+                "null"
+              ]
+            },
+            {
+              "name": "diaDistanceRank",
+              "type": [
+                "int",
+                "null"
+              ]
+            }
+          ]
+        }
+      },
+      "missing_expected_examples": [],
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Representative examples, not exhaustive archive scan.",
+    "Packet occurrences may include duplicate detections.",
+    "Writer schemas establish delivered file structure, not necessarily original Rubin alert structure.",
+    "No original data or canonical database modifications."
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "investigation": "PSA-001",
+  "phase": "1F",
+  "generated_utc": "2026-12-05T15:34:34.010985+00:00",
+  "population": {
+    "registered_files": 13124,
+    "verified_files": 13124,
+    "active_detections": 313779,
+    "non_sso": 249331,
+    "known_sso": 64448
+  },
+  "file_errors": [],
+  "writer_schemas": {
+    "2233c5f82ed7ddd368d9ab43010e490a700992c67f32391071230f6a72a35f23": {
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource"
+      ],
+      "files": 2765,
+      "registered_packets": 10549
+    },
+    "3f88bb4f6e7f53291b9fa977d76ea407e54a63ca14ecd516711e08f7a6b4613a": {
+      "root_fields": [
+        "diaSource"
+      ],
+      "files": 2763,
+      "registered_packets": 274942
+    },
+    "70961bba97c455b3cc830842d77cc94a762c1e9adba4ef6222f203ac07217003": {
+      "root_fields": [
+        "brokerEndProcessTimestamp",
+        "brokerIngestMjd",
+        "brokerStartProcessTimestamp",
+        "clf",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "diaObject",
+        "diaSource",
+        "diaSourceId",
+        "fink_broker_version",
+        "fink_science_version",
+        "lc_features",
+        "lsst_schema_version",
+        "misc",
+        "mpc_orbits",
+        "observation_reason",
+        "pred",
+        "prvDiaForcedSources",
+        "prvDiaSources",
+        "publisher",
+        "ssSource",
+        "target_name",
+        "xm"
+      ],
+      "files": 1601,
+      "registered_packets": 1601
+    },
+    "75a21f064820eef28367d66a8d2170d2ddcf44948be402199e47cb7efd68bdd2": {
+      "root_fields": [
+        "diaSource",
+        "ssSource",
+        "xm"
+      ],
+      "files": 181,
+      "registered_packets": 17230
+    },
+    "7c0979b25d12240ab1c3011bda9b9d2d2e25546e68ef23b6f49f23052b6ba7d3": {
+      "root_fields": [
+        "brokerEndProcessTimestamp",
+        "brokerIngestMjd",
+        "brokerStartProcessTimestamp",
+        "clf",
+        "cutoutDifference",
+        "cutoutScience",
+        "cutoutTemplate",
+        "diaObject",
+        "diaSource",
+        "diaSourceId",
+        "fink_broker_version",
+        "fink_science_version",
+        "lc_features",
+        "lsst_schema_version",
+        "misc",
+        "mpc_orbits",
+        "observation_reason",
+        "pred",
+        "prvDiaForcedSources",
+        "prvDiaSources",
+        "publisher",
+        "ssSource",
+        "target_name",
+        "xm"
+      ],
+      "files": 5577,
+      "registered_packets": 5577
+    },
+    "a42e37145b4ecb8c97f06fdefb6cedf5fecc30af2f6afd68926fe9b4f7c11908": {
+      "root_fields": [
+        "diaSource"
+      ],
+      "files": 237,
+      "registered_packets": 22003
+    }
+  },
+  "transfer_inventory": {
+    "archive-validation-input": {
+      "registered_files": 2765,
+      "verified_files": 2765,
+      "registered_packets": 10549,
+      "ssSource_present_files": 2765,
+      "xm_absent_files": 2765,
+      "mpc_orbits_present_files": 2765,
+      "diaObject_present_files": 2765
+    },
+    "ftransfer_lsst_2026-11-14_441855": {
+      "registered_files": 89,
+      "verified_files": 89,
+      "registered_packets": 8410,
+      "ssSource_absent_files": 89,
+      "xm_absent_files": 89,
+      "mpc_orbits_absent_files": 89,
+      "diaObject_absent_files": 89
+    },
+    "ftransfer_lsst_2026-11-14_761422": {
+      "registered_files": 69,
+      "verified_files": 69,
+      "registered_packets": 6353,
+      "ssSource_absent_files": 69,
+      "xm_absent_files": 69,
+      "mpc_orbits_absent_files": 69,
+      "diaObject_absent_files": 69
+    },
+    "ftransfer_lsst_2026-11-15_677795": {
+      "registered_files": 79,
+      "verified_files": 79,
+      "registered_packets": 7240,
+      "ssSource_absent_files": 79,
+      "xm_absent_files": 79,
+      "mpc_orbits_absent_files": 79,
+      "diaObject_absent_files": 79
+    },
+    "ftransfer_lsst_2026-11-16_279371": {
+      "registered_files": 768,
+      "verified_files": 768,
+      "registered_packets": 76350,
+      "ssSource_absent_files": 768,
+      "xm_absent_files": 768,
+      "mpc_orbits_absent_files": 768,
+      "diaObject_absent_files": 768
+    },
+    "ftransfer_lsst_2026-11-16_296945": {
+      "registered_files": 600,
+      "verified_files": 600,
+      "registered_packets": 59725,
+      "ssSource_absent_files": 600,
+      "xm_absent_files": 600,
+      "mpc_orbits_absent_files": 600,
+      "diaObject_absent_files": 600
+    },
+    "ftransfer_lsst_2026-11-18_944532": {
+      "registered_files": 1395,
+      "verified_files": 1395,
+      "registered_packets": 138867,
+      "ssSource_absent_files": 1395,
+      "xm_absent_files": 1395,
+      "mpc_orbits_absent_files": 1395,
+      "diaObject_absent_files": 1395
+    },
+    "ftransfer_lsst_2026-12-01_14476": {
+      "registered_files": 149,
+      "verified_files": 149,
+      "registered_packets": 14362,
+      "ssSource_present_files": 149,
+      "xm_present_files": 149,
+      "mpc_orbits_absent_files": 149,
+      "diaObject_absent_files": 149
+    },
+    "ftransfer_lsst_2026-12-03_130252": {
+      "registered_files": 32,
+      "verified_files": 32,
+      "registered_packets": 2868,
+      "ssSource_present_files": 32,
+      "xm_present_files": 32,
+      "mpc_orbits_absent_files": 32,
+      "diaObject_absent_files": 32
+    },
+    "sampled-stream": {
+      "registered_files": 7178,
+      "verified_files": 7178,
+      "registered_packets": 7178,
+      "ssSource_present_files": 7178,
+      "xm_present_files": 7178,
+      "mpc_orbits_present_files": 7178,
+      "diaObject_present_files": 7178
+    }
+  },
+  "canonical_schema_coverage": {
+    "non_sso_xm:absent_all_verified": {
+      "detections": 227302,
+      "no_usable_catalog_value": 227302
+    },
+    "non_sso_xm:present_all_verified": {
+      "detections": 22029,
+      "some_catalog_value": 22029
+    },
+    "ssSource:absent_all_verified": {
+      "known_sso": 60906,
+      "incomplete": 60906
+    },
+    "ssSource:present_all_verified": {
+      "known_sso": 3542,
+      "complete": 3542
+    },
+    "xm:absent_all_verified": {
+      "detections": 289617,
+      "no_usable_catalog_value": 289617
+    },
+    "xm:present_all_verified": {
+      "detections": 24162,
+      "some_catalog_value": 24162
+    }
+  },
+  "limitations": [
+    "Writer schema presence does not establish successful upstream catalog matching.",
+    "Catalog value test reproduces the existing descriptive heuristic, not a validated match.",
+    "Registered packet counts include duplicates.",
+    "Only exact canonical payload origins are correlated.",
+    "All registered original files are checksummed; individual packet payloads are not replayed.",
+    "No database or original file modifications."
+  ]
+}

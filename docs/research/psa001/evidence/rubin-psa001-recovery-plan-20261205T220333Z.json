@@ -1,0 +1,107 @@
+{
+  "investigation": "PSA-001",
+  "stage": "recovery-planning",
+  "generated_utc": "2026-12-05T22:03:39.533617+00:00",
+  "population": {
+    "active_examined": 313779,
+    "recovery_detections": 289617,
+    "needs_xm": 289617,
+    "non_sso_needs_xm": 227302,
+    "needs_ssSource": 60906,
+    "needs_both": 60906
+  },
+  "distinct_sso_ids_requiring_enrichment": 31125,
+  "distinct_affected_visits": 218,
+  "by_visit_date": {
+    "20261029": {
+      "recovery_detections": 2733,
+      "needs_xm": 2733,
+      "earliest_mjd_tai": 61343.13448663431,
+      "latest_mjd_tai": 61343.21412176415
+    },
+    "20261030": {
+      "recovery_detections": 1447,
+      "needs_xm": 1447,
+      "earliest_mjd_tai": 61344.19194598876,
+      "latest_mjd_tai": 61344.22531433568
+    },
+    "20261104": {
+      "recovery_detections": 896,
+      "needs_xm": 896,
+      "needs_ssSource": 33,
+      "earliest_mjd_tai": 61349.10992965501,
+      "latest_mjd_tai": 61349.25149069997
+    },
+    "20261105": {
+      "recovery_detections": 683,
+      "needs_xm": 683,
+      "needs_ssSource": 21,
+      "earliest_mjd_tai": 61350.176980774144,
+      "latest_mjd_tai": 61350.201218204325
+    },
+    "20261106": {
+      "recovery_detections": 307,
+      "needs_xm": 307,
+      "needs_ssSource": 11,
+      "earliest_mjd_tai": 61351.173792258705,
+      "latest_mjd_tai": 61351.174257095125
+    },
+    "20261107": {
+      "recovery_detections": 248,
+      "needs_xm": 248,
+      "needs_ssSource": 17,
+      "earliest_mjd_tai": 61352.17336604152,
+      "latest_mjd_tai": 61352.17383195473
+    },
+    "20261108": {
+      "recovery_detections": 2388,
+      "needs_xm": 2388,
+      "needs_ssSource": 36,
+      "earliest_mjd_tai": 61353.172081840836,
+      "latest_mjd_tai": 61353.32602616248
+    },
+    "20261110": {
+      "recovery_detections": 2304,
+      "needs_xm": 2304,
+      "needs_ssSource": 18,
+      "earliest_mjd_tai": 61355.1715774717,
+      "latest_mjd_tai": 61355.23650956963
+    },
+    "20261111": {
+      "recovery_detections": 6090,
+      "needs_xm": 6090,
+      "needs_ssSource": 44,
+      "earliest_mjd_tai": 61356.14556761628,
+      "latest_mjd_tai": 61356.28727110948
+    },
+    "20261112": {
+      "recovery_detections": 75666,
+      "needs_ssSource": 17113,
+      "needs_xm": 75666,
+      "earliest_mjd_tai": 61357.0157874068,
+      "latest_mjd_tai": 61357.33454214936
+    },
+    "20261113": {
+      "recovery_detections": 59201,
+      "needs_xm": 59201,
+      "needs_ssSource": 13096,
+      "earliest_mjd_tai": 61358.009781924935,
+      "latest_mjd_tai": 61358.2735872061
+    },
+    "20261114": {
+      "recovery_detections": 137654,
+      "needs_xm": 137654,
+      "needs_ssSource": 30517,
+      "earliest_mjd_tai": 61359.01107522224,
+      "latest_mjd_tai": 61359.23189306874
+    }
+  },
+  "manifest": "/home/pepper/rubin-live/research/psa001/recovery/20261205T220333Z/recovery-manifest.csv.gz",
+  "limitations": [
+    "Recovery targets selected by normalized metadata completeness, not successful catalog association.",
+    "Phase 1F established schema omission for the 2026-12-05 baseline.",
+    "New acquisitions may change population counts.",
+    "No network requests submitted.",
+    "No canonical database modifications."
+  ]
+}

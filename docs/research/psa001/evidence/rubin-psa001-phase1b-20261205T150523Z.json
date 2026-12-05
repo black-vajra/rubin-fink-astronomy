@@ -1,0 +1,116 @@
+{
+  "investigation": "PSA-001",
+  "phase": "1B",
+  "generated_utc": "2026-12-05T15:05:35.266445+00:00",
+  "database": "/home/pepper/rubin-live/cumulative/measurements.sqlite3",
+  "classifier_sha256": "7d29d6b2355733bcb4e0c7c096ba0649beb8c485de193733376fb402425227e0",
+  "population": {
+    "total_current": 313825,
+    "active": 313779,
+    "active_origin:sampled-stream": 4461,
+    "non_sso": 249331,
+    "active_origin:archive-selection": 306647,
+    "known_sso": 64448,
+    "conflicting": 46,
+    "active_origin:archive-selection+sampled-stream": 2671
+  },
+  "analysis_lower_mjd_tai": 61286.10521865122,
+  "analysis_upper_mjd_tai": 61376.10521865122,
+  "all_origin_populations": {
+    "sampled-stream": 4461,
+    "archive-selection": 306647,
+    "archive-selection+sampled-stream": 2717
+  },
+  "known_sso_by_acquisition_origin": {
+    "archive-selection": {
+      "detections": 62802,
+      "known_sso": 62802,
+      "primary_id": 62802,
+      "ssSource_empty": 60906,
+      "supplemental_id": 1896,
+      "designation": 1896,
+      "supplemental_any": 1896,
+      "supplemental_both": 1896,
+      "ssSource_nonempty": 1896,
+      "supplemental_any_percent": 3.019012,
+      "supplemental_both_percent": 3.019012
+    },
+    "archive-selection+sampled-stream": {
+      "detections": 570,
+      "known_sso": 570,
+      "primary_id": 570,
+      "supplemental_id": 570,
+      "designation": 570,
+      "supplemental_any": 570,
+      "supplemental_both": 570,
+      "ssSource_nonempty": 570,
+      "supplemental_any_percent": 100.0,
+      "supplemental_both_percent": 100.0
+    },
+    "sampled-stream": {
+      "detections": 1076,
+      "known_sso": 1076,
+      "primary_id": 1076,
+      "supplemental_id": 1076,
+      "designation": 1076,
+      "supplemental_any": 1076,
+      "supplemental_both": 1076,
+      "ssSource_nonempty": 1076,
+      "supplemental_any_percent": 100.0,
+      "supplemental_both_percent": 100.0
+    }
+  },
+  "known_sso_by_exact_current_payload_origin": {
+    "archive-selection": {
+      "detections": 62807,
+      "known_sso": 62807,
+      "primary_id": 62807,
+      "ssSource_empty": 60906,
+      "supplemental_id": 1901,
+      "designation": 1901,
+      "supplemental_any": 1901,
+      "supplemental_both": 1901,
+      "ssSource_nonempty": 1901,
+      "supplemental_any_percent": 3.026733,
+      "supplemental_both_percent": 3.026733
+    },
+    "archive-selection+sampled-stream": {
+      "detections": 4,
+      "known_sso": 4,
+      "primary_id": 4,
+      "supplemental_id": 4,
+      "designation": 4,
+      "supplemental_any": 4,
+      "supplemental_both": 4,
+      "ssSource_nonempty": 4,
+      "supplemental_any_percent": 100.0,
+      "supplemental_both_percent": 100.0
+    },
+    "sampled-stream": {
+      "detections": 1637,
+      "known_sso": 1637,
+      "primary_id": 1637,
+      "supplemental_id": 1637,
+      "designation": 1637,
+      "supplemental_any": 1637,
+      "supplemental_both": 1637,
+      "ssSource_nonempty": 1637,
+      "supplemental_any_percent": 100.0,
+      "supplemental_both_percent": 100.0
+    }
+  },
+  "historical_metadata_recovery": {
+    "current_supplemental_missing": 60906,
+    "current_supplemental_any": 3542,
+    "current_supplemental_both": 3542
+  },
+  "examples": {},
+  "limitations": [
+    "Normalized payloads cannot distinguish original absent ssSource from null or empty representations.",
+    "Historical evidence is not automatically authoritative.",
+    "Same-processing versions do not establish arrival order.",
+    "Historical recovery counters may overlap.",
+    "Archive completeness remains unverified.",
+    "No canonical records were modified."
+  ]
+}

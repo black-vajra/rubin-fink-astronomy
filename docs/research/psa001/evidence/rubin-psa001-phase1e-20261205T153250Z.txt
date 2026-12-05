@@ -1,0 +1,88 @@
+=== AUDIT TIMESTAMP ===
+Sat Dec  5 03:32:50 PM UTC 2026
+
+=== HISTORICAL TRANSFER CONFIGURATIONS ===
+
+========== /home/pepper/rubin-live/catchup/2026-12-01/ftransfer_lsst_2026-12-01_14476/submitted-config.yml ==========
+dates:
+  startdate: '2026-11-30'
+  stopdate: '2026-12-01'
+filters: []
+blocks: []
+content:
+- diaSource
+- ssSource
+- xm
+extra_cond:
+- diaSource.midpointMjdTai >= 61374.917094907411
+- diaSource.midpointMjdTai < 61375.583761574075
+catalog_filename: ''
+
+========== /home/pepper/rubin-live/catchup/2026-12-01/request.yml ==========
+dates:
+  startdate: '2026-11-30'
+  stopdate: '2026-12-01'
+filters: []
+blocks: []
+content:
+- diaSource
+- ssSource
+- xm
+extra_cond:
+- diaSource.midpointMjdTai >= 61374.917094907411
+- diaSource.midpointMjdTai < 61375.583761574075
+catalog_filename: ''
+
+========== /home/pepper/rubin-live/catchup/2026-12-02/ftransfer_lsst_2026-12-03_130252/submitted-config.yml ==========
+blocks: []
+catalog_filename: null
+content:
+- diaSource
+- ssSource
+- xm
+dates:
+  startdate: '2026-12-01'
+  stopdate: '2026-12-02'
+extra_cond:
+- diaSource.midpointMjdTai >= 61375.917094907411
+- diaSource.midpointMjdTai < 61376.583761574075
+filters: []
+
+========== /home/pepper/rubin-live/catchup/2026-12-02/request.yml ==========
+dates:
+  startdate: '2026-12-01'
+  stopdate: '2026-12-02'
+filters: []
+blocks: []
+content:
+- diaSource
+- ssSource
+- xm
+extra_cond:
+- diaSource.midpointMjdTai >= 61375.917094907411
+- diaSource.midpointMjdTai < 61376.583761574075
+catalog_filename: ''
+
+========== /home/pepper/rubin-fink-astronomy/config/examples/pots-field-transfer.yml ==========
+dates:
+  startdate: '2026-11-01'
+  stopdate: '2026-11-13'
+filters: []
+blocks: []
+content:
+  - diaSource
+extra_cond:
+  - diaSource.ra BETWEEN 33.48 AND 35.51
+  - diaSource.dec BETWEEN -5.66 AND -3.65
+catalog_filename: ""
+
+=== HISTORICAL TRANSFER REFERENCES ===
+archive/hosts/pots/2026-11-20-125031/rubin-live/research/rubin-morning-research.py:24:    "ftransfer_lsst_2026-11-16_279371": 13,
+archive/hosts/pots/2026-11-20-125031/rubin-live/research/rubin-morning-research.py:25:    "ftransfer_lsst_2026-11-16_296945": 14,
+archive/hosts/pots/2026-11-20-125031/rubin-live/research/rubin-morning-research.py:26:    "ftransfer_lsst_2026-11-18_944532": 15,
+journal/2026/11/2026-11-15-rubin-journal.md:75:The unfiltered November 15 `diaSource` transfer on Pots, topic `ftransfer_lsst_2026-11-18_944532`, yielded **138,867 records in 1,395 Avro files**, matching the public count. Observation times ran from **00:15:19.899 to 05:33:18.561 UTC**. Date changes in the portal kept returning that same topic. The saved timestamps establish that it was the November 15 batch. It pairs with the existing November 13 and 14 downloads of **76,350** and **59,725** records. [Fink Data Transfer](https://doc.lsst.fink-broker.org/services/data_transfer/)
+src/morning-research/rubin-morning-research.py:24:    "ftransfer_lsst_2026-11-16_279371": 13,
+src/morning-research/rubin-morning-research.py:25:    "ftransfer_lsst_2026-11-16_296945": 14,
+src/morning-research/rubin-morning-research.py:26:    "ftransfer_lsst_2026-11-18_944532": 15,
+
+=== RELEVANT TRANSFER DIRECTORY FILES ===
