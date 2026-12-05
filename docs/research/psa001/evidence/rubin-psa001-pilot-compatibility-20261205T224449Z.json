@@ -1,0 +1,794 @@
+{
+  "investigation": "PSA-001",
+  "stage": "historical-recovery-schema-compatibility",
+  "generated_utc": "2026-12-05T22:44:49.733610+00:00",
+  "topic": "ftransfer_lsst_2026-12-05_385911",
+  "manifest_targets": 248,
+  "downloaded_unique_ids": 721,
+  "matched_unique_targets": 248,
+  "outside_manifest_unique_ids": 473,
+  "missing_targets": [],
+  "duplicate_ids": {},
+  "conflicting_targets": [],
+  "recovery": {
+    "ssSource_expected": 17,
+    "ssSource_recovered": 17,
+    "ssSource_strictly_eligible": 17,
+    "xm_expected": 248,
+    "xm_with_usable_values": 248,
+    "xm_strictly_eligible": 248
+  },
+  "counts": {
+    "downloaded_records": 721,
+    "target_occurrences": 248,
+    "null_compatible_source": 248,
+    "same_processing_timestamp": 248,
+    "different_normalized_diaSource": 248,
+    "outside_manifest_occurrences": 473,
+    "sso_recovery_occurrences": 17
+  },
+  "changed_diaSource_fields": {
+    "mixedInstruments": 248,
+    "pixelFlags_spike": 248,
+    "templateInstrument": 248,
+    "templateMjdMax": 248,
+    "templateMjdMean": 248,
+    "templateMjdMin": 248,
+    "templateVersion": 248
+  },
+  "raw_field_coverage": {
+    "diaObject": {
+      "populated": 721
+    },
+    "diaSource": {
+      "populated": 721
+    },
+    "mpc_orbits": {
+      "populated": 721
+    },
+    "ssSource": {
+      "populated": 721
+    },
+    "xm": {
+      "populated": 721
+    }
+  },
+  "examples": {
+    "source_differences": [
+      {
+        "sid": "171180792772296774",
+        "old_processed": 61352.17575800477,
+        "new_processed": 61352.17575800477,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792754995250",
+        "old_processed": 61352.175474743344,
+        "new_processed": 61352.175474743344,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792766005269",
+        "old_processed": 61352.175466320936,
+        "new_processed": 61352.175466320936,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792749752455",
+        "old_processed": 61352.17548357965,
+        "new_processed": 61352.17548357965,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792793792532",
+        "old_processed": 61352.175508477434,
+        "new_processed": 61352.175508477434,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792771248202",
+        "old_processed": 61352.17550900068,
+        "new_processed": 61352.17550900068,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792774393911",
+        "old_processed": 61352.1755427452,
+        "new_processed": 61352.1755427452,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792798511172",
+        "old_processed": 61352.17553923622,
+        "new_processed": 61352.17553923622,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792798511153",
+        "old_processed": 61352.17553923622,
+        "new_processed": 61352.17553923622,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      },
+      {
+        "sid": "171180792769150991",
+        "old_processed": 61352.17555532204,
+        "new_processed": 61352.17555532204,
+        "changes": {
+          "mixedInstruments": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "pixelFlags_spike": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateInstrument": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMax": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMean": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateMjdMin": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          },
+          "templateVersion": {
+            "old": null,
+            "new": null,
+            "old_present": true,
+            "new_present": false
+          }
+        }
+      }
+    ],
+    "recovered_sso": [
+      {
+        "sid": "171180792657477636",
+        "ssObjectId": "21164728337643092",
+        "designation": "2015 RT306",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792664293380",
+        "ssObjectId": "21164728071565900",
+        "designation": "2015 BL602",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792664293427",
+        "ssObjectId": "21164723990443336",
+        "designation": "2014 OH85",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792790122533",
+        "ssObjectId": "21164728337643092",
+        "designation": "2015 RT306",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792799035401",
+        "ssObjectId": "21163615922436427",
+        "designation": "2002 QK89",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792777015459",
+        "ssObjectId": "21163632850450753",
+        "designation": "2006 BA59",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792664293398",
+        "ssObjectId": "21163637179822681",
+        "designation": "2007 DY112",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792642797899",
+        "ssObjectId": "21163632850450753",
+        "designation": "2006 BA59",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792790122507",
+        "ssObjectId": "21165815012536410",
+        "designation": "2022 UZ40",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      },
+      {
+        "sid": "171180792644370581",
+        "ssObjectId": "21163632833738055",
+        "designation": "2006 AG65",
+        "same_source": false,
+        "same_processed": true,
+        "same_identity": true
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-1-209652396.avro",
+      "bytes": 280276,
+      "sha256": "347e0aa7d2a0c7187d2bc181215414e7bc386f0d537b81c94300deecd6105599",
+      "records": 70,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-1-398764591.avro",
+      "bytes": 334987,
+      "sha256": "b47f00d4392e4bc75e7a61fc0103f7a9b00025c773d185aa2b4f8003780aeb46",
+      "records": 84,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-1-404868288.avro",
+      "bytes": 330710,
+      "sha256": "da1c544693321a54f89b98acf1133e73a03c471c8a6181824d3bfea561458dd6",
+      "records": 87,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-1-441365315.avro",
+      "bytes": 309249,
+      "sha256": "f7e58cc41db356a3eec676bab854fffd951755e494229bc10d367d40cd480fdb",
+      "records": 87,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-1-924231285.avro",
+      "bytes": 247402,
+      "sha256": "d89b170c6a55830e095e313edf9d1537471d52735269a11dec005b5158f6cf9f",
+      "records": 69,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-2-209652396.avro",
+      "bytes": 257044,
+      "sha256": "132446bf0746c71d327c72511c77ea02696c73db85a491e6a5a917a394415417",
+      "records": 61,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-2-398764591.avro",
+      "bytes": 225468,
+      "sha256": "5319aeb9df9b3afb570d325414c53c9ad4fe53a7df08826b5bd74e2b6b5ddd25",
+      "records": 62,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-2-404868288.avro",
+      "bytes": 265969,
+      "sha256": "6dc444ac9783f263bb6afca52861a44874bf4280ee0dd210cb0168b2483a97d1",
+      "records": 74,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-2-441365315.avro",
+      "bytes": 161126,
+      "sha256": "dc6c8b310cb33af9cd913853d1d8ce2bbd6ef7d04e4e54ff42ad2b9d92b9b6e7",
+      "records": 60,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    },
+    {
+      "path": "/home/pepper/rubin-live/research/psa001/pilot/raw/part-2-924231285.avro",
+      "bytes": 283842,
+      "sha256": "7c2f70c644826106370501ff98b00d722cd0c43b7c01c4c2436c9a5f2577d3b5",
+      "records": 67,
+      "root_fields": [
+        "diaObject",
+        "diaSource",
+        "mpc_orbits",
+        "ssSource",
+        "xm"
+      ],
+      "missing_required_fields": [],
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Equality comparisons use canonical normalized diaSource.",
+    "Different processing timestamps require separate review.",
+    "Catalog value presence is not proof of a valid match.",
+    "Populated records may contain null or sentinel values.",
+    "Strict eligibility is preliminary, not merge authorization.",
+    "Non-target observations are inventoried but not reconciled.",
+    "No canonical database modifications."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-05T22:53:25.744400+00:00",
+  "mode": "dry-run",
+  "topic": "ftransfer_lsst_2026-12-05_385911",
+  "compatibility_policy": "psa001-null-compatibility-v1",
+  "counts": {
+    "downloaded_records": 721,
+    "compatible_targets": 248,
+    "staged_xm": 248,
+    "outside_manifest": 473,
+    "staged_ssSource": 17,
+    "verified_files": 10
+  },
+  "unique_targets": 248,
+  "staged_records": 265,
+  "canonical_database_write_access": false,
+  "enrichment_transaction_committed": false,
+  "limitations": [
+    "Pilot targets only.",
+    "Catalog value presence is not match validation.",
+    "Normalized supplemental fields only.",
+    "Consumers must verify canonical fingerprints."
+  ]
+}

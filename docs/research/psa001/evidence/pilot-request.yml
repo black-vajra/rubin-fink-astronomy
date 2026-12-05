@@ -1,0 +1,15 @@
+dates:
+  startdate: '2026-11-07'
+  stopdate: '2026-11-08'
+filters: []
+blocks: []
+content:
+  - diaSource
+  - ssSource
+  - xm
+  - mpc_orbits
+  - diaObject
+extra_cond:
+  - diaSource.midpointMjdTai >= 61352.17335446744
+  - diaSource.midpointMjdTai < 61352.17384352881
+catalog_filename: ''

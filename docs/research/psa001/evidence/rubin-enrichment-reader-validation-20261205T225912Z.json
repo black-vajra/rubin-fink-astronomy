@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-05T22:59:12.839205+00:00",
+  "targets": 248,
+  "counts": {
+    "readable_observations": 248,
+    "xm": 248,
+    "ssSource": 17
+  },
+  "exceptions": [],
+  "database_write_access": false
+}
