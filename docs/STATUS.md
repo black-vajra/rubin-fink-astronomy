@@ -1,3 +1,160 @@
+# Status - December 6, 2026
+
+## Scientific mission reconciliation
+
+The Rubin project is being reconciled with the coordinated
+scientific mission shared with Radio Astronomy and CISI.
+
+See [Architecture](ARCHITECTURE.md) and
+[Scientific objectives](OBJECTIVES.md).
+
+## Verified operational environment
+
+- Host: pots, Kubuntu Z890.
+- Kernel: 6.17.0-40-generic.
+- Repository: ~/rubin-fink-astronomy.
+- Branch: main.
+- Verified pre-reconciliation HEAD:
+  1be2e4183bf712082f18b69a39ad65903235a046.
+- Local and remote Git state synchronized before changes.
+- General and bright-object collectors active.
+- All seven expected user timers present.
+- All inspected service results successful.
+
+The Pavilion, sable-hp, is the Radio Astronomy acquisition
+host, not the Rubin acquisition host.
+
+## Canonical scientific population
+
+Verified 2026-12-06T15:39:44Z:
+
+| Measurement | Count |
+|---|---:|
+| Canonical detections | 314622 |
+| Active non-conflicting detections | 314576 |
+| Quarantined conflicts | 46 |
+| Stored observation versions | 323549 |
+| Provenance associations | 332699 |
+| Registered input files | 13921 |
+| Archive-selection files | 5946 |
+| Sampled-stream files | 7975 |
+
+Canonical database SQLite quick_check: PASS.
+
+Observation coverage:
+
+- Earliest stored MJD: 61343.13448663431.
+- Latest stored MJD: 61380.32804848472.
+- Approximate calendar coverage: October 30 to December 6.
+- Coverage is discontinuous.
+- Native observation time scales must remain explicit.
+
+## December 5-6 observing night
+
+The morning health report confirmed:
+
+- General collector: 741 target-window detections.
+- Bright collector: 56 target-window detections.
+- Canonical overnight population: 797 unique detections.
+- New conflicts: zero.
+- Acquisition origin: sampled-stream.
+
+Overnight observation MJD range:
+
+- Minimum: 61380.136845728965.
+- Maximum: 61380.32804848472.
+
+These observations establish fresh scientific acquisition,
+not continuous observing or complete nightly coverage.
+
+## Provenance validation
+
+All 797 overnight detections passed:
+
+- Detection-only SHA-256 fingerprint verification.
+- Complete normalized payload version verification.
+- Registered acquisition-file provenance verification.
+
+Validation failures: zero.
+
+An initial diagnostic incorrectly compared detection-only
+fingerprints with complete normalized payload fingerprints.
+The corrected diagnostic established complete database-level
+linkage for the overnight population.
+
+No database repair was indicated.
+
+This does not constitute a fresh checksum replay of all
+underlying raw acquisition files.
+
+## Historical enrichment
+
+- Registered acquisition files: 10.
+- Supplemental records: 265.
+- Unambiguous records: 265.
+- Conflicts: zero.
+- SQLite quick_check: PASS.
+- Foreign-key violations: zero.
+
+PSA-001 principal investigation is complete.
+Bulk historical recovery remains deferred.
+Production scanner integration remains outstanding.
+
+## Euclid unattended production validation
+
+The December 5 production cycle completed successfully
+between 19:00:00 and 19:06:10 UTC.
+
+Target registration, coverage screening, base acquisition
+and supplementary acquisition all returned zero exit status.
+
+Recorded warnings: zero.
+
+| Inventory | Count |
+|---|---:|
+| Targets | 464 |
+| Queries | 183 |
+| Catalogue sources | 1068 |
+| Catalogue matches | 1069 |
+| Image product metadata | 14218 |
+| Supplementary records | 3362 |
+| Supplementary occurrences | 3388 |
+| Coverage maps | 7 |
+| Acquisition attempts | 175 |
+
+Base queue: 105 complete, 273 ready.
+Supplementary queue: 784 complete, 5083 ready.
+
+SQLite quick_check: PASS.
+Foreign-key violations: zero.
+
+The existing Euclid installation remains operational on pots.
+General-purpose external observatory acquisition belongs
+to Radio Astronomy under the revised mission.
+
+Any transfer requires a separate validated migration plan.
+
+## Outstanding requirements
+
+1. Sustain longitudinal Rubin/Fink acquisition.
+2. Preserve PSA-001 findings and enrichment evidence.
+3. Continue PSA-002 as the next structural investigation.
+4. Preserve established candidate and moving-object research.
+5. Establish comprehensive independent scientific backups.
+6. Define validated cross-project evidence interfaces.
+7. Integrate historical enrichment into production analysis.
+8. Investigate automated continuous-stream schema monitoring.
+9. Preserve acquisition completeness and selection limitations.
+
+Existing backup directories contain partial and historical
+artifacts. A comprehensive current independent backup has
+not been demonstrated.
+
+No astronomical discovery, extraterrestrial intelligence
+identification or Planet Nine identification is established.
+
+---
+
 # Status · December 1, 2026
 
 [Today's journal](../journal/2026/12/2026-12-01-rubin-journal.md), [results](../reports/2026/12/01/research-results.md), and [supplied host evidence](../reports/2026/12/01/host-validation.md) supersede earlier operating-state statements. No unknown-body discovery, measured unknown orbit or radio identification is established.
@@ -82,3 +239,21 @@ Follow-on November 20 work: a broad discovery-triage scanner is implemented and 
 PGC image/reference review retrieved all nine November 11/13/15 FITS cutouts. Both PGC and comparison object 313862200773574662 show increasing reported PSF shape moments alongside increasing science/template flux, with unchanged reported template date summaries. WCS orientation and mask interpretation remain gates for independent photometry. See the [investigation report](../reports/2026/11/20/image-reference/report.md) and the extended November 20b journal.
 
 Session closeout: [journal g](../journal/2026/11/2026-11-20g-rubin-journal.md) records final archive preparation. The physical-orbit entry is journal f; the earlier QY297 entry e is retained separately. PGC quantitative reference diagnostics and follow-up source snapshots are now included in this checkout.
+
+## December 6 reconciliation addendum
+
+Foundational documentation, cross-project evidence
+requirements and scientific integrity review prepared.
+
+The project owner intends to migrate the Z890 research
+environment to SableLinux after reconciliation.
+
+Current authoritative acquisition remains on Kubuntu pots.
+
+Dedicated internal NVMe backup storage and weekly offline
+external backup replication are planned but not implemented.
+
+See:
+
+- [Cross-project evidence](CROSS-PROJECT-EVIDENCE.md)
+- [Integrity and recovery](INTEGRITY-AND-RECOVERY.md)

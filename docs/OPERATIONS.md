@@ -1,3 +1,119 @@
+# Operational reconciliation - December 6, 2026
+
+## Authoritative deployment
+
+Rubin acquisition and processing remain on Kubuntu Z890,
+hostname pots.
+
+Radio Astronomy acquisition and monitoring operate on
+Sable Linux, hostname sable-hp.
+
+These environments are separate. No Rubin migration to
+the Pavilion is planned or authorized.
+
+## Current Rubin runtime paths
+
+- Repository: ~/rubin-fink-astronomy.
+- Live acquisition: ~/rubin-live.
+- Historical archive: ~/rubin-historical-2026.
+- Canonical database:
+  ~/rubin-live/cumulative/measurements.sqlite3.
+- Enrichment database:
+  ~/rubin-live/enrichment/enrichment.sqlite3.
+- Euclid runtime: ~/rubin-euclid.
+- Euclid database: ~/rubin-euclid/euclid.sqlite3.
+
+## Verified user services
+
+- rubin-collector.service
+- rubin-quasar-collector.service
+- rubin-cumulative.service
+- rubin-health-check.service
+- rubin-science-report.service
+- rubin-quasar-collector-window.service
+- rubin-euclid.service
+- rubin-euclid-report.service
+
+## Verified user timers
+
+- rubin-cumulative.timer
+- rubin-health-check.timer
+- rubin-science-report.timer
+- rubin-quasar-collector-start.timer
+- rubin-quasar-collector-stop.timer
+- rubin-euclid.timer
+- rubin-euclid-report.timer
+
+## Verified schedule
+
+December 6 checkpoint, Eastern Standard Time:
+
+| Operation | EST | UTC |
+|---|---|---|
+| Morning health report | 09:00 | 14:00 |
+| Scientific reporting | 13:00 | 18:00 |
+| Bright collector stop | 13:00 | 18:00 |
+| Euclid acquisition | 14:00 | 19:00 |
+| Bright collector start | 17:00 | 22:00 |
+| Euclid engineering report | 18:00 | 23:00 |
+
+The cumulative coordinator checks for new inputs at
+approximately fifteen-minute intervals after completion.
+
+The general collector operates continuously.
+
+Scheduled one-shot services normally remain inactive
+between executions. Inspect their execution results
+rather than interpreting inactivity as a failure.
+
+The table describes observed winter scheduling.
+Do not infer daylight-saving behavior without examining
+the actual systemd timer definitions.
+
+## Acquisition and provenance
+
+Follow the December 5 scientific acquisition policy:
+
+[Acquisition policy](research/psa001/ACQUISITION_POLICY.md).
+
+Routine historical acquisitions require diaSource,
+ssSource and xm writer-schema structures.
+
+Preserve rejected files and document intentionally reduced
+acquisition projections.
+
+The canonical store uses separate detection-only and
+complete-payload fingerprints.
+
+See [Architecture](ARCHITECTURE.md) before performing
+provenance joins or enrichment validation.
+
+## Cross-project operational boundaries
+
+Existing acquisition services remain operational during
+scientific mission reconciliation.
+
+General-purpose external observatory acquisition is a
+Radio Astronomy responsibility.
+
+The existing Euclid installation on pots is transitional.
+Do not disable, relocate or transfer it without an approved
+migration and evidence-preservation procedure.
+
+CISI intelligence may inform scientific infrastructure
+availability and integrity assessments.
+
+Neither external project becomes a mandatory operational
+dependency of Rubin acquisition.
+
+---
+
+The following earlier operational documentation remains
+preserved. Later verified evidence supersedes earlier
+deployment statements where applicable.
+
+---
+
 # Implementations and installed operations
 
 ## December 1 cumulative additions

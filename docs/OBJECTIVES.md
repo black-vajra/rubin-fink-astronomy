@@ -1,3 +1,75 @@
+# Scientific mission reconciliation — December 6, 2026
+
+## Coordinated scientific mission
+
+Established: 2026-12-06.
+
+Rubin Observatory Data Analysis conducts independent,
+reproducible scientific research using observational
+data acquired from the Vera C. Rubin Observatory
+through Fink and associated public astronomical resources.
+
+The project contributes to a coordinated scientific mission
+investigating:
+
+- Extraterrestrial life and intelligence.
+- SETI, optical SETI and technosignatures.
+- Exoplanets, exomoons and potentially habitable worlds.
+- Astrobiology and biosignatures.
+- Interstellar and potentially intergalactic objects.
+- Undiscovered planetary bodies and the outer solar system.
+- Icy moons, Titan and extraterrestrial environments.
+- Radio and optical astronomy and laser communications.
+- Pulsars, astronomical timing and potential navigational
+  or communications reference systems.
+- Unusual astronomical phenomena.
+
+Rubin's primary responsibilities remain optical observational
+acquisition, Fink monitoring, historical archive analysis,
+candidate identification, moving-object research, structural
+and statistical analysis, observational selection effects,
+detection quality and scientific interpretation.
+
+These broader mission objectives do not automatically
+authorize new candidate classifications, changes to
+screening criteria or expansion of existing restricted
+research campaigns.
+
+Scientific conclusions must distinguish confirmed
+observations, validated associations, candidates,
+interpretations, hypotheses and speculation.
+
+
+## Preservation of existing research priorities
+
+Sustained, scientifically useful longitudinal acquisition
+remains the immediate operational priority.
+
+PSA-001's principal investigation is complete.
+Preserve its findings, evidence and enrichment implementation.
+
+PSA-002 differential quality-screening bias is the next
+principal structural scientific investigation.
+
+The existing named moving-object campaign, candidate
+follow-up, extragalactic research, IRAS-AKARI monitoring,
+joint optical-radio reference program and artificial
+satellite interference objectives remain valid.
+
+The coordinated mission does not supersede existing
+acceptance criteria or authorize new restricted targets.
+
+Observatory weather and observing-condition provenance
+is a proposed supporting research objective, subject
+to acquisition feasibility and scientific validation.
+
+Historical bulk enrichment recovery remains deferred.
+
+The following earlier objectives are preserved as
+historical and continuing scientific context.
+
+---
+
 # Current research objectives
 
 Last assessed December 1, 2026. Later dated evidence supersedes earlier interpretations; preserve earlier entries rather than rewriting them.
