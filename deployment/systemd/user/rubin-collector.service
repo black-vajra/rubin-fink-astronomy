@@ -1,0 +1,33 @@
+[Unit]
+Description=Rubin LSST General Live Alert Collector
+Documentation=https://github.com/black-vajra/rubin-fink-astronomy
+ConditionPathExists=%h/rubin-live/collector-activation.authorized
+StartLimitIntervalSec=300s
+StartLimitBurst=5
+
+[Service]
+Type=exec
+
+WorkingDirectory=%h/rubin-live
+
+ExecStartPre=%h/rubin-fink-astronomy/tools/deployment/launch-live-collector.sh --check
+ExecStart=%h/rubin-fink-astronomy/tools/deployment/launch-live-collector.sh --run
+
+Restart=on-failure
+RestartSec=30s
+
+KillMode=mixed
+KillSignal=SIGTERM
+SendSIGKILL=yes
+TimeoutStopSec=30s
+TimeoutStartSec=60s
+
+UMask=0007
+NoNewPrivileges=yes
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=rubin-collector
+
+[Install]
+WantedBy=default.target
