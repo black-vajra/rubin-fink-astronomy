@@ -1,0 +1,61 @@
+# Rubin engineering journal - December 7-8, 2026
+
+## Z890 cross-platform migration
+
+Successfully reconstructed and validated the native
+SableLinux general Rubin/Fink acquisition environment.
+
+Reviewed the existing Kubuntu scientific architecture
+before proceeding with production activation.
+
+Retained the original Fink streaming implementation,
+scientific directory hierarchy, consumer identity and
+committed Kafka positions.
+
+Deferred replacement Kafka acquisition development
+to preserve cross-platform scientific compatibility.
+
+Published the common acquisition policy at 4629b97.
+
+## Overnight acquisition milestone
+
+The first controlled native acquisition trial produced
+2489 additional validated Avro files containing 2489
+unique scientific detections and 617644800 bytes.
+
+All 10824 original raw files were preserved.
+
+The collector supervisor operated for approximately
+14 hours without restarting.
+
+Final broker reconciliation verified twenty valid
+partitions, 2490 committed offset advancement and
+zero remaining lag.
+
+The single-offset discrepancy remains unexplained.
+
+Controlled shutdown and post-shutdown packet checksum
+verification completed successfully.
+
+## Engineering decisions
+
+Maintain one scientific architecture across both
+Z890 operating systems.
+
+Document this migration in Rubin/Fink rather than
+the independent SableLinux distribution repository.
+
+Keep scientific project components outside the
+canonical operating system release boundary.
+
+## Next checkpoint
+
+Prepare safe Kubuntu boot conditions and validate
+native access to shared scientific storage.
+
+Do not permit unattended legacy acquisition into
+the old Kubuntu data hierarchy during integration.
+
+See the detailed acceptance report:
+
+[Native acquisition validation](../../../docs/engineering/z890-native-acquisition-validation.md)

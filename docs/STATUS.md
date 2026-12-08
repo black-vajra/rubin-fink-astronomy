@@ -1,3 +1,41 @@
+# Status - December 8, 2026
+
+## Z890 cross-platform migration
+
+Native SableLinux general Rubin/Fink acquisition
+has been successfully demonstrated and validated.
+
+- Original raw files preserved: 10824.
+- Additional validated detections: 2489.
+- Final general raw alert inventory: 13313.
+- Additional validated bytes: 617644800.
+- Scientific packet validation errors: zero.
+- Collector supervisor restarts: zero.
+- Final valid Kafka partitions: 20 of 20.
+- Remaining broker lag: zero.
+
+The controlled acquisition trial has concluded.
+The SableLinux general collector is inactive and
+its production authorization has been withdrawn.
+
+Kubuntu legacy automatic acquisition remains enabled
+on its original installation. Safe boot conditions
+and shared-storage integration remain pending.
+
+Canonical scientific database counts have not yet
+been revalidated following this acquisition trial.
+The December 6 counts below remain historical evidence.
+
+Complete cross-platform migration is not yet accepted.
+
+See:
+
+- [Native acquisition validation](engineering/z890-native-acquisition-validation.md)
+- [Cross-platform acquisition policy](engineering/cross-platform-acquisition-policy.md)
+- [December 8 journal](../journal/2026/12/2026-12-08-rubin-journal.md)
+
+---
+
 # Status - December 6, 2026
 
 ## Scientific mission reconciliation
