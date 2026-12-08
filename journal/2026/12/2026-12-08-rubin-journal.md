@@ -59,3 +59,21 @@ the old Kubuntu data hierarchy during integration.
 See the detailed acceptance report:
 
 [Native acquisition validation](../../../docs/engineering/z890-native-acquisition-validation.md)
+
+## Shared scientific output compatibility
+
+Migration stages D.34-W and D.34-W1 confirmed two
+application-level permission defects:
+
+- Legacy atomic report replacement produces mode 0600.
+- Implicit SQLite creation produces mode 0640.
+
+The existing shared atomic writer passed all seven
+regression tests. Explicit SQLite initialization at
+mode 0660 passed sequential cross-UID write validation.
+
+D.34-X establishes reusable shared SQLite infrastructure
+and its regression suite.
+
+Application integration and native cross-platform
+validation remain outstanding.
