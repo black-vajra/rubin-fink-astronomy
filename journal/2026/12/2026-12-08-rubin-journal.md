@@ -77,3 +77,19 @@ and its regression suite.
 
 Application integration and native cross-platform
 validation remain outstanding.
+
+### Z890 migration D.34-Z through D.34-Z3
+
+Constructed and validated the shared-storage application
+candidate 1.0.0 against the December 3 classification release.
+
+Scientific regression and synthetic integration tests passed
+using both local and encrypted shared storage.
+
+Shared output permissions and SQLite integrity were validated.
+
+Preserved the repeatable validation runner and candidate
+manifest under updates/2026-12-08/shared-storage-1.0.0.
+
+Production deployment, remaining migration staging and native
+SableLinux validation remain outstanding.
