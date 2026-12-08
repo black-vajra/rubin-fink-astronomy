@@ -20,6 +20,11 @@ with tempfile.TemporaryDirectory(prefix='rubin-cumulative-integration-') as d:
     shutil.copytree(a.backend_dir.parent/'shared',
                     home/'rubin-live/shared')
 
+    # A versioned coordinator must never invoke the legacy backend.
+    (backend/'rubin-distant-watch.py').write_text(
+        "raise SystemExit('FAIL: Legacy backend invoked')\\n"
+    )
+
     import os
     shared = os.environ.get('RUBIN_TEST_SHARED')
 

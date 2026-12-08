@@ -93,3 +93,27 @@ manifest under updates/2026-12-08/shared-storage-1.0.0.
 
 Production deployment, remaining migration staging and native
 SableLinux validation remain outstanding.
+
+### Z890 migration D.34-Z4 through D.34-Z7
+
+Validated versioned application deployment, release-local
+scientific backend isolation, atomic release selection,
+explicit rollback, corruption rejection and preservation
+of legacy application installations.
+
+Release: shared-storage-1.0.0-54fd37b6f087e4d2
+
+Manifest SHA256: 54fd37b6f087e4d286c024ecac817260b82a68150c5bbece63358d63794f7f98
+
+Scientific regression and local/shared integration tests
+passed following backend isolation.
+
+All 21 production Rubin units remain masked.
+
+Application staging and release selection are independent
+of service activation. Code rollback does not reverse
+scientific database migrations.
+
+Remaining dataset reconciliation, production storage
+mapping enforcement and native SableLinux validation
+are required before activation.

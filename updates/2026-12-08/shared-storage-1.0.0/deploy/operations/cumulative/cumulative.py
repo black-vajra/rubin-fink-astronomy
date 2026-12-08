@@ -407,7 +407,7 @@ def report_run(con, home, base, out, ingest, args):
     count = export_distant(con,lower,fields,out/'distant-input')
     snapshot['distant_field_input_points'] = count
     if count:
-        backend = home/'rubin-live/search/rubin-distant-watch.py'
+        backend = ROOT.parents[1]/'search/rubin-distant-watch.py'
         command = [sys.executable,str(backend),'--data-dir',str(out/'distant'),
                    '--fields',str(fields_path),'--avro',str(out/'distant-input'),
                    '--input-kind','unspecified','--points','4000','--seeds','10000','--skybot','0']

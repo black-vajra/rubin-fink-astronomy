@@ -48,3 +48,45 @@ The validation runner exercises offline application behavior;
 it does not provide network isolation.
 
 The historical December 3 release remains unchanged.
+
+## Versioned deployment staging
+
+The cumulative coordinator resolves its scientific backend
+relative to its own release, not the legacy home-directory
+application tree.
+
+The staging installer verifies the complete release manifest,
+copies the release into a checksum-identified directory, and
+validates the installed contents.
+
+It refuses an existing deployment with mismatched contents.
+
+Staging does not replace legacy applications, change data
+mappings, select an active release, or modify systemd units.
+
+Activation and rollback of active-release selection are
+separate engineering operations.
+
+## Release selection and rollback
+
+Stage a release using stage-deployment.sh.
+
+Select a verified installed release using:
+
+    bash select-deployment.sh DEPLOYMENT_ROOT RELEASE_NAME
+
+Rollback uses the same command with the previous release name.
+
+Selection replaces the relative current symbolic link atomically.
+The selected release must match its complete content manifest
+and manifest-derived directory identifier.
+
+Selection must occur while application services are quiescent.
+The selector does not start, stop, or restart services.
+
+Rollback selects application code only. It does not reverse
+database migrations or restore scientific data.
+
+Run the isolated deployment regression suite using:
+
+    bash tests/test-deployment.sh
