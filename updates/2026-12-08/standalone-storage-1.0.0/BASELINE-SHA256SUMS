@@ -1,0 +1,10 @@
+136a878ef3cce9ba9148f2133cc0ec0c95a5bdfcb989acab5cbb4d1b331afd0d  ./distant-watch/rubin-distant-watch.py
+178512374ebb558e8d51929c3df269081fcc236d79192d639ebb91e87b562f1e  ./distant-watch/rubin-distant-watch.sh
+8fb0e88753c7497621394aab38c6153ac2c3ee73b0242cc23e02de59f818f4a2  ./distant-watch/rw_core.py
+a28ae1839d2cdc8a5a86738d9333915e5fab61427e05d6ad42c24c1642370add  ./distant-watch/test_distant_watch.py
+52cbb66482ac89a8f097c502ccd82bc8bec25ac6f0e165bf409d4dbdac8e9a3a  ./historical/download-compact.sh
+50389053acd95be3babfe1c7f57333e0ac8f91726677da8fc0b2966e4512c7a1  ./historical/historical.py
+d395cf0d363f9c9aa587e890ad4b769d7a31b9aeeb117b59421a181440cdee4b  ./historical/slow-control-recovery.py
+477174aaa2a06ca6a6b0d44b4ba87a951f4034b153ec3768f6f2d6dbc832bf10  ./public-watch/rubin-public-watch.py
+a2ba0b8c672b7830f4926abc65ef83ab587f8d4833571799ce0b5cefda69a481  ./public-watch/rubin-public-watch.sh
+ea37c285c0cb362cb7779e8ca79a35d952014eb935687c59c30ee8247ac7ff03  ./public-watch/test_rubin_public_watch.py
