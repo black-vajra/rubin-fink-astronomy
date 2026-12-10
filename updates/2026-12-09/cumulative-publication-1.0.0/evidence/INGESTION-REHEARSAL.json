@@ -1,0 +1,61 @@
+{
+  "after": {
+    "observations": {
+      "conflicting_records": 46,
+      "current_records": 317111,
+      "earliest_mjd": 61343.13448663431,
+      "latest_mjd": 61382.34237883502
+    },
+    "tables": {
+      "current": 317111,
+      "files": 16410,
+      "origins": 335188,
+      "state": 0,
+      "versions": 326038
+    }
+  },
+  "before": {
+    "observations": {
+      "conflicting_records": 46,
+      "current_records": 314622,
+      "earliest_mjd": 61343.13448663431,
+      "latest_mjd": 61380.32804848472
+    },
+    "tables": {
+      "current": 314622,
+      "files": 13921,
+      "origins": 332699,
+      "state": 0,
+      "versions": 323549
+    }
+  },
+  "completed_utc": "2026-12-10T01:27:04.287322+00:00",
+  "database_bytes": 2962305024,
+  "database_sha256": "853571d43228f0de8b852d02bd80685a1f02a5480a0e30f9e6cc13a3e3638518",
+  "decoded_packets": 2489,
+  "idempotency": "PASS",
+  "ingestion_seconds": 27.892844027999672,
+  "ingestion_totals": {
+    "changed": 2489,
+    "conflicts": 0,
+    "files_imported": 2489,
+    "packets": 2489
+  },
+  "input_bytes": 617644800,
+  "input_files": 2489,
+  "integrity": "PASS",
+  "new_source_ids": 2489,
+  "pending_manifest_sha256": "e794d79a4c16cd0aecb350bc842bc0516e934c8e62f97421878eb5144f5ca47e",
+  "previously_known_source_ids": 0,
+  "purpose": "production-ingestion-rehearsal",
+  "replay_seconds": 0.01707661399996141,
+  "schema_version": 1,
+  "table_deltas": {
+    "current": 2489,
+    "files": 2489,
+    "origins": 2489,
+    "state": 0,
+    "versions": 2489
+  },
+  "unique_source_ids": 2489
+}

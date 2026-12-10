@@ -1,0 +1,42 @@
+{
+  "backup_and_inventory_seconds": 7.627534458999435,
+  "completed_utc": "2026-12-10T00:46:12.645768+00:00",
+  "inventory": {
+    "observations": {
+      "conflicting_records": 46,
+      "current_records": 314622,
+      "earliest_mjd": 61343.13448663431,
+      "latest_mjd": 61380.32804848472
+    },
+    "provenance": [
+      {
+        "files": 5946,
+        "kind": "archive-selection",
+        "packets": 324724
+      },
+      {
+        "files": 7975,
+        "kind": "sampled-stream",
+        "packets": 7975
+      }
+    ],
+    "tables": {
+      "current": 314622,
+      "files": 13921,
+      "origins": 332699,
+      "state": 0,
+      "versions": 323549
+    }
+  },
+  "purpose": "production-scale-validation",
+  "schema_version": 1,
+  "snapshot": "/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/measurements-baseline.sqlite3",
+  "snapshot_bytes": 2936606720,
+  "snapshot_sha256": "4e35426f0afe4d3297f1d23947a4b9239e6886072c097bd441c060551ff709b6",
+  "source": "/srv/research/data/rubin/live/cumulative/measurements.sqlite3",
+  "source_bytes": 2936606720,
+  "source_sha256_after": "1a62427b0629e27f6f8ac86473941577897a35db20023245b4cc7f5a80c4d26a",
+  "source_sha256_before": "1a62427b0629e27f6f8ac86473941577897a35db20023245b4cc7f5a80c4d26a",
+  "sqlite_version": "3.45.1",
+  "started_utc": "2026-12-10T00:46:01.357508+00:00"
+}

@@ -1,0 +1,10 @@
+repository_commit=603588a525dfc419a6ad398ef62f4ed3d1a18eaa
+
+component=updates/2026-12-08/shared-storage-1.0.0
+54fd37b6f087e4d286c024ecac817260b82a68150c5bbece63358d63794f7f98  updates/2026-12-08/shared-storage-1.0.0/SHA256SUMS
+
+component=updates/2026-12-09/shared-storage-1.1.0
+91afa875c9b16721b6895ce64a58d72d93d06c2eea8215f20cf55305d5427611  updates/2026-12-09/shared-storage-1.1.0/SHA256SUMS
+
+component=updates/2026-12-09/sqlite-snapshot-1.0.0
+22229218aca8d0491f72d9938c05780ec76fb3762606558ae9c6be55c63d938a  updates/2026-12-09/sqlite-snapshot-1.0.0/SHA256SUMS

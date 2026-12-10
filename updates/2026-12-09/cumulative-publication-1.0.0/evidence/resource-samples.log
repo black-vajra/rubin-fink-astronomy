@@ -1,0 +1,56 @@
+
+=== RESOURCE SAMPLE 2026-12-10T00:51:25Z ===
+0	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938407109	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6134362112 11904016384   162656256 15682392064 26955509760
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:51:40Z ===
+2936606720	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6194618368  8824664064   162852864 18701508608 26895253504
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:51:55Z ===
+2936606720	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6197665792  8806850560   162844672 18702266368 26892206080
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:52:10Z ===
+2936606720	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6198095872  8819486720   162902016 18702393344 26891776000
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:52:25Z ===
+2936606720	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6213623808  8795754496   162893824 18705534976 26876248064
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:52:40Z ===
+2960505424	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6350245888  8639438848   162897920 18730635264 26739625984
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:52:55Z ===
+2956175382	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6221189120  8772583424   162897920 18726002688 26868682752
+Swap:     8589930496           0  8589930496
+
+=== RESOURCE SAMPLE 2026-12-10T00:53:10Z ===
+2974713878	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/scratch
+2938448149	/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/production-fixture/home/rubin-live/cumulative
+               total        used        free      shared  buff/cache   available
+Mem:     33089871872  6202163200  8772546560   162897920 18745335808 26887708672
+Swap:     8589930496           0  8589930496

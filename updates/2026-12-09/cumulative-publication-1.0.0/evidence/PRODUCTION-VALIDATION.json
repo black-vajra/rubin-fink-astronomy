@@ -1,0 +1,124 @@
+{
+  "analysis_configuration": {
+    "inputs": {
+      "analysis_days": 90,
+      "extra_input_roots": [],
+      "fields_sha256": "3d1227e289cc82c33d97a3afab762080429c019092b14182511c9c67a9435b13",
+      "implementation_sha256": {
+        "euclid/euclid_daily.py": "4ef2a2c615a0beafb4e0978ce805a8449bc1df486295dd6c5d2146c64b4434b1",
+        "operations/cumulative/cumulative.py": "ce5f87c9bc0aa5a05c2c3a73cc4f157265bb9a5207b222cd067bbf5c0c2ba20e",
+        "operations/cumulative/extragalactic_scan.py": "c676e9255a7949eacf845acf1663869a0e93d732e493a6b5a8363acc4abb8620",
+        "operations/cumulative/rubin_identity.py": "7d29d6b2355733bcb4e0c7c096ba0649beb8c485de193733376fb402425227e0",
+        "search/live_avro.py": "b9dd3ca727087bb85f1bd7cff2b1c9ac09a338615e40757fdc5f76df6a9fd155",
+        "search/rubin-distant-watch.py": "443ca70a6b178432385a41bbd193ede9e879fc8de0fade1f331e9d31730a5a61",
+        "search/rubin_identity.py": "7d29d6b2355733bcb4e0c7c096ba0649beb8c485de193733376fb402425227e0",
+        "search/rw_core.py": "6065702104307799a3168c2ffad29e670ce0d647bc0b33ef95dad35ec8b5792a",
+        "shared/analysis_configuration.py": "a3df724a76a5c63ad3eebecbf7209d2b0dbc78b616d175ee73268d2f27d02c39",
+        "shared/analytical_workspace.py": "39bd611bbe6349f65ca81cb942acb6aed88c919466d5dbade8e9a36b85dd7e93",
+        "shared/atomic_generation.py": "b28a8a311e8f293f170f77affc34ef4852548fa8ee4373b73f10d9c85bffe7d2",
+        "shared/atomic_publication.py": "e7dba3db93b6c7664b20aef101e627eb7d6a1c3bcc69fe7288cf698fba02c913",
+        "shared/cumulative_publication.py": "10ae463d8f9a97148fab6e8842aca20ef3fb977839ae9c28ea36b8b8bc6dacf6",
+        "shared/cumulative_validation.py": "188d65ce5b91e333436ac12a4518f0e47a8638a36548c8a05c6e7ce75a53249d",
+        "shared/derived_database.py": "bf77f43914fcbaa335be015ab72d985f3f39fb985484994f294b5b243c356657",
+        "shared/generation_manifest.py": "87ca9027629c7ff28ecfe3e61e33e0919c5f2ed9034b5142a603c04a4d1f9721",
+        "shared/generation_selection.py": "47be5c05948e77ebf760e9f4a045ee3900d8e123c877abdea610c8aba856c3ac",
+        "shared/output_policy.py": "22d88657360758590b5436a765cf4d4a3e7fa8503bb03bdb51bbb55dd15a144c",
+        "shared/private_product_copy.py": "e4733508d5bdaeef395bf398bb49d3170c91ba4cc56b3818ccef3651564e8ceb",
+        "shared/product_relocation.py": "01fb306a26a07586f8ea29c6714e004cfae5abf97f8a88fb88f9a2eeee1ba45f",
+        "shared/publication_state.py": "12f0fd98da64ff954b78a40a07b6e2c534fb2bd44078d28d59ad041ebfebec60",
+        "shared/rubin_identity.py": "7d29d6b2355733bcb4e0c7c096ba0649beb8c485de193733376fb402425227e0",
+        "shared/scientific_products.py": "8e27549c52162073a0e1274d6a1205de01ecf0d536d2982319f648a27c87eea5",
+        "shared/shared_atomic.py": "d9a9ffbc498962a323a5d7a7ae905caf385339872f8b562ce7d85173e2e09eb9",
+        "shared/shared_sqlite.py": "d90e3aa9523dd50cfb37257b86299175323263f9a7f55d67826d12355c75578f",
+        "shared/sqlite_snapshot.py": "ff79f34ca0cf2aaa9dc2dbc6cf8e4b9374a76b4d55531e828fe0a247067818e4",
+        "shared/storage_policy.py": "bca40f8dc190d5de1972b894af44676ab93291584a1423516459476a779356fa",
+        "shared/watchlist_comparison.py": "79eb4a7f087303983742f4834c0e5199f36b1c948368336b4e379be89b373e2f",
+        "shared/watchlist_storage.py": "72fcf9ce2dd1f394a572d151d21d3c8ce60a36c19e5d6678a93231c2cef711b7"
+      },
+      "offline": true,
+      "schema_version": 1
+    },
+    "sha256": "b3265a78bd4a798d0a6cc57929fdf4966333f20920e5ddc3a36ffd348744b592"
+  },
+  "analytical_input": {
+    "schema_version": 1,
+    "snapshot_bytes": 2936606720,
+    "snapshot_completed_utc": "2026-12-10T00:51:30.486073+00:00",
+    "snapshot_retained": false,
+    "snapshot_sha256": "223566b7a481c922482c26d736ce150e595ace079f24bda47f594711bf26f286",
+    "snapshot_started_utc": "2026-12-10T00:51:25.709447+00:00",
+    "sqlite_version": "3.45.1"
+  },
+  "conflicting_records": 46,
+  "database_inventory": {
+    "current": 314622,
+    "files": 13921,
+    "origins": 332699,
+    "versions": 323549
+  },
+  "historical_photometry_rows": 455,
+  "limitations": [
+    "Offline scientific validation",
+    "No additional Avro ingestion",
+    "Historical retrievals preserved",
+    "Published validator corrected after execution"
+  ],
+  "publication_state": {
+    "attempt_id": "b3d1f001efe74f53bca49544574b8ed4",
+    "schema_version": 1,
+    "selected": {
+      "generation": "20261210T005125709409Z",
+      "manifest_sha256": "89177f29b462a7b675a6c3d1aea809bd8d572179938c78f5270b373df53354a4",
+      "schema_version": 1
+    },
+    "status": "complete",
+    "updated_utc": "2026-12-10T00:53:22.877173+00:00"
+  },
+  "published_bytes": 54151883,
+  "published_files": 28,
+  "purpose": "production-scale-scientific-validation",
+  "resource_evidence": {
+    "production-analysis-time.txt": "104ef2d6b2b797849455c3f689554e339fa285a5dcd3dc3b06c11b7db59cacea",
+    "resource-samples.log": "207704e27904ad1dabd08e3c1cf7645f8b6b23a68c3c4c77efd7138718a190cb"
+  },
+  "schema_version": 1,
+  "scientific_accounting": {
+    "distant_field_input_points": 12090,
+    "distant_proposals": 0,
+    "extragalactic_counts": {
+      "all_source_rows_read": 260960,
+      "candidate_object_filter_groups": 531,
+      "candidate_unique_objects": 466,
+      "missing_object_id_rows": 64289,
+      "object_groups_seen": 125679,
+      "scored": 2273,
+      "scored_object_filter_groups": 2273,
+      "too_few_nights": 6959,
+      "too_few_visits": 134005
+    },
+    "extragalactic_quality_accounting": {
+      "active_rows": 314576,
+      "excluded_glint_trail": 41,
+      "excluded_isDipole": 52264,
+      "excluded_pixelFlags_bad": 765,
+      "excluded_pixelFlags_edge": 57,
+      "excluded_pixelFlags_nodata": 983,
+      "index_rows": 260960
+    }
+  },
+  "scientific_records": 314622,
+  "scientific_validation": {
+    "analytical_snapshot_sha256": "223566b7a481c922482c26d736ce150e595ace079f24bda47f594711bf26f286",
+    "distant_export_rows": 12090,
+    "extragalactic_index_rows": 260960,
+    "validated_artifacts": 26,
+    "validated_databases": 2,
+    "validated_local_links": 7
+  },
+  "selected_generation": {
+    "generation": "20261210T005125709409Z",
+    "manifest_sha256": "89177f29b462a7b675a6c3d1aea809bd8d572179938c78f5270b373df53354a4",
+    "schema_version": 1
+  },
+  "validated_utc": "2026-12-10T01:21:00.417688+00:00"
+}

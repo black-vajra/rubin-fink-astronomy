@@ -1,0 +1,14 @@
+{
+  "acquisition_executed": false,
+  "candidate_object_filter_groups": 540,
+  "candidate_unique_objects": 475,
+  "registration_executed": false,
+  "schema_version": 1,
+  "selected_generation": {
+    "generation": "20261210T012921835093Z",
+    "manifest_sha256": "9f4514731e03741223bd73efefc9091e3ee1a6dd82338f2bcae0025a29fa183a",
+    "schema_version": 1
+  },
+  "shortlist": "/home/pepper/.rubin-AN23E5A1-production.xrvrSckF/integrated-production.0zN7LWcx/home/rubin-live/cumulative/runs/20261210T012921835093Z/extragalactic/shortlist.csv",
+  "shortlist_sha256": "a6e28f39b7024e76db12f12e158a434bc6439fda49f6cb6e795a4df9c4ee0ae8"
+}
