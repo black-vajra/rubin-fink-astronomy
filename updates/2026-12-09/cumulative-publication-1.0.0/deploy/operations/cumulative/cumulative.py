@@ -76,6 +76,7 @@ from analysis_configuration import (
 from watchlist_comparison import verify_comparison
 from photometry_policy import number, quality, FLAGS, CORE_FLAGS
 from watchlist_artifacts import WATCH
+from failure_receipts import write_failure_receipt
 
 
 def stamp():
@@ -317,7 +318,7 @@ def build_extragalactic_index(con, lower, output):
     return dict(counts)
 
 
-def refresh_watchlist(base, out, offline=False):
+def refresh_watchlist(base, out, offline=False, *, attempt_id=None):
     from astropy.time import Time
     cache = base/'watchlist-cache-v2'
 
@@ -385,6 +386,23 @@ def refresh_watchlist(base, out, offline=False):
 
             except Exception as exc:
 
+                write_failure_receipt(
+                    base,
+                    component="watchlist",
+                    stage=failure_stage,
+                    error=exc,
+                    attempt_id=attempt_id,
+                    object_id=oid,
+                    previous_selection=(
+                        retained["pointer"]
+                        if retained is not None else None
+                    ),
+                    last_success_utc=(
+                        previous["retrieved_utc"]
+                        if previous is not None else None
+                    ),
+                )
+
                 entry = dict(
                     object_id=oid,
                     label=label,
@@ -409,42 +427,67 @@ def refresh_watchlist(base, out, offline=False):
 
             else:
 
-                comparison = verify_comparison(
-                    oid, entry, raw, retained
-                )
-
-                expected = (
-                    retained['pointer']['generation']
-                    if retained is not None else None
-                )
-
-                _, pointer = publish_retrieval(
-                    storage,
-                    oid,
-                    'retrieval-' + stamp(),
-                    entry,
-                    raw,
-                    expected_current=expected,
-                    provenance={
-                        'origin': 'fink-watchlist-api',
-                        'retrieved_utc': entry['retrieved_utc'],
-                        'comparison': comparison,
-                    },
-                )
-
-                selected = read_retrieval(storage, oid)
-
-                if selected['pointer'] != pointer:
-                    raise RuntimeError(
-                        'Watchlist selection verification failed'
+                local_stage = "local_retrieval_publication"
+                try:
+                    comparison = verify_comparison(
+                        oid, entry, raw, retained
                     )
 
-                retained = selected
+                    expected = (
+                        retained['pointer']['generation']
+                        if retained is not None else None
+                    )
 
-                atomic(
-                    out/'watchlist'/(oid+'-response.json'),
-                    raw.decode(),
-                )
+                    _, pointer = publish_retrieval(
+                        storage,
+                        oid,
+                        'retrieval-' + stamp(),
+                        entry,
+                        raw,
+                        expected_current=expected,
+                        provenance={
+                            'origin': 'fink-watchlist-api',
+                            'retrieved_utc': entry['retrieved_utc'],
+                            'comparison': comparison,
+                        },
+                    )
+
+                    selected = read_retrieval(storage, oid)
+
+                    if selected['pointer'] != pointer:
+                        raise RuntimeError(
+                            'Watchlist selection verification failed'
+                        )
+
+                    retained = selected
+
+                    local_stage = "local_report_writing"
+
+                    atomic(
+                        out/'watchlist'/(oid+'-response.json'),
+                        raw.decode(),
+                    )
+                except Exception as exc:
+
+                    write_failure_receipt(
+                        base,
+                        component="watchlist",
+                        stage=local_stage,
+                        error=exc,
+                        attempt_id=attempt_id,
+                        object_id=oid,
+                        previous_selection=(
+                            retained["pointer"]
+                            if retained is not None else None
+                        ),
+                        last_success_utc=(
+                            retained["metadata"]["retrieved_utc"]
+                            if retained is not None else None
+                        ),
+                    )
+
+                    raise
+
         if retained is not None:
             # Metadata and response originate from one verified
             # retrieval generation.
@@ -563,7 +606,12 @@ def report_run(
           '--database',str(out/'extragalactic-input.sqlite3'),'--output',str(out/'extragalactic')],stdout=log,stderr=subprocess.STDOUT).returncode
     if snapshot['extragalactic_returncode'] == 0:
         snapshot['extragalactic_counts'] = json.loads((out/'extragalactic/results.json').read_text())['counts']
-    snapshot['watchlist'] = refresh_watchlist(base,out,args.offline)
+    snapshot['watchlist'] = refresh_watchlist(
+        base,
+        out,
+        args.offline,
+        attempt_id=getattr(args, 'publication_attempt_id', None),
+    )
     failed = bool(ingest['errors'] or snapshot.get('distant_returncode',0) or snapshot['extragalactic_returncode'])
     snapshot['status'] = ('ATTENTION: input or local analysis failures' if failed else
                           'AWAITING LOCAL DATA' if not snapshot['total_unique_sources'] else 'LOCAL REPORTS COMPLETE')
@@ -612,6 +660,10 @@ def run(args):
 
         con = connect(base / 'measurements.sqlite3')
 
+        selected = None
+        pending = None
+        failure_stage = "initialization"
+
         try:
             con.execute('PRAGMA synchronous=FULL')
 
@@ -635,6 +687,7 @@ def run(args):
                     ).read_text()
                 )
 
+            failure_stage = "configuration"
             original_fields = Path(args.fields).resolve()
             captured_fields = capture_fields(original_fields)
 
@@ -661,6 +714,7 @@ def run(args):
                     .get('analysis_configuration')
                 )
 
+            failure_stage = "ingestion"
             pending = begin_publication(con)
 
             paths, notes = discover(home, args.extra_input)
@@ -750,6 +804,8 @@ def run(args):
                         'Configuration changed during ingestion'
                     )
 
+                failure_stage = "completion"
+
                 complete_publication(
                     con,
                     pending['attempt_id'],
@@ -759,6 +815,7 @@ def run(args):
                 print('No changed inputs; selected generation retained.')
                 return 0
 
+            failure_stage = "analysis"
             scratch = getattr(args, 'scratch_root', None)
 
             if scratch is None:
@@ -783,6 +840,7 @@ def run(args):
 
                 scientific_args = copy(args)
                 scientific_args.fields = fields_snapshot
+                scientific_args.publication_attempt_id = pending['attempt_id']
 
                 def builder(analytical, output):
                     return report_run(
@@ -812,6 +870,8 @@ def run(args):
                         'Captured configuration changed during analysis'
                     )
 
+                failure_stage = "publication"
+
                 output, manifest, pointer = publish_cumulative_products(
                     storage,
                     generation,
@@ -832,6 +892,8 @@ def run(args):
                     expected_current=expected,
                 )
 
+                failure_stage = "selection_verification"
+
                 verified = read_latest(
                     storage,
                     required_files=REQUIRED_FILES,
@@ -841,6 +903,8 @@ def run(args):
                     raise RuntimeError(
                         'Published selection verification failed'
                     )
+
+                failure_stage = "completion"
 
                 complete_publication(
                     con,
@@ -854,6 +918,22 @@ def run(args):
             print('GENERATION:', generation)
 
             return 0
+
+        except Exception as exc:
+
+            write_failure_receipt(
+                base,
+                component="cumulative",
+                stage=failure_stage,
+                error=exc,
+                attempt_id=(
+                    pending["attempt_id"]
+                    if pending is not None else None
+                ),
+                previous_selection=selected,
+            )
+
+            raise
 
         finally:
             con.close()
