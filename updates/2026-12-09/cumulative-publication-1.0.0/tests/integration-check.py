@@ -1,59 +1,253 @@
-#!/usr/bin/env python3
-"""Exercise the installed backend using synthetic temporary observations only."""
+"""Reproducible, offline deployment and rollback acceptance.
+
+Replaces the obsolete immediate-activation installer
+regression. Never modifies operational systemd units,
+scientific databases or existing application deployments.
+"""
+
 import argparse
-import importlib.util
+import hashlib
 import json
-from pathlib import Path
-import shutil
+import os
+import subprocess
+import sys
 import tempfile
-from types import SimpleNamespace
 
-p=argparse.ArgumentParser(description=__doc__)
-p.add_argument('--backend-dir',type=Path,required=True)
-a=p.parse_args()
-spec=importlib.util.spec_from_file_location('fixtures',Path(__file__).with_name('test-cumulative.py'))
-t=importlib.util.module_from_spec(spec);spec.loader.exec_module(t)
-with tempfile.TemporaryDirectory(prefix='rubin-cumulative-integration-') as d:
-    home=Path(d);backend=home/'rubin-live/search';backend.mkdir(parents=True)
-    for name in ['rubin-distant-watch.py','rw_core.py','live_avro.py','rubin_identity.py']:
-        shutil.copy2(a.backend_dir/name,backend/name)
-    shutil.copytree(a.backend_dir.parent/'shared',
-                    home/'rubin-live/shared')
+from datetime import datetime, timezone
+from pathlib import Path
 
-    # A versioned coordinator must never invoke the legacy backend.
-    (backend/'rubin-distant-watch.py').write_text(
-        "raise SystemExit('FAIL: Legacy backend invoked')\\n"
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def require(condition, message):
+
+    if not condition:
+        raise RuntimeError(message)
+
+
+def execute(script, *args, isolated=False):
+
+    command = [
+        sys.executable,
+        "-I",
+        "-B",
+        str(ROOT / script),
+        *map(str, args),
+    ]
+
+    if isolated:
+
+        command = [
+            "unshare",
+            "--user",
+            "--map-current-user",
+            "--net",
+            *command,
+        ]
+
+    subprocess.run(
+        command,
+        check=True,
+        timeout=180,
     )
 
-    import os
-    shared = os.environ.get('RUBIN_TEST_SHARED')
 
-    if shared:
-        (home/'rubin-live/cumulative').symlink_to(
-            Path(shared), target_is_directory=True
-        )
+def fingerprints(root):
 
-    fields=backend/'pots-smoke-field.json';fields.write_text(json.dumps(t.FIELDS))
-    old=home/'rubin-live/archive-validation-input/old';old.mkdir(parents=True);(old/'COMPLETE').touch()
-    t.avro(old/'packets/history.avro',[t.packet(sid=t.SID+i,epoch=f'2026-11-{day:02d}T03:00:00',flux=10000.+i*1000.) for i,day in enumerate([20,21,22,23,24,25])])
-    topic=home/'rubin-live/catchup/2026-11-28/ftransfer_lsst_2026-12-01_14476'
-    t.avro(topic/'raw/latest.avro',[t.packet(sid=t.SID+6,epoch='2026-11-28T03:00:00',flux=20000.)])
-    (topic/'report.json').write_text(json.dumps(dict(client_returncode=0,verification=dict(file_errors=[]))))
-    args=SimpleNamespace(home=home,fields=fields,days=90,extra_input=[],force=False,offline=True)
-    assert t.c.run(args)==0
-    result=json.loads((home/'rubin-live/cumulative/latest.json').read_text())
-    assert result['total_unique_sources']==7
-    coverage=next(v for v in result['distant_coverage'] if v['band']=='i')
-    assert coverage['independent_visits']==7 and coverage['night_bins']==7 and coverage['span_days']==8.,coverage
-    assert coverage['tested_pairs']>0,coverage
-    assert result['extragalactic_counts']['scored_object_filter_groups']==1,result
-    assert t.c.run(args)==0
-    # A later withdrawal must remove the old eligible point from the newly built analysis.
-    t.avro(topic/'raw/withdrawal.avro',[t.packet(sid=t.SID+6,epoch='2026-11-28T03:00:00',processed=2.,withdrawn=61376.)])
-    assert t.c.run(args)==0
-    revised=json.loads((home/'rubin-live/cumulative/latest.json').read_text())
-    revised_coverage=next(v for v in revised['distant_coverage'] if v['band']=='i')
-    assert revised_coverage['input_points']==6,revised_coverage
-    assert revised_coverage['span_days']==5.,revised_coverage
-    assert revised_coverage['status']=='insufficient_temporal_coverage',revised_coverage
-    print('PASS: cumulative 8-day baseline, real motion backend, extragalactic triage, idempotency, and withdrawal-aware rebuild.')
+    return {
+        path.relative_to(root).as_posix():
+            hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in sorted(root.rglob("*"))
+        if path.is_file()
+    }
+
+
+def reconstruct(repo, parent, revision):
+
+    execute(
+        "deploy-candidate.py",
+        "--repository", repo,
+        "--revision", revision,
+        "--destination-parent", parent,
+    )
+
+
+def main():
+
+    os.umask(0o077)
+
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+    )
+
+    parser.add_argument(
+        "--repository",
+        required=True,
+        type=Path,
+    )
+
+    parser.add_argument(
+        "--previous-revision",
+        required=True,
+    )
+
+    parser.add_argument(
+        "--current-revision",
+        required=True,
+    )
+
+    parser.add_argument(
+        "--workspace-parent",
+        required=True,
+        type=Path,
+    )
+
+    args = parser.parse_args()
+
+    repo = args.repository.resolve()
+
+    previous = args.previous_revision
+    current = args.current_revision
+
+    require(
+        previous != current,
+        "Two distinct revisions required",
+    )
+
+    work = Path(tempfile.mkdtemp(
+        prefix=".rubin-deployment-acceptance-",
+        dir=args.workspace_parent.resolve(),
+    ))
+
+    parent = work / "deployments"
+    parent.mkdir(mode=0o700)
+
+    execution = work / "execution"
+    execution.mkdir(mode=0o700)
+
+    print("Acceptance workspace:", work, flush=True)
+
+    print("=== RECONSTRUCTION ===", flush=True)
+
+    reconstruct(repo, parent, previous)
+    reconstruct(repo, parent, current)
+
+    old_root = parent / ("rubin-" + previous)
+    new_root = parent / ("rubin-" + current)
+
+    before_old = fingerprints(old_root)
+    before_new = fingerprints(new_root)
+
+    require(before_old, "Empty previous deployment")
+    require(before_new, "Empty current deployment")
+
+    print("=== IDEMPOTENT RECONSTRUCTION ===", flush=True)
+
+    reconstruct(repo, parent, previous)
+    reconstruct(repo, parent, current)
+
+    require(
+        fingerprints(old_root) == before_old,
+        "Previous deployment changed on replay",
+    )
+
+    require(
+        fingerprints(new_root) == before_new,
+        "Current deployment changed on replay",
+    )
+
+    print("PASS: Both reconstruction replays unchanged")
+
+    print("=== SELECTION ACCEPTANCE ===", flush=True)
+
+    execute(
+        "validation/deployment_selection.py",
+        repo,
+        parent,
+        current,
+        isolated=True,
+    )
+
+    print("=== ENTRY POINT ACCEPTANCE ===", flush=True)
+
+    execute(
+        "validation/deployment_execution.py",
+        repo,
+        parent,
+        execution,
+        isolated=True,
+    )
+
+    print("=== ROLLBACK ACCEPTANCE ===", flush=True)
+
+    execute(
+        "validation/deployment_rollback.py",
+        repo,
+        parent,
+        work,
+        previous,
+        current,
+        isolated=True,
+    )
+
+    state = json.loads(
+        (parent / "SELECTION.json").read_bytes()
+    )
+
+    require(
+        state["selected"]["revision"] == current,
+        "Incorrect final selection",
+    )
+
+    require(
+        state["authorized"] is False,
+        "Final selection must remain unauthorized",
+    )
+
+    require(
+        fingerprints(old_root) == before_old,
+        "Previous deployment artifacts changed",
+    )
+
+    require(
+        fingerprints(new_root) == before_new,
+        "Current deployment artifacts changed",
+    )
+
+    receipt = {
+        "schema_version": 1,
+        "status": "PASS",
+        "completed_utc": datetime.now(
+            timezone.utc
+        ).isoformat(),
+        "previous_revision": previous,
+        "current_revision": current,
+        "previous_artifacts": len(before_old) - 1,
+        "current_artifacts": len(before_new) - 1,
+        "reconstruction": "PASS",
+        "idempotency": "PASS",
+        "selection": "PASS",
+        "entry_points": "PASS",
+        "rollback": "PASS",
+        "final_authorization": False,
+        "operational_execution": False,
+    }
+
+    output = work / "DEPLOYMENT-ACCEPTANCE.json"
+
+    output.write_text(
+        json.dumps(
+            receipt,
+            indent=2,
+            sort_keys=True,
+        ) + "\n"
+    )
+
+    print(json.dumps(receipt, indent=2))
+    print("Acceptance receipt:", output)
+    print("PASS: Complete deployment acceptance")
+
+
+if __name__ == "__main__":
+    main()
