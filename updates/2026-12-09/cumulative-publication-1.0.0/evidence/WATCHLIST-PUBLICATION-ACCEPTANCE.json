@@ -1,0 +1,27 @@
+{
+  "checkpoint": "AN.23-E.8D",
+  "inventory_mutation_tests": 4,
+  "network_requests": 0,
+  "cache_independence": "PASS",
+  "idempotency": "PASS",
+  "validation": {
+    "selected_generation": {
+      "generation": "20261211T015528967274Z",
+      "manifest_sha256": "ce8f65d8125348276aaa607ecedcd5f8dbf5101fd4c72b27eda0a4d409f66b69",
+      "schema_version": 1
+    },
+    "scientific_validation": {
+      "watchlist_validation": {
+        "watchlist_entries": 4,
+        "retained_retrievals": 4,
+        "photometry_rows": 455
+      },
+      "validated_databases": 2,
+      "validated_artifacts": 38,
+      "validated_local_links": 7,
+      "distant_export_rows": 6,
+      "extragalactic_index_rows": 6,
+      "analytical_snapshot_sha256": "4b225c8a8e7ff2ad3440b132c85a6e459ed1627f6cc96a3d7bf237cd879b9011"
+    }
+  }
+}

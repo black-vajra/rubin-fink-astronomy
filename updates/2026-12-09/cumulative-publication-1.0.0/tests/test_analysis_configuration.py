@@ -4,7 +4,11 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 
-from analysis_configuration import analysis_configuration
+from analysis_configuration import (
+    analysis_configuration,
+    capture_fields,
+    write_fields_snapshot,
+)
 
 
 class ConfigurationTests(unittest.TestCase):
@@ -120,6 +124,81 @@ class ConfigurationTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             self.fingerprint()
+
+
+    def test_captured_bytes_are_independent_of_source_changes(self):
+
+        original = capture_fields(self.fields)
+
+        fingerprint = analysis_configuration(
+            self.args,
+            self.deployment,
+            fields_bytes=original,
+        )
+
+        self.fields.write_text('{"replacement": true}')
+
+        self.assertEqual(
+            fingerprint,
+            analysis_configuration(
+                self.args,
+                self.deployment,
+                fields_bytes=original,
+            ),
+        )
+
+        self.assertNotEqual(fingerprint, self.fingerprint())
+
+    def test_private_snapshot_preserves_exact_bytes(self):
+
+        original = capture_fields(self.fields)
+
+        workspace = self.root / "workspace"
+        workspace.mkdir(mode=0o700)
+
+        captured = write_fields_snapshot(
+            workspace, original
+        )
+
+        self.assertEqual(captured.read_bytes(), original)
+        self.assertEqual(captured.stat().st_mode & 0o777, 0o400)
+
+        self.fields.write_text('{"modified": true}')
+
+        self.assertEqual(captured.read_bytes(), original)
+
+        with self.assertRaises(FileExistsError):
+            write_fields_snapshot(workspace, b"replacement")
+
+    def test_snapshot_rejects_nonprivate_workspace(self):
+
+        workspace = self.root / "workspace"
+        workspace.mkdir()
+        workspace.chmod(0o755)
+
+        with self.assertRaises(PermissionError):
+            write_fields_snapshot(workspace, b"{}")
+
+    def test_snapshot_rejects_existing_symbolic_link(self):
+
+        workspace = self.root / "workspace"
+        workspace.mkdir(mode=0o700)
+
+        original = capture_fields(self.fields)
+
+        (workspace / "fields.json").symlink_to(self.fields)
+
+        with self.assertRaises(FileExistsError):
+            write_fields_snapshot(workspace, b"replacement")
+
+        self.assertEqual(self.fields.read_bytes(), original)
+
+    def test_missing_source_rejected_during_capture(self):
+
+        self.fields.unlink()
+
+        with self.assertRaises(ValueError):
+            capture_fields(self.fields)
 
 
 if __name__ == "__main__":

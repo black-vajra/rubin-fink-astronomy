@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Incremental local Rubin evidence store and cumulative science coordinator."""
 import argparse
+from copy import copy
 import csv
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
@@ -20,12 +21,9 @@ import time
 from urllib.request import Request, urlopen
 
 VERSION = '1.0.0'
-WATCH = {'171141216913588260': 'PGC 766016', '313774266976305153': 'Quasar crossmatch',
-         '313862200773574662': 'Science-image high', '170653056044630027': 'AT 2019hkw'}
-FLAGS = ['psfFlux_flag', 'centroid_flag', 'pixelFlags_bad', 'pixelFlags_saturatedCenter',
-         'pixelFlags_crCenter', 'pixelFlags_nodata', 'pixelFlags_edge', 'isDipole',
-         'pixelFlags_injected', 'pixelFlags_injected_template', 'glint_trail']
-CORE_FLAGS = FLAGS[:6]
+
+
+
 NUMBERS = ['midpointMjdTai', 'timeProcessedMjdTai', 'timeWithdrawnMjdTai', 'psfFlux', 'psfFluxErr',
            'scienceFlux', 'scienceFluxErr', 'ra', 'dec', 'raErr', 'decErr', 'reliability', 'trailLength']
 ROOT = Path(__file__).resolve().parent
@@ -68,10 +66,16 @@ from watchlist_storage import (
 )
 
 
-from analysis_configuration import analysis_configuration
+from analysis_configuration import (
+    analysis_configuration,
+    capture_fields,
+    write_fields_snapshot,
+)
 
 
 from watchlist_comparison import verify_comparison
+from photometry_policy import number, quality, FLAGS, CORE_FLAGS
+from watchlist_artifacts import WATCH
 
 
 def stamp():
@@ -98,11 +102,7 @@ def dump(path, value):
     atomic(path, json.dumps(value, indent=2, allow_nan=False, default=str)+'\n')
 
 
-def number(value):
-    if isinstance(value, bool): return None
-    try: result = float(value)
-    except (ValueError, TypeError): return None
-    return result if math.isfinite(result) else None
+
 
 
 def identity(value, required=False):
@@ -230,17 +230,7 @@ def is_sso(packet):
     return classify_sso(source, solar)['known_sso']
 
 
-def quality(source):
-    reasons = []
-    for key in FLAGS:
-        if source.get(key) is True or (type(source.get(key)) is int and source[key] == 1): reasons.append(key)
-    for key in CORE_FLAGS:
-        if not (type(source.get(key)) is bool or (type(source.get(key)) is int and source[key] in (0,1))):
-            reasons.append('missing_'+key)
-    error = number(source.get('psfFluxErr'))
-    if number(source.get('psfFlux')) is None or error is None or error <= 0:
-        reasons.append('invalid_flux_or_error')
-    return reasons
+
 
 
 def active(con, lower):
@@ -460,6 +450,16 @@ def refresh_watchlist(base, out, offline=False):
             # retrieval generation.
             rows = retained['rows']
 
+            retrieval = object_root / retained['pointer']['generation']
+
+            proof = out/'watchlist'/(oid+'-retrieval-proof')
+            proof.mkdir(mode=0o700)
+
+            for name in ('MANIFEST.json', 'metadata.json', 'response.json'):
+                content = (retrieval / name).read_bytes()
+                with (proof / name).open('xb') as stream:
+                    stream.write(content)
+
             entry['retained_retrieval'] = retained['pointer']
             entry['retained_response_sha256'] = (
                 retained['metadata']['response_sha256']
@@ -635,8 +635,13 @@ def run(args):
                     ).read_text()
                 )
 
+            original_fields = Path(args.fields).resolve()
+            captured_fields = capture_fields(original_fields)
+
             configuration = analysis_configuration(
-                args, ROOT.parents[1]
+                args,
+                ROOT.parents[1],
+                fields_bytes=captured_fields,
             )
 
             previous_configuration = None
@@ -771,6 +776,14 @@ def run(args):
 
             with analytical_workspace(con, scratch) as workspace:
 
+                fields_snapshot = write_fields_snapshot(
+                    workspace.directory,
+                    captured_fields,
+                )
+
+                scientific_args = copy(args)
+                scientific_args.fields = fields_snapshot
+
                 def builder(analytical, output):
                     return report_run(
                         analytical,
@@ -778,7 +791,7 @@ def run(args):
                         base,
                         output,
                         ingest,
-                        args,
+                        scientific_args,
                         analytical_provenance=workspace.provenance,
                     )
 
@@ -794,6 +807,11 @@ def run(args):
                         'Configuration changed during analysis'
                     )
 
+                if fields_snapshot.read_bytes() != captured_fields:
+                    raise RuntimeError(
+                        'Captured configuration changed during analysis'
+                    )
+
                 output, manifest, pointer = publish_cumulative_products(
                     storage,
                     generation,
@@ -804,6 +822,12 @@ def run(args):
                         'publication_attempt_id': pending['attempt_id'],
                         'analytical_input': workspace.provenance,
                         'analysis_configuration': configuration,
+                        'fields_snapshot': {
+                            'source': str(original_fields),
+                            'sha256': configuration['inputs']['fields_sha256'],
+                            'bytes': len(captured_fields),
+                            'snapshot_retained': False,
+                        },
                     },
                     expected_current=expected,
                 )

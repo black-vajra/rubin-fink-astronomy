@@ -12,6 +12,7 @@ from fastavro import reader
 
 from product_relocation import validate_product_links
 from sqlite_snapshot import validate_sqlite_snapshot
+from watchlist_artifacts import validate_watchlist_artifacts
 
 
 REQUIRED_FILES = (
@@ -240,6 +241,11 @@ def validate_cumulative_generation(
         "Watchlist API failure present",
     )
 
+    watchlist_validation = validate_watchlist_artifacts(
+        root / "watchlist",
+        watchlist,
+    )
+
     # Independently verify the relocation receipt.
     receipt = load_json(root / "RELOCATION.json")
 
@@ -305,6 +311,7 @@ def validate_cumulative_generation(
     )
 
     return {
+        "watchlist_validation": watchlist_validation,
         "validated_databases": len(databases),
         "validated_artifacts": len(actual),
         "validated_local_links": links,
