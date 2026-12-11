@@ -1,0 +1,14 @@
+{
+  "acquisition_executed": false,
+  "provenance": {
+    "selected_generation": {
+      "generation": "20261211T122632662628Z",
+      "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+      "schema_version": 1
+    },
+    "shortlist_rows": 547,
+    "shortlist_sha256": "faa791a22a1a5ac6990b378b5335e19241ccebd4431aa0c43fcf79a67a9059d1",
+    "unique_objects": 481
+  },
+  "status": "PASS"
+}

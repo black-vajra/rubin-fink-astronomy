@@ -1,0 +1,24 @@
+{
+  "completed_attempt": {
+    "attempt_id": "7f4c0ca5cebb49bd82c19a5e53bc05bc",
+    "schema_version": 1,
+    "selected": {
+      "generation": "20261211T122632662628Z",
+      "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+      "schema_version": 1
+    },
+    "status": "complete",
+    "updated_utc": "2026-12-11T14:41:00.969040+00:00"
+  },
+  "new_generation_created": false,
+  "post_replay_database_sha256": "faae96b3521e447334253ef274636adbf7dd651ee43117f7f4c1de4599b0a6df",
+  "previous_attempt": "47ee0a100e13481d81000c8678fbe989",
+  "scientific_artifacts_unchanged": 40,
+  "scientific_tables_equivalent": true,
+  "selected_generation": {
+    "generation": "20261211T122632662628Z",
+    "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+    "schema_version": 1
+  },
+  "status": "PASS"
+}

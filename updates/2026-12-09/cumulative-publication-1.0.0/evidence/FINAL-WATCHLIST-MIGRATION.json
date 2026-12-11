@@ -1,0 +1,54 @@
+{
+  "destination": "/home/pepper/.rubin-AN23E14B.aI4go4H7/home/rubin-live/cumulative/watchlist-cache-v2",
+  "retrievals": {
+    "170653056044630027": {
+      "original_metadata_sha256": "9ae4f7bed9a71997dfe339ff39a8e27594982eacb7789b4d7e513a52b7cde45a",
+      "response_sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c",
+      "retrieved_utc": "2026-12-10T17:15:36.860828+00:00",
+      "rows": 5,
+      "selection": {
+        "generation": "retrieval-20261210T171536860828Z",
+        "manifest_sha256": "6385329e59392646cac72c35fc2e859b5c5d8c6c0a009570b575fe3dff077f05",
+        "schema_version": 1
+      }
+    },
+    "171141216913588260": {
+      "original_metadata_sha256": "bc00d33ba8ece44a0ffe3f4aa81d87ded65ac52bc3283ee3023d31bdc9ddf588",
+      "response_sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235",
+      "retrieved_utc": "2026-12-10T17:15:32.119487+00:00",
+      "rows": 8,
+      "selection": {
+        "generation": "retrieval-20261210T171532119487Z",
+        "manifest_sha256": "a9f5b384667e176a98d2478e57b635ce678fe48f982eaba57050d6fa464dc0cb",
+        "schema_version": 1
+      }
+    },
+    "313774266976305153": {
+      "original_metadata_sha256": "53f8fe4537e11e9efc49afb015470a37759c832e06f006e44426a416ba35d782",
+      "response_sha256": "1ff1bca7344fe70f4d4cc793645a0d1296679affc03bab0f9589b2686417f455",
+      "retrieved_utc": "2026-12-10T17:15:33.166583+00:00",
+      "rows": 14,
+      "selection": {
+        "generation": "retrieval-20261210T171533166583Z",
+        "manifest_sha256": "8b688c78e7fdfa392e3039ad86f4de39e25d5bccb02682d4138d6ecf7f235d6e",
+        "schema_version": 1
+      }
+    },
+    "313862200773574662": {
+      "original_metadata_sha256": "4a3faf80c6bd44300f9c01c1511f6d404f223fe50f61397eefe5c5333d6d313e",
+      "response_sha256": "d3699dfda4606edbda7d88977474438a7479ccf01d5447d12a173121cf1ace8d",
+      "retrieved_utc": "2026-12-10T17:15:35.865552+00:00",
+      "rows": 436,
+      "selection": {
+        "generation": "retrieval-20261210T171535865552Z",
+        "manifest_sha256": "555c422404c2ba49e2d67e79c23ff6bc635da1ac42a83d30366dc4154f7d2fa8",
+        "schema_version": 1
+      }
+    }
+  },
+  "schema_version": 1,
+  "source": "/srv/research/data/rubin/live/cumulative/watchlist-cache",
+  "status": "migrated",
+  "targets": 4,
+  "total_rows": 463
+}

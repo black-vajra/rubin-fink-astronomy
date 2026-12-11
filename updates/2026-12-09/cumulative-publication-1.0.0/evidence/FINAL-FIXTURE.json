@@ -1,0 +1,17 @@
+{
+  "activation_authorized": false,
+  "database_bytes": 2965405696,
+  "database_population": {
+    "current": 317414,
+    "files": 16714,
+    "migration_source_paths": 13921,
+    "origins": 335492,
+    "state": 0,
+    "versions": 326341
+  },
+  "raw_inputs_attached": false,
+  "revision": "c556d84a2feb59d0f4d25d513b5d994a3653b445",
+  "schema_version": 1,
+  "status": "PASS",
+  "watchlist_migrated": true
+}

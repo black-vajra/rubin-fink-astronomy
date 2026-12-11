@@ -1,0 +1,241 @@
+{
+  "accepted_utc": "2026-12-11T14:37:56.213442+00:00",
+  "archive_completeness": "unverified",
+  "artifact_count": 40,
+  "inventory": {
+    "MANIFEST.json": {
+      "bytes": 13524,
+      "sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d"
+    },
+    "RELOCATION.json": {
+      "bytes": 5686,
+      "sha256": "9655d3dd8ac1dfe39c68200b124b43951810226d7e0f9f85310b2f899f83464b"
+    },
+    "distant-input/measurements.avro": {
+      "bytes": 2261083,
+      "sha256": "83a201931b7064899c7ca6c46c2eba30cb166eef788c09ed30591e9bd34db26b"
+    },
+    "distant.log": {
+      "bytes": 871,
+      "sha256": "6ff4ea5ea14965c43d9c74f8cce0fd2215278c68e18474c0c98ababb7b130e69"
+    },
+    "distant/reports/20261211T122815985687Z/index.html": {
+      "bytes": 12548,
+      "sha256": "bef1beef3e587fe5bd15bda78d05ead2592c7141868bd1d679d42923df564a0a"
+    },
+    "distant/reports/20261211T122815985687Z/observations.csv": {
+      "bytes": 70,
+      "sha256": "f7be440276f7f4c31df5b880eab6a5c6c5b727e80d4d63d57cd5c8583f28e219"
+    },
+    "distant/reports/20261211T122815985687Z/report.json": {
+      "bytes": 27821,
+      "sha256": "ae17d799d7ff56cc881a0e6bedbafe7ffff9cf88bfe17c38a03669c5b0514dcc"
+    },
+    "distant/reports/latest.html": {
+      "bytes": 111,
+      "sha256": "38013b77fd18adaba91ce1f00a2996b4c63b4342253f5ddb88c9573450e679a8"
+    },
+    "distant/rubin-distant.sqlite3": {
+      "bytes": 10723328,
+      "sha256": "8ff39da74c7db4eab513f0ab59b8ea0e1ee9e2d832c3151859a77796c4f456c8"
+    },
+    "extragalactic-input.sqlite3": {
+      "bytes": 38887424,
+      "sha256": "a69f332634078cf31a8c7db857468f324da9452d52d6edda9cadf0406480c885"
+    },
+    "extragalactic.log": {
+      "bytes": 406,
+      "sha256": "c91531dd93f6988f6a4e96e3ae186056e54956f0aacf1486cd37c71c656edfb1"
+    },
+    "extragalactic/all-scored.csv": {
+      "bytes": 431946,
+      "sha256": "6d9e02b46e644201b204443c889111391a3c74a0aa86a7879a3ff798d26b66dc"
+    },
+    "extragalactic/report.html": {
+      "bytes": 8951,
+      "sha256": "ba8160d0efff85668232deef80dc6599f298f3ad46479180c77d1d58a93bf923"
+    },
+    "extragalactic/report.md": {
+      "bytes": 8583,
+      "sha256": "656f4ab4baab403ce1c2e0c9da2e5603a56c6fb232b533184e7d19fcb0113bad"
+    },
+    "extragalactic/results.json": {
+      "bytes": 172567,
+      "sha256": "f0599f31cfc0f85b99346c990f5882ead4dad6b85644e423054873320aaa4e5d"
+    },
+    "extragalactic/shortlist.csv": {
+      "bytes": 101511,
+      "sha256": "faa791a22a1a5ac6990b378b5335e19241ccebd4431aa0c43fcf79a67a9059d1"
+    },
+    "index.html": {
+      "bytes": 21802,
+      "sha256": "89e2f7ce9583574f23e5c5c000aa3dc2a91faa433ab7d10e319f50b061109497"
+    },
+    "report.json": {
+      "bytes": 16368,
+      "sha256": "fe0009313332f7505a7a1a20d46f4c7b3450b35c52deeccef8e508fb82bfd954"
+    },
+    "watchlist/170653056044630027-photometry.csv": {
+      "bytes": 568,
+      "sha256": "6c49c408f867bf1a46d6d5f1e868d2f069fcb3785f107ec5623f8d4b421e84ee"
+    },
+    "watchlist/170653056044630027-retained-response.json": {
+      "bytes": 19373,
+      "sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c"
+    },
+    "watchlist/170653056044630027-retrieval-proof/MANIFEST.json": {
+      "bytes": 912,
+      "sha256": "6385329e59392646cac72c35fc2e859b5c5d8c6c0a009570b575fe3dff077f05"
+    },
+    "watchlist/170653056044630027-retrieval-proof/metadata.json": {
+      "bytes": 1134,
+      "sha256": "91b7d414bda3ef51aa5c8da1f53561da277d29f2bb8a016aa8488b2b33fce081"
+    },
+    "watchlist/170653056044630027-retrieval-proof/response.json": {
+      "bytes": 19373,
+      "sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c"
+    },
+    "watchlist/171141216913588260-photometry.csv": {
+      "bytes": 827,
+      "sha256": "289be16a0d96d5984172a9d7d3c7d863d910f74571b39b4465b876bb454f7589"
+    },
+    "watchlist/171141216913588260-retained-response.json": {
+      "bytes": 30946,
+      "sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235"
+    },
+    "watchlist/171141216913588260-retrieval-proof/MANIFEST.json": {
+      "bytes": 912,
+      "sha256": "a9f5b384667e176a98d2478e57b635ce678fe48f982eaba57050d6fa464dc0cb"
+    },
+    "watchlist/171141216913588260-retrieval-proof/metadata.json": {
+      "bytes": 1416,
+      "sha256": "0fa85450c9442ffe5d3a61367ff3e7716c5a96b0ca9b4472f1a31e935840f9d2"
+    },
+    "watchlist/171141216913588260-retrieval-proof/response.json": {
+      "bytes": 30946,
+      "sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235"
+    },
+    "watchlist/313774266976305153-photometry.csv": {
+      "bytes": 1357,
+      "sha256": "21584ad1a7d238446a9d40b89ff75f86c4043e675a4d9accc946f3b8d3196e74"
+    },
+    "watchlist/313774266976305153-retained-response.json": {
+      "bytes": 54109,
+      "sha256": "1ff1bca7344fe70f4d4cc793645a0d1296679affc03bab0f9589b2686417f455"
+    },
+    "watchlist/313774266976305153-retrieval-proof/MANIFEST.json": {
+      "bytes": 912,
+      "sha256": "8b688c78e7fdfa392e3039ad86f4de39e25d5bccb02682d4138d6ecf7f235d6e"
+    },
+    "watchlist/313774266976305153-retrieval-proof/metadata.json": {
+      "bytes": 2121,
+      "sha256": "31ffab9de38fcb8d56cab4ec24f6e293d31eabbb444ce22a87f7e4a781b3c1c2"
+    },
+    "watchlist/313774266976305153-retrieval-proof/response.json": {
+      "bytes": 54109,
+      "sha256": "1ff1bca7344fe70f4d4cc793645a0d1296679affc03bab0f9589b2686417f455"
+    },
+    "watchlist/313862200773574662-photometry.csv": {
+      "bytes": 37853,
+      "sha256": "4201a606d070f91b547dfa68001b592af7ecb647a6b614a1975c1f790c0b9f77"
+    },
+    "watchlist/313862200773574662-retained-response.json": {
+      "bytes": 1677129,
+      "sha256": "d3699dfda4606edbda7d88977474438a7479ccf01d5447d12a173121cf1ace8d"
+    },
+    "watchlist/313862200773574662-retrieval-proof/MANIFEST.json": {
+      "bytes": 915,
+      "sha256": "555c422404c2ba49e2d67e79c23ff6bc635da1ac42a83d30366dc4154f7d2fa8"
+    },
+    "watchlist/313862200773574662-retrieval-proof/metadata.json": {
+      "bytes": 41740,
+      "sha256": "56b56ba4fcd8d93055a44050c274b77b3fd9813fd4991bb20b20e9ce5bd06f3e"
+    },
+    "watchlist/313862200773574662-retrieval-proof/response.json": {
+      "bytes": 1677129,
+      "sha256": "d3699dfda4606edbda7d88977474438a7479ccf01d5447d12a173121cf1ace8d"
+    },
+    "watchlist/report.html": {
+      "bytes": 7462,
+      "sha256": "bdf6ab66280c7aeabcd7a0c25eb307361fdf7445bf7eb0f2af78a034216252f7"
+    },
+    "watchlist/report.json": {
+      "bytes": 5528,
+      "sha256": "cdfc9041a6a5ec95efae5ab034f7c960406fd165ba7a54ef76f4e5122ed9d3c9"
+    }
+  },
+  "production_activation": false,
+  "publication_state": {
+    "attempt_id": "47ee0a100e13481d81000c8678fbe989",
+    "schema_version": 1,
+    "selected": {
+      "generation": "20261211T122632662628Z",
+      "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+      "schema_version": 1
+    },
+    "status": "complete",
+    "updated_utc": "2026-12-11T12:28:55.013230+00:00"
+  },
+  "published_bytes": 56361371,
+  "revision": "c556d84a2feb59d0f4d25d513b5d994a3653b445",
+  "schema_version": 1,
+  "scientific_counts": {
+    "active": 317368,
+    "conflicts": 46,
+    "current": 317414,
+    "distant_input": 12090,
+    "distant_proposals": 0,
+    "extragalactic_input": 263198,
+    "scored_groups": 2312,
+    "shortlisted_groups": 547,
+    "shortlisted_objects": 481
+  },
+  "scientific_database_equivalence": {
+    "current": {
+      "equivalent": true,
+      "rows": 317414
+    },
+    "files": {
+      "equivalent": true,
+      "rows": 16714
+    },
+    "migration_source_paths": {
+      "equivalent": true,
+      "rows": 13921
+    },
+    "origins": {
+      "equivalent": true,
+      "rows": 335492
+    },
+    "versions": {
+      "equivalent": true,
+      "rows": 326341
+    }
+  },
+  "scientific_validation": {
+    "scientific_validation": {
+      "analytical_snapshot_sha256": "b2a17438d5f6b584f9cbc786ebbe74ceaa9be7f8014329a1b3cdac252c8417ef",
+      "distant_export_rows": 12090,
+      "extragalactic_index_rows": 263198,
+      "validated_artifacts": 38,
+      "validated_databases": 2,
+      "validated_local_links": 7,
+      "watchlist_validation": {
+        "photometry_rows": 463,
+        "retained_retrievals": 4,
+        "watchlist_entries": 4
+      }
+    },
+    "selected_generation": {
+      "generation": "20261211T122632662628Z",
+      "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+      "schema_version": 1
+    }
+  },
+  "selected_generation": {
+    "generation": "20261211T122632662628Z",
+    "manifest_sha256": "9630a6604fb46f4dbce7977d0df5f111dfb26828600e3024b66c52b8460daf3d",
+    "schema_version": 1
+  },
+  "status": "PASS"
+}

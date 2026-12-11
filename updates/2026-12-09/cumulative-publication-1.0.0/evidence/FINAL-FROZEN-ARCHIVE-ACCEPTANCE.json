@@ -1,0 +1,30 @@
+{
+  "archives": [
+    {
+      "archive": "live",
+      "bytes": 2051068845,
+      "checksum_failures": 0,
+      "elapsed_seconds": 6.355,
+      "files": 13596,
+      "manifest_sha256": "8590cab388ee857faf707c1b3bdd1bc8cadce5c12bb703124fac6d81a0af246e",
+      "missing": 0,
+      "status": "PASS",
+      "unexpected": 0
+    },
+    {
+      "archive": "quasar",
+      "bytes": 44114479,
+      "checksum_failures": 0,
+      "elapsed_seconds": 0.139,
+      "files": 172,
+      "manifest_sha256": "046e5e3f19275414b7728f39d61cde27114a6a481478679536df25efdc20d408",
+      "missing": 0,
+      "status": "PASS",
+      "unexpected": 0
+    }
+  ],
+  "schema_version": 1,
+  "status": "PASS",
+  "total_bytes": 2095183324,
+  "total_files": 13768
+}
