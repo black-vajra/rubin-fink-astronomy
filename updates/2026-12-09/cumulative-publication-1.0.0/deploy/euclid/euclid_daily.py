@@ -37,7 +37,7 @@ def publish(path, data):
     temporary.replace(path)
 
 
-def select_shortlist():
+def select_shortlist(*, with_provenance=False):
     """Consume only a verified authoritative cumulative generation."""
 
     shared = Path(__file__).resolve().parents[1] / "shared"
@@ -114,6 +114,38 @@ def select_shortlist():
     ) != pointer:
 
         raise RuntimeError("Authoritative selection changed during shortlist validation")
+
+    if with_provenance:
+
+        manifest = json.loads(
+            (run / "MANIFEST.json").read_bytes()
+        )
+
+        shortlist_sha256 = sha(shortlist.read_bytes())
+
+        expected = manifest["inventory"]["files"][
+            "extragalactic/shortlist.csv"
+        ]["sha256"]
+
+        if shortlist_sha256 != expected:
+            raise RuntimeError("Shortlist fingerprint changed")
+
+        if read_latest(
+            storage,
+            required_files=required,
+        ) != pointer:
+            raise RuntimeError(
+                "Selection changed during provenance capture"
+            )
+
+        return shortlist, {
+            "selected_generation": pointer,
+            "shortlist_sha256": shortlist_sha256,
+            "shortlist_rows": len(rows),
+            "unique_objects": len({
+                row["object_id"] for row in rows
+            }),
+        }
 
     return shortlist
 
@@ -250,10 +282,13 @@ def cycle(offline=False):
     publish(output, report)
 
     try:
-        shortlist = select_shortlist()
+        shortlist, provenance = select_shortlist(
+            with_provenance=True
+        )
 
         report["shortlist"] = str(shortlist)
-        report["shortlist_sha256"] = sha(shortlist.read_bytes())
+        report["shortlist_sha256"] = provenance["shortlist_sha256"]
+        report["cumulative_input"] = provenance
 
         print("SHORTLIST:", shortlist, flush=True)
 

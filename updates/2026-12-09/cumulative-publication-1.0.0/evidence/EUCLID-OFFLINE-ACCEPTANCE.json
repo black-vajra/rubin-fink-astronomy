@@ -1,0 +1,104 @@
+{
+  "cycle_id": "20261211T024420306830Z",
+  "started_utc": "2026-12-11T02:44:20.306897+00:00",
+  "offline": true,
+  "status": "COMPLETE",
+  "steps": [
+    {
+      "module": "register",
+      "command": [
+        "/home/pepper/rubin-euclid/venv/bin/python",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/backend/euclid/euclid_register.py",
+        "--shortlist",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-live/cumulative/runs/20261210T012921835093Z/extragalactic/shortlist.csv",
+        "--apply"
+      ],
+      "started_utc": "2026-12-11T02:44:20.361879+00:00",
+      "log": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/daily/20261211T024420306830Z/register.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T02:44:20.476840+00:00"
+    },
+    {
+      "module": "acquire",
+      "command": [
+        "/home/pepper/rubin-euclid/venv/bin/python",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/backend/euclid/euclid_acquire.py",
+        "--coverage-only",
+        "--radius",
+        "10"
+      ],
+      "started_utc": "2026-12-11T02:44:20.477271+00:00",
+      "log": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/daily/20261211T024420306830Z/acquire.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T02:44:21.042885+00:00"
+    },
+    {
+      "module": "queue",
+      "command": [
+        "/home/pepper/rubin-euclid/venv/bin/python",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/backend/euclid/euclid_queue.py",
+        "--coverage-report",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/reports/euclid-20261211T024420513472Z.json",
+        "--budget",
+        "10"
+      ],
+      "started_utc": "2026-12-11T02:44:21.044120+00:00",
+      "log": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/daily/20261211T024420306830Z/queue.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T02:44:21.209042+00:00"
+    },
+    {
+      "module": "supplementary",
+      "command": [
+        "/home/pepper/rubin-euclid/venv/bin/python",
+        "/home/pepper/.rubin-AN23E11C.hMvE673x/backend/euclid/euclid_supplementary.py",
+        "--batch-size",
+        "25",
+        "--request-budget",
+        "30"
+      ],
+      "started_utc": "2026-12-11T02:44:21.209355+00:00",
+      "log": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/daily/20261211T024420306830Z/supplementary.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T02:44:21.374766+00:00"
+    }
+  ],
+  "warnings": [],
+  "shortlist": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-live/cumulative/runs/20261210T012921835093Z/extragalactic/shortlist.csv",
+  "shortlist_sha256": "a6e28f39b7024e76db12f12e158a434bc6439fda49f6cb6e795a4df9c4ee0ae8",
+  "cumulative_input": {
+    "selected_generation": {
+      "generation": "20261210T012921835093Z",
+      "manifest_sha256": "9f4514731e03741223bd73efefc9091e3ee1a6dd82338f2bcae0025a29fa183a",
+      "schema_version": 1
+    },
+    "shortlist_sha256": "a6e28f39b7024e76db12f12e158a434bc6439fda49f6cb6e795a4df9c4ee0ae8",
+    "shortlist_rows": 540,
+    "unique_objects": 475
+  },
+  "coverage_report": "/home/pepper/.rubin-AN23E11C.hMvE673x/home/rubin-euclid/reports/euclid-20261211T024420513472Z.json",
+  "inventory": {
+    "integrity": "PASS",
+    "targets": 485,
+    "queries": 289,
+    "catalog_sources": 1860,
+    "catalog_matches": 1861,
+    "image_products": 23434,
+    "coverage_maps": 7,
+    "supplementary_records": 6138,
+    "supplementary_occurrences": 6164,
+    "acquisition_attempts": 334,
+    "shortlist_registrations": 3268,
+    "base_queue": {
+      "COMPLETE": 183,
+      "READY": 225,
+      "RETRY_PENDING": 21
+    },
+    "supplementary_queue": {
+      "COMPLETE": 1484,
+      "READY": 9124,
+      "RETRY_PENDING": 50
+    }
+  },
+  "completed_utc": "2026-12-11T02:44:21.459298+00:00"
+}
