@@ -218,6 +218,7 @@ def inventory():
 def execute(report, directory, module, *arguments):
     command = [
         sys.executable,
+        "-B",
         str(MODULES / f"euclid_{module}.py"),
         *map(str, arguments)
     ]

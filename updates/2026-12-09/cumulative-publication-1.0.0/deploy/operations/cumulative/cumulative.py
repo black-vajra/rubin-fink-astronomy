@@ -588,7 +588,7 @@ def report_run(
     snapshot['distant_field_input_points'] = count
     if count:
         backend = ROOT.parents[1]/'search/rubin-distant-watch.py'
-        command = [sys.executable,str(backend),'--data-dir',str(out/'distant'),
+        command = [sys.executable,'-B',str(backend),'--data-dir',str(out/'distant'),
                    '--fields',str(fields_path),'--avro',str(out/'distant-input'),
                    '--input-kind','unspecified','--points','4000','--seeds','10000','--skybot','0']
         with (out/'distant.log').open('w') as log:
@@ -602,7 +602,7 @@ def report_run(
     else: snapshot['distant_status'] = 'No active observations in configured fields'
     snapshot['extragalactic_quality_accounting'] = build_extragalactic_index(con,lower,out/'extragalactic-input.sqlite3')
     with (out/'extragalactic.log').open('w') as log:
-        snapshot['extragalactic_returncode'] = subprocess.run([sys.executable,str(ROOT/'extragalactic_scan.py'),
+        snapshot['extragalactic_returncode'] = subprocess.run([sys.executable,'-B',str(ROOT/'extragalactic_scan.py'),
           '--database',str(out/'extragalactic-input.sqlite3'),'--output',str(out/'extragalactic')],stdout=log,stderr=subprocess.STDOUT).returncode
     if snapshot['extragalactic_returncode'] == 0:
         snapshot['extragalactic_counts'] = json.loads((out/'extragalactic/results.json').read_text())['counts']
