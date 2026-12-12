@@ -1,0 +1,15 @@
+{
+  "acquisition_attempts": 208,
+  "base_queue": 389,
+  "catalog_matches": 1148,
+  "catalog_sources": 1147,
+  "coverage_maps": 7,
+  "image_products": 15222,
+  "queries": 195,
+  "shortlist_registrations": 1846,
+  "supplementary_links": 5867,
+  "supplementary_occurrences": 3388,
+  "supplementary_queue": 5867,
+  "supplementary_records": 3362,
+  "targets": 470
+}

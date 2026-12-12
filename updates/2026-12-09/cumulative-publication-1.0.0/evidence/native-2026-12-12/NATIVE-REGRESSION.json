@@ -1,0 +1,30 @@
+{
+  "errors": 0,
+  "expected_failures": 0,
+  "failures": 0,
+  "network_isolated": true,
+  "production_activation": false,
+  "python": "3.13.7",
+  "schema_version": 1,
+  "skipped": 0,
+  "status": "PASS",
+  "test_inventory": {
+    "test-cumulative.py": 10,
+    "test_analysis_configuration.py": 15,
+    "test_analytical_workspace.py": 10,
+    "test_atomic_alert.py": 12,
+    "test_collector_integration.py": 9,
+    "test_deployment_immutability.py": 2,
+    "test_derived_database.py": 10,
+    "test_durable_fink.py": 13,
+    "test_output_policy.py": 11,
+    "test_product_relocation.py": 15,
+    "test_publication_state.py": 14,
+    "test_scientific_products.py": 9,
+    "test_watchlist_comparison.py": 11,
+    "test_watchlist_storage.py": 23
+  },
+  "tests_discovered": 164,
+  "tests_run": 164,
+  "unexpected_successes": 0
+}

@@ -1,0 +1,13 @@
+{
+  "elapsed_seconds": 0.314,
+  "max_child_rss_kib": 59076,
+  "network_isolated": true,
+  "offline": true,
+  "production_activation": false,
+  "production_bootstrap": true,
+  "returncode": 0,
+  "revision": "7611de29b81ba315993d121f4bd2ed25490d05d4",
+  "schema_version": 1,
+  "system_cpu_seconds": 0.017943999999999998,
+  "user_cpu_seconds": 1.084342
+}

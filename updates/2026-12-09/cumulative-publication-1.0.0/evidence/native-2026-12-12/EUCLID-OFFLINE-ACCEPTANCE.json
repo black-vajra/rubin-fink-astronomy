@@ -1,0 +1,107 @@
+{
+  "cycle_id": "20261211T235927559262Z",
+  "started_utc": "2026-12-11T23:59:27.559320+00:00",
+  "offline": true,
+  "status": "COMPLETE",
+  "steps": [
+    {
+      "module": "register",
+      "command": [
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-runtime.UNbpQakL/venv/bin/python",
+        "-B",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.corrected-regression.DmAwAhuo/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/euclid/euclid_register.py",
+        "--shortlist",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-live/cumulative/runs/20261211T234915982494Z/extragalactic/shortlist.csv",
+        "--apply"
+      ],
+      "started_utc": "2026-12-11T23:59:27.625901+00:00",
+      "log": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/daily/20261211T235927559262Z/register.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T23:59:28.092000+00:00"
+    },
+    {
+      "module": "acquire",
+      "command": [
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-runtime.UNbpQakL/venv/bin/python",
+        "-B",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.corrected-regression.DmAwAhuo/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/euclid/euclid_acquire.py",
+        "--coverage-only",
+        "--radius",
+        "10"
+      ],
+      "started_utc": "2026-12-11T23:59:28.094132+00:00",
+      "log": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/daily/20261211T235927559262Z/acquire.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T23:59:28.610373+00:00"
+    },
+    {
+      "module": "queue",
+      "command": [
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-runtime.UNbpQakL/venv/bin/python",
+        "-B",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.corrected-regression.DmAwAhuo/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/euclid/euclid_queue.py",
+        "--coverage-report",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/reports/euclid-20261211T235928145437Z.json",
+        "--budget",
+        "10"
+      ],
+      "started_utc": "2026-12-11T23:59:28.612019+00:00",
+      "log": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/daily/20261211T235927559262Z/queue.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T23:59:29.830895+00:00"
+    },
+    {
+      "module": "supplementary",
+      "command": [
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-runtime.UNbpQakL/venv/bin/python",
+        "-B",
+        "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.corrected-regression.DmAwAhuo/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/euclid/euclid_supplementary.py",
+        "--batch-size",
+        "25",
+        "--request-budget",
+        "30"
+      ],
+      "started_utc": "2026-12-11T23:59:29.830994+00:00",
+      "log": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/daily/20261211T235927559262Z/supplementary.log",
+      "returncode": 0,
+      "completed_utc": "2026-12-11T23:59:30.598061+00:00"
+    }
+  ],
+  "warnings": [],
+  "shortlist": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-live/cumulative/runs/20261211T234915982494Z/extragalactic/shortlist.csv",
+  "shortlist_sha256": "faa791a22a1a5ac6990b378b5335e19241ccebd4431aa0c43fcf79a67a9059d1",
+  "cumulative_input": {
+    "selected_generation": {
+      "generation": "20261211T234915982494Z",
+      "manifest_sha256": "ee66213f91fc1c84e7f13a87df2971f325844771aaf03e785ea6f6dc435fe873",
+      "schema_version": 1
+    },
+    "shortlist_sha256": "faa791a22a1a5ac6990b378b5335e19241ccebd4431aa0c43fcf79a67a9059d1",
+    "shortlist_rows": 547,
+    "unique_objects": 481
+  },
+  "coverage_report": "/home/sable/.rubin-AN23E15B.Ix4Q3O5k/.euclid-offline.rb0P7lRS/home/rubin-euclid/reports/euclid-20261211T235928145437Z.json",
+  "inventory": {
+    "integrity": "PASS",
+    "targets": 485,
+    "queries": 195,
+    "catalog_sources": 1147,
+    "catalog_matches": 1148,
+    "image_products": 15222,
+    "coverage_maps": 7,
+    "supplementary_records": 3362,
+    "supplementary_occurrences": 3388,
+    "acquisition_attempts": 208,
+    "shortlist_registrations": 2327,
+    "base_queue": {
+      "COMPLETE": 117,
+      "READY": 291,
+      "RETRY_PENDING": 21
+    },
+    "supplementary_queue": {
+      "COMPLETE": 784,
+      "READY": 5596
+    }
+  },
+  "completed_utc": "2026-12-11T23:59:30.634881+00:00"
+}

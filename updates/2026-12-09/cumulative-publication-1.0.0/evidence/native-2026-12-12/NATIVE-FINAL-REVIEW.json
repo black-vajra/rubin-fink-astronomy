@@ -1,0 +1,16 @@
+{
+  "archive_bytes": 581123,
+  "archive_sha256": "067e7659b9cd28f11ac144d3cb0b8d8c4803715a5de98db9d4acf2dc65f87d9d",
+  "complete_generation": false,
+  "declared_products": 7,
+  "directory_members": 8,
+  "schema_version": 1,
+  "selected_generation": {
+    "generation": "20261211T234915982494Z",
+    "manifest_sha256": "ee66213f91fc1c84e7f13a87df2971f325844771aaf03e785ea6f6dc435fe873",
+    "schema_version": 1
+  },
+  "source_manifest_verified": true,
+  "status": "PASS",
+  "verified_products": 35
+}

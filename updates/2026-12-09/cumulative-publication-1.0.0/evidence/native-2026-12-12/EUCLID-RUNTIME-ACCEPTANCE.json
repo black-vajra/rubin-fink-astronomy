@@ -1,0 +1,12 @@
+{
+  "astropy": "8.0.3",
+  "external_acquisition": false,
+  "moc_negative_control": true,
+  "moc_positive_control": true,
+  "mocpy": "0.21.0",
+  "numpy": "2.5.5",
+  "python": "3.13.7",
+  "separation_arcsec": 3.583438705660384,
+  "status": "PASS",
+  "uid": 1001
+}
