@@ -1,0 +1,4317 @@
+{
+  "nonexact_matches": [
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17575800477,
+      "sid": "171180792772296774",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17530176813,
+      "sid": "171180792828396346",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175373294966,
+      "sid": "171180792839929936",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175472337905,
+      "sid": "171180792796938271",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175474743344,
+      "sid": "171180792754995250",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17545739928,
+      "sid": "171180792782258365",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175466320936,
+      "sid": "171180792766005269",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175472337905,
+      "sid": "171180792796938252",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17548357965,
+      "sid": "171180792749752455",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175484386724,
+      "sid": "171180792817385552",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17549338935,
+      "sid": "171180792822628398",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17550236017,
+      "sid": "171180792821579820",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175508477434,
+      "sid": "171180792793792532",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248202",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17552311089,
+      "sid": "171180792818958398",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17552113898,
+      "sid": "171180792822104094",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17552311089,
+      "sid": "171180792818958361",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393911",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511172",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511153",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17555532204,
+      "sid": "171180792769150991",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17557133883,
+      "sid": "171180792840454207",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17557133883,
+      "sid": "171180792840454160",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006936",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006945",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006981",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17561598078,
+      "sid": "171180792816336913",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175619635615,
+      "sid": "171180792777015437",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17563964556,
+      "sid": "171180792832065615",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17564893028,
+      "sid": "171180792771772444",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17565212451,
+      "sid": "171180792825249805",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175690714095,
+      "sid": "171180792776491041",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.174957882846,
+      "sid": "171180792627068999",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420678",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420690",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17499312721,
+      "sid": "171180792628117631",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17499637487,
+      "sid": "171180792678973483",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.174999404626,
+      "sid": "171180792703614985",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17501140137,
+      "sid": "171180792658526231",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.1750293846,
+      "sid": "171180792619729540",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477636",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17505623713,
+      "sid": "171180792655904782",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175062909664,
+      "sid": "171180792620253307",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175063460985,
+      "sid": "171180792673730598",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.1750678139,
+      "sid": "171180792684216370",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17507113634,
+      "sid": "171180792634409000",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17507759257,
+      "sid": "171180792685789242",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175105181515,
+      "sid": "171180792631263264",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17510767054,
+      "sid": "171180792666390575",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17510855157,
+      "sid": "171180792681594911",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17511501747,
+      "sid": "171180792701517866",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17510767054,
+      "sid": "171180792666390530",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17510767693,
+      "sid": "171180792660623366",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17511282045,
+      "sid": "171180792643846185",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17511567251,
+      "sid": "171180792637030452",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17511567251,
+      "sid": "171180792637030461",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17511709046,
+      "sid": "171180792698896414",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17512450414,
+      "sid": "171180792702566426",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175136886144,
+      "sid": "171180792686313511",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17515123269,
+      "sid": "171180792664293380",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17515123269,
+      "sid": "171180792664293427",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17515221804,
+      "sid": "171180792650661959",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17516337945,
+      "sid": "171180792636506169",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17516337945,
+      "sid": "171180792636506149",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175187096334,
+      "sid": "171180792687362072",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17519960043,
+      "sid": "171180792651710493",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.17521241789,
+      "sid": "171180792663244863",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934977",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934982",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-209652396.avro",
+      "processed": 61352.175233567,
+      "sid": "171180792638603287",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17530176813,
+      "sid": "171180792828395746",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17539228116,
+      "sid": "171180792833638406",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17542902816,
+      "sid": "171180792835211270",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075598",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17542788584,
+      "sid": "171180792787501107",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17543234428,
+      "sid": "171180792783831104",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17543234428,
+      "sid": "171180792783831095",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17544036319,
+      "sid": "171180792841502753",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17544378275,
+      "sid": "171180792804278300",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.1754668115,
+      "sid": "171180792840978475",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17546313969,
+      "sid": "171180792805851144",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17546313969,
+      "sid": "171180792805851233",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17546313969,
+      "sid": "171180792805851205",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17546547115,
+      "sid": "171180792842551360",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17547939495,
+      "sid": "171180792817909812",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17547896737,
+      "sid": "171180792764432399",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175488471294,
+      "sid": "171180792836259859",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175488471294,
+      "sid": "171180792836259861",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480976",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480994",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248133",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248208",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175510664456,
+      "sid": "171180792823676989",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175525922474,
+      "sid": "171180792812142643",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191175",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17552042516,
+      "sid": "171180792833114126",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17554578734,
+      "sid": "171180792811094034",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511143",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175535214665,
+      "sid": "171180792799559708",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17555532204,
+      "sid": "171180792769151058",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17555834375,
+      "sid": "171180792819482636",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17557822584,
+      "sid": "171180792815288390",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17557571189,
+      "sid": "171180792813715502",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17557518618,
+      "sid": "171180792795889732",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175571095104,
+      "sid": "171180792770723901",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17557133883,
+      "sid": "171180792840454225",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.1755992574,
+      "sid": "171180792821055498",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175588030856,
+      "sid": "171180792777539631",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17560541947,
+      "sid": "171180792784879681",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.1756218401,
+      "sid": "171180792785928199",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17563964556,
+      "sid": "171180792832065585",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17562862214,
+      "sid": "171180792820531228",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17566041631,
+      "sid": "171180792773345340",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17568484999,
+      "sid": "171180792824725572",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175690714095,
+      "sid": "171180792776491066",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17490568812,
+      "sid": "171180792615010978",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17496715333,
+      "sid": "171180792670585697",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17498934554,
+      "sid": "171180792624448001",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17501022837,
+      "sid": "171180792707284997",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17501140137,
+      "sid": "171180792658526280",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175047548495,
+      "sid": "171180792658001979",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477676",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175051665676,
+      "sid": "171180792676876340",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17506008419,
+      "sid": "171180792656429106",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17506218233,
+      "sid": "171180792632836097",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175050474776,
+      "sid": "171180792683167772",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17505475716,
+      "sid": "171180792667439111",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175063460985,
+      "sid": "171180792673730579",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17507339918,
+      "sid": "171180792630739003",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175079076296,
+      "sid": "171180792665866277",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17508636297,
+      "sid": "171180792682643508",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17508519376,
+      "sid": "171180792707809299",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17508519376,
+      "sid": "171180792707809342",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17511111044,
+      "sid": "171180792681070656",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17510457558,
+      "sid": "171180792702042186",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175114081794,
+      "sid": "171180792633360396",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17511501747,
+      "sid": "171180792701517887",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175136886144,
+      "sid": "171180792686313510",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175139142375,
+      "sid": "171180792687886364",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175139142375,
+      "sid": "171180792687886362",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17513721074,
+      "sid": "171180792706760773",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17513721074,
+      "sid": "171180792706760741",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17515474885,
+      "sid": "171180792635981858",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17514716498,
+      "sid": "171180792660099112",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17516172129,
+      "sid": "171180792659050507",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175161655876,
+      "sid": "171180792643321888",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17520196653,
+      "sid": "171180792661671963",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17521085622,
+      "sid": "171180792665341958",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17521241789,
+      "sid": "171180792663244818",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17521556265,
+      "sid": "171180792696799261",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17522362467,
+      "sid": "171180792641749037",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17522098559,
+      "sid": "171180792691032084",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934970",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-398764591.avro",
+      "processed": 61352.17523936801,
+      "sid": "171180792652234782",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17529870288,
+      "sid": "171180792759190639",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175392010366,
+      "sid": "171180792838357039",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17541120233,
+      "sid": "171180792749228412",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17541120233,
+      "sid": "171180792749228394",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17542902816,
+      "sid": "171180792835211309",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17543234428,
+      "sid": "171180792783831131",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17544036319,
+      "sid": "171180792841502748",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17545623715,
+      "sid": "171180792790122533",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17545623715,
+      "sid": "171180792790122498",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17545739928,
+      "sid": "171180792782258414",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175474743344,
+      "sid": "171180792754995203",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175466320936,
+      "sid": "171180792766005292",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175466320936,
+      "sid": "171180792766005312",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17547896737,
+      "sid": "171180792764432461",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17547896737,
+      "sid": "171180792764432412",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17547609619,
+      "sid": "171180792799035426",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17547968174,
+      "sid": "171180792811618312",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17547609619,
+      "sid": "171180792799035401",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175488471294,
+      "sid": "171180792836259905",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17548673686,
+      "sid": "171180792801656872",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175484386724,
+      "sid": "171180792817385524",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480974",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248160",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248136",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175517800766,
+      "sid": "171180792793268241",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17552057437,
+      "sid": "171180792814239753",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17552057437,
+      "sid": "171180792814239819",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175542991594,
+      "sid": "171180792768626757",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17553970766,
+      "sid": "171180792816861232",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17553509646,
+      "sid": "171180792792219685",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175530647146,
+      "sid": "171180792818434056",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17552522317,
+      "sid": "171180792809521235",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17554720541,
+      "sid": "171180792836784138",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175548882704,
+      "sid": "171180792794841150",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175535214665,
+      "sid": "171180792799559682",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175559224095,
+      "sid": "171180792791171078",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17556423246,
+      "sid": "171180792772821006",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17556423246,
+      "sid": "171180792772821067",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17557356134,
+      "sid": "171180792794316871",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17557133883,
+      "sid": "171180792840454234",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17557571189,
+      "sid": "171180792813715466",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17557877741,
+      "sid": "171180792831017014",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175588030856,
+      "sid": "171180792777539627",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.1755992574,
+      "sid": "171180792821055497",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17559408926,
+      "sid": "171180792773869588",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17560139306,
+      "sid": "171180792788025385",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006928",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006954",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17561598078,
+      "sid": "171180792816336942",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17562862214,
+      "sid": "171180792820531276",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17564547481,
+      "sid": "171180792770199555",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17564893028,
+      "sid": "171180792771772483",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17566041631,
+      "sid": "171180792773345339",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17565212451,
+      "sid": "171180792825249827",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17568484999,
+      "sid": "171180792824725523",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175690714095,
+      "sid": "171180792776491025",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17492776895,
+      "sid": "171180792649614009",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17498649194,
+      "sid": "171180792700993566",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175001962736,
+      "sid": "171180792704663591",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175012644584,
+      "sid": "171180792680022044",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17502322015,
+      "sid": "171180792678449208",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17501825535,
+      "sid": "171180792651186199",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175032495375,
+      "sid": "171180792682119234",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175050474776,
+      "sid": "171180792683167785",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857927",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.1750678139,
+      "sid": "171180792684216341",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.1750678139,
+      "sid": "171180792684216375",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17507759257,
+      "sid": "171180792685789208",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175072610844,
+      "sid": "171180792656953356",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17509144748,
+      "sid": "171180792632311838",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17509076247,
+      "sid": "171180792671633446",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17509144748,
+      "sid": "171180792632311844",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17509920166,
+      "sid": "171180792684740638",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17509197186,
+      "sid": "171180792664817726",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17511501747,
+      "sid": "171180792701517842",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847819",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17511567251,
+      "sid": "171180792637030430",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175120335756,
+      "sid": "171180792706236434",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175120335756,
+      "sid": "171180792706236497",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17512450414,
+      "sid": "171180792702566432",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17515474885,
+      "sid": "171180792635981855",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17515474885,
+      "sid": "171180792635981832",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17521768593,
+      "sid": "171180792640176143",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17522098559,
+      "sid": "171180792691032117",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.17521204471,
+      "sid": "171180792634933271",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-404868288.avro",
+      "processed": 61352.175233567,
+      "sid": "171180792638603273",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17529196861,
+      "sid": "171180792639651849",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17531118414,
+      "sid": "171180792638078992",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1753345793,
+      "sid": "171180792826823703",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17539228116,
+      "sid": "171180792833638449",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17541120233,
+      "sid": "171180792749228423",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1754058973,
+      "sid": "171180792807424624",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1754058973,
+      "sid": "171180792807424629",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075618",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17543234375,
+      "sid": "171180792775443001",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17545473228,
+      "sid": "171180792797986880",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17545806723,
+      "sid": "171180792769675282",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17545739928,
+      "sid": "171180792782258335",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175466320936,
+      "sid": "171180792766005302",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17547471993,
+      "sid": "171180792753946953",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17547471993,
+      "sid": "171180792753946929",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17547609619,
+      "sid": "171180792799035445",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17548930443,
+      "sid": "171180792802705451",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17549338935,
+      "sid": "171180792822628452",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175499334524,
+      "sid": "171180792814764054",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175510664456,
+      "sid": "171180792823676999",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175513817456,
+      "sid": "171180792831541272",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175517800766,
+      "sid": "171180792793268280",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17552756131,
+      "sid": "171180792812666963",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191187",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17552042516,
+      "sid": "171180792833114181",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17552042516,
+      "sid": "171180792833114196",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175530647146,
+      "sid": "171180792818434088",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393904",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393950",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175547828374,
+      "sid": "171180792791695381",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175548882704,
+      "sid": "171180792794841144",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175535214665,
+      "sid": "171180792799559689",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175547828374,
+      "sid": "171180792791695409",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17557356134,
+      "sid": "171180792794316835",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175571095104,
+      "sid": "171180792770723885",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17560139306,
+      "sid": "171180792788025379",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17559408926,
+      "sid": "171180792773869640",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17561740632,
+      "sid": "171180792786452514",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175619635615,
+      "sid": "171180792777015459",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1756218401,
+      "sid": "171180792785928206",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175628985395,
+      "sid": "171180792797462538",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175628985395,
+      "sid": "171180792797462535",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17563964556,
+      "sid": "171180792832065538",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1756443183,
+      "sid": "171180792775966828",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17564547481,
+      "sid": "171180792770199574",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1756443183,
+      "sid": "171180792775966782",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17564893028,
+      "sid": "171180792771772451",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152703",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17565212451,
+      "sid": "171180792825249832",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17499637487,
+      "sid": "171180792678973473",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175047548495,
+      "sid": "171180792658001997",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17505132265,
+      "sid": "171180792616059044",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175047548495,
+      "sid": "171180792658001989",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477642",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477649",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17505757282,
+      "sid": "171180792704139325",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857884",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175064782496,
+      "sid": "171180792680546358",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175077712556,
+      "sid": "171180792675303474",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17509506044,
+      "sid": "171180792663769109",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175105181515,
+      "sid": "171180792631263263",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17511709046,
+      "sid": "171180792698896405",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17511821016,
+      "sid": "171180792708333578",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175120806205,
+      "sid": "171180792692080675",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175120335756,
+      "sid": "171180792706236467",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17513343257,
+      "sid": "171180792688410711",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175136886144,
+      "sid": "171180792686313536",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17513721074,
+      "sid": "171180792706760744",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175136886144,
+      "sid": "171180792686313555",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175139142375,
+      "sid": "171180792687886350",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17515553037,
+      "sid": "171180792693653517",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17515123269,
+      "sid": "171180792664293398",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17515123269,
+      "sid": "171180792664293447",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175164983266,
+      "sid": "171180792683692090",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17516994244,
+      "sid": "171180792648040790",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175187325236,
+      "sid": "171180792674254867",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17518714513,
+      "sid": "171180792644370467",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17519960043,
+      "sid": "171180792651710486",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17519960043,
+      "sid": "171180792651710504",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17521085622,
+      "sid": "171180792665341961",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17521241789,
+      "sid": "171180792663244817",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17520300654,
+      "sid": "171180792642797899",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17521241789,
+      "sid": "171180792663244819",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.17521768593,
+      "sid": "171180792640176182",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-441365315.avro",
+      "processed": 61352.175220799756,
+      "sid": "171180792642273387",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17575800477,
+      "sid": "171180792772296720",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17529196861,
+      "sid": "171180792639651869",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17529870288,
+      "sid": "171180792759190445",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17530176813,
+      "sid": "171180792828396341",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17539228116,
+      "sid": "171180792833638434",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17540049707,
+      "sid": "171180792758665532",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17541120233,
+      "sid": "171180792749228415",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.1754058973,
+      "sid": "171180792807424627",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075625",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17542041575,
+      "sid": "171180792838881318",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17542041575,
+      "sid": "171180792838881319",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17545623715,
+      "sid": "171180792790122507",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175474743344,
+      "sid": "171180792754995251",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175484386724,
+      "sid": "171180792817385567",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17549423118,
+      "sid": "171180792778588235",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480995",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480969",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175509192864,
+      "sid": "171180792792743997",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175506647516,
+      "sid": "171180792795365452",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17550786967,
+      "sid": "171180792790646807",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175511124144,
+      "sid": "171180792815812626",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17552113898,
+      "sid": "171180792822104129",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191207",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191191",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175530647146,
+      "sid": "171180792818434052",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17553970766,
+      "sid": "171180792816861249",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393923",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175548882704,
+      "sid": "171180792794841111",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175547828374,
+      "sid": "171180792791695403",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.1755992574,
+      "sid": "171180792821055490",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17560139306,
+      "sid": "171180792788025371",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006956",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17562756823,
+      "sid": "171180792832589871",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17562756823,
+      "sid": "171180792832589881",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175628985395,
+      "sid": "171180792797462540",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152656",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17566041631,
+      "sid": "171180792773345347",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17568484999,
+      "sid": "171180792824725536",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.174957882846,
+      "sid": "171180792627068957",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17498649194,
+      "sid": "171180792700993585",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17499637487,
+      "sid": "171180792678973489",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175012644584,
+      "sid": "171180792680022067",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175012644584,
+      "sid": "171180792680022078",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17502322015,
+      "sid": "171180792678449167",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175032495375,
+      "sid": "171180792682119169",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17505623713,
+      "sid": "171180792655904818",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857909",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175076268744,
+      "sid": "171180792667963428",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175072610844,
+      "sid": "171180792656953407",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17508410169,
+      "sid": "171180792685264917",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17508519376,
+      "sid": "171180792707809332",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17511111044,
+      "sid": "171180792681070602",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17510767693,
+      "sid": "171180792660623430",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17510767054,
+      "sid": "171180792666390574",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17511244649,
+      "sid": "171180792697323542",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175120335756,
+      "sid": "171180792706236419",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17511821016,
+      "sid": "171180792708333621",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175128526156,
+      "sid": "171180792659574809",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17512450414,
+      "sid": "171180792702566422",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17513964253,
+      "sid": "171180792670060580",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17516337945,
+      "sid": "171180792636506155",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175187096334,
+      "sid": "171180792687362051",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175187096334,
+      "sid": "171180792687362065",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17518552164,
+      "sid": "171180792698372102",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17518714513,
+      "sid": "171180792644370581",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17520196653,
+      "sid": "171180792661671995",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17519962618,
+      "sid": "171180792686837782",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.17522362467,
+      "sid": "171180792641749071",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-1-924231285.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934929",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175277494396,
+      "sid": "171180792639127607",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175277494396,
+      "sid": "171180792639127614",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175277494396,
+      "sid": "171180792639127615",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17531763823,
+      "sid": "171180792690507798",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175392010366,
+      "sid": "171180792838357059",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17540049707,
+      "sid": "171180792758665642",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075653",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17542788584,
+      "sid": "171180792787501102",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075674",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17575800477,
+      "sid": "171180792772296750",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17544568344,
+      "sid": "171180792826298424",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17544036319,
+      "sid": "171180792841502727",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17545806723,
+      "sid": "171180792769675315",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17544378275,
+      "sid": "171180792804278368",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17545739928,
+      "sid": "171180792782258410",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175472337905,
+      "sid": "171180792796938296",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17547939495,
+      "sid": "171180792817909794",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17547471993,
+      "sid": "171180792753946936",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17548673686,
+      "sid": "171180792801656839",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17550236017,
+      "sid": "171180792821579786",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17550236017,
+      "sid": "171180792821579791",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175511124144,
+      "sid": "171180792815812668",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175513817456,
+      "sid": "171180792831541312",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17552522317,
+      "sid": "171180792809521168",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175547828374,
+      "sid": "171180792791695366",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17554578734,
+      "sid": "171180792811094045",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17556423246,
+      "sid": "171180792772821047",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175571095104,
+      "sid": "171180792770723874",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17557877741,
+      "sid": "171180792831016999",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17560139306,
+      "sid": "171180792788025401",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.1756218401,
+      "sid": "171180792785928194",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17563352063,
+      "sid": "171180792808472647",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17562756823,
+      "sid": "171180792832589883",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152654",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17496482025,
+      "sid": "171180792694177888",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.1749934587,
+      "sid": "171180792705187881",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175029276885,
+      "sid": "171180792653283705",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17504937884,
+      "sid": "171180792633884674",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175051665676,
+      "sid": "171180792676876343",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17505623713,
+      "sid": "171180792655904798",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17505475716,
+      "sid": "171180792667439136",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175064782496,
+      "sid": "171180792680546390",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17507502783,
+      "sid": "171180792631787588",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17507759257,
+      "sid": "171180792685789220",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17508800853,
+      "sid": "171180792695226392",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17509391602,
+      "sid": "171180792630214721",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17510767054,
+      "sid": "171180792666390562",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17510855157,
+      "sid": "171180792681594942",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.1751162041,
+      "sid": "171180792679497786",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175114081794,
+      "sid": "171180792633360454",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17511567251,
+      "sid": "171180792637030426",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175114081794,
+      "sid": "171180792633360463",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17513964253,
+      "sid": "171180792670060572",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17515474885,
+      "sid": "171180792635981884",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17515221804,
+      "sid": "171180792650661925",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17515553037,
+      "sid": "171180792693653540",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17514716498,
+      "sid": "171180792660099092",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175164983266,
+      "sid": "171180792683692071",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175194367395,
+      "sid": "171180792650137693",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.17520300654,
+      "sid": "171180792642797795",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-209652396.avro",
+      "processed": 61352.175220799756,
+      "sid": "171180792642273333",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175277494396,
+      "sid": "171180792639127622",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17531763823,
+      "sid": "171180792690507791",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17531763823,
+      "sid": "171180792690507836",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175392010366,
+      "sid": "171180792838357007",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17540049707,
+      "sid": "171180792758665592",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175415338854,
+      "sid": "171180792761286990",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075668",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17544036319,
+      "sid": "171180792841502729",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175478063415,
+      "sid": "171180792839405594",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175487830085,
+      "sid": "171180792766529538",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17548673686,
+      "sid": "171180792801656869",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17550236017,
+      "sid": "171180792821579808",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175513817456,
+      "sid": "171180792831541254",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175517800766,
+      "sid": "171180792793268257",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17552311089,
+      "sid": "171180792818958415",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17552113898,
+      "sid": "171180792822104084",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175527634274,
+      "sid": "171180792768102457",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17552042516,
+      "sid": "171180792833114115",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17553509646,
+      "sid": "171180792792219716",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511107",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393948",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17555834375,
+      "sid": "171180792819482681",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17557356134,
+      "sid": "171180792794316812",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175615962566,
+      "sid": "171180792827871313",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175615962566,
+      "sid": "171180792827871251",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17561598078,
+      "sid": "171180792816336944",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17490568812,
+      "sid": "171180792615010976",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.174957029565,
+      "sid": "171180792692605709",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.174957882846,
+      "sid": "171180792627069023",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420675",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17498649194,
+      "sid": "171180792700993540",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175062909664,
+      "sid": "171180792620253317",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175063460985,
+      "sid": "171180792673730575",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857868",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175076268744,
+      "sid": "171180792667963413",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175077712556,
+      "sid": "171180792675303489",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17507502783,
+      "sid": "171180792631787572",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17509391602,
+      "sid": "171180792630214691",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175105181515,
+      "sid": "171180792631263272",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17511282045,
+      "sid": "171180792643846177",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1751162041,
+      "sid": "171180792679497744",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1751162041,
+      "sid": "171180792679497788",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847814",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847839",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175114081794,
+      "sid": "171180792633360440",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17511567251,
+      "sid": "171180792637030416",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175120806205,
+      "sid": "171180792692080672",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17515722774,
+      "sid": "171180792689459262",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17515553037,
+      "sid": "171180792693653558",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17515474885,
+      "sid": "171180792635981854",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175164983266,
+      "sid": "171180792683692083",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175161655876,
+      "sid": "171180792643321910",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175187325236,
+      "sid": "171180792674254855",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.1751941876,
+      "sid": "171180792668487784",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17518714513,
+      "sid": "171180792644370563",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17518714513,
+      "sid": "171180792644370567",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17521556265,
+      "sid": "171180792696799249",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17521085622,
+      "sid": "171180792665342021",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17521241789,
+      "sid": "171180792663244833",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.17522098559,
+      "sid": "171180792691032098",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-398764591.avro",
+      "processed": 61352.175220799756,
+      "sid": "171180792642273357",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17542902816,
+      "sid": "171180792835211282",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17543234428,
+      "sid": "171180792783831140",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1754774101,
+      "sid": "171180792796414008",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17546547115,
+      "sid": "171180792842551305",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175466320936,
+      "sid": "171180792766005263",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17547471993,
+      "sid": "171180792753946984",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17547609619,
+      "sid": "171180792799035410",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175481608254,
+      "sid": "171180792764956708",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1754799162,
+      "sid": "171180792829444141",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175487830085,
+      "sid": "171180792766529567",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17549423118,
+      "sid": "171180792778588229",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175509192864,
+      "sid": "171180792792743947",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248147",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17551997882,
+      "sid": "171180792778063904",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175517800766,
+      "sid": "171180792793268249",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17551385124,
+      "sid": "171180792825774087",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17552057437,
+      "sid": "171180792814239791",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17552522317,
+      "sid": "171180792809521230",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17552113898,
+      "sid": "171180792822104078",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191183",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175520921286,
+      "sid": "171180792813191236",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17553313619,
+      "sid": "171180792842027045",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17552042516,
+      "sid": "171180792833114152",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175542991594,
+      "sid": "171180792768626703",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511149",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175542991594,
+      "sid": "171180792768626762",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17555834375,
+      "sid": "171180792819482632",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1755552026,
+      "sid": "171180792784355358",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17557518618,
+      "sid": "171180792795889712",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17557133883,
+      "sid": "171180792840454224",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1755992574,
+      "sid": "171180792821055546",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17560541947,
+      "sid": "171180792784879632",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175628985395,
+      "sid": "171180792797462550",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17562862214,
+      "sid": "171180792820531233",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17564893028,
+      "sid": "171180792771772495",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152693",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152708",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175652233724,
+      "sid": "171180792823152709",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420703",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420739",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1749934587,
+      "sid": "171180792705187884",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17498649194,
+      "sid": "171180792700993558",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17499637487,
+      "sid": "171180792678973500",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1750085714,
+      "sid": "171180792641225290",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175012644584,
+      "sid": "171180792680022037",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17501825535,
+      "sid": "171180792651186189",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1750293846,
+      "sid": "171180792619729530",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17504653241,
+      "sid": "171180792705712193",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477678",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175051665676,
+      "sid": "171180792676876320",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17505757282,
+      "sid": "171180792704139287",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17506218233,
+      "sid": "171180792632836149",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17506008419,
+      "sid": "171180792656429071",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857891",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175050474776,
+      "sid": "171180792683167759",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17509076247,
+      "sid": "171180792671633477",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17510281927,
+      "sid": "171180792662196241",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847885",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847874",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17511709046,
+      "sid": "171180792698896440",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17511821016,
+      "sid": "171180792708333622",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175120806205,
+      "sid": "171180792692080687",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17513343257,
+      "sid": "171180792688410690",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175136886144,
+      "sid": "171180792686313540",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175139142375,
+      "sid": "171180792687886389",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175139142375,
+      "sid": "171180792687886353",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17513721074,
+      "sid": "171180792706760733",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17515123269,
+      "sid": "171180792664293422",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175164983266,
+      "sid": "171180792683692091",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17516172129,
+      "sid": "171180792659050529",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17520196653,
+      "sid": "171180792661671982",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.17522098559,
+      "sid": "171180792691032091",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934934",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-404868288.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934968",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175444603796,
+      "sid": "171180792800608259",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17544568344,
+      "sid": "171180792826298436",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17545623715,
+      "sid": "171180792790122535",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17545806723,
+      "sid": "171180792769675297",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17545623715,
+      "sid": "171180792790122518",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17544378275,
+      "sid": "171180792804278312",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1754668115,
+      "sid": "171180792840978467",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1754668115,
+      "sid": "171180792840978483",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17546313969,
+      "sid": "171180792805851209",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17547219068,
+      "sid": "171180792837832727",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17547939495,
+      "sid": "171180792817909807",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17549423118,
+      "sid": "171180792778588223",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17549423118,
+      "sid": "171180792778588215",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175498583056,
+      "sid": "171180792767578159",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175509192864,
+      "sid": "171180792792743998",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175508477434,
+      "sid": "171180792793792521",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175520644145,
+      "sid": "171180792835735615",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17552756131,
+      "sid": "171180792812666892",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175525922474,
+      "sid": "171180792812142660",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17552522317,
+      "sid": "171180792809521232",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511151",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17555834375,
+      "sid": "171180792819482662",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175571095104,
+      "sid": "171180792770723908",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17557571189,
+      "sid": "171180792813715483",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17557877741,
+      "sid": "171180792831017024",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17557877741,
+      "sid": "171180792831016998",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17558978267,
+      "sid": "171180792774918211",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17560303861,
+      "sid": "171180792820006960",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17561740632,
+      "sid": "171180792786452486",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175628985395,
+      "sid": "171180792797462559",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17562862214,
+      "sid": "171180792820531287",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17563964556,
+      "sid": "171180792832065546",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17490929572,
+      "sid": "171180792624972858",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17498528394,
+      "sid": "171180792699420685",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17498649194,
+      "sid": "171180792700993596",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175032495375,
+      "sid": "171180792682119210",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1750293846,
+      "sid": "171180792619729568",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17505623713,
+      "sid": "171180792655904806",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175062909664,
+      "sid": "171180792620253310",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1750561448,
+      "sid": "171180792708857920",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1750678139,
+      "sid": "171180792684216333",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17509197186,
+      "sid": "171180792664817672",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17510457558,
+      "sid": "171180792702042158",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17510457558,
+      "sid": "171180792702042146",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17510457558,
+      "sid": "171180792702042113",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17510281927,
+      "sid": "171180792662196231",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17510855157,
+      "sid": "171180792681594929",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175114081794,
+      "sid": "171180792633360464",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17506791617,
+      "sid": "171180792697847828",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.1751247059,
+      "sid": "171180792677924912",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17513721074,
+      "sid": "171180792706760752",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17513964253,
+      "sid": "171180792670060646",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17516172129,
+      "sid": "171180792659050536",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17516994244,
+      "sid": "171180792648040600",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17518552164,
+      "sid": "171180792698372148",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.17519962618,
+      "sid": "171180792686837829",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934980",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934969",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175233567,
+      "sid": "171180792638603317",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-441365315.avro",
+      "processed": 61352.175233567,
+      "sid": "171180792638603318",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17527297289,
+      "sid": "171180792760763187",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17531118414,
+      "sid": "171180792638079034",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17531735442,
+      "sid": "171180792753423392",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17531763823,
+      "sid": "171180792690507806",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17532927326,
+      "sid": "171180792804803461",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075595",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1754212953,
+      "sid": "171180792843075657",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175444603796,
+      "sid": "171180792800608306",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17544568344,
+      "sid": "171180792826298427",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17545473228,
+      "sid": "171180792797986839",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17545987599,
+      "sid": "171180792802181143",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17546313969,
+      "sid": "171180792805851228",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17547471993,
+      "sid": "171180792753946935",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175488471294,
+      "sid": "171180792836259880",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175484386724,
+      "sid": "171180792817385509",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175484386724,
+      "sid": "171180792817385481",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175500493126,
+      "sid": "171180792765480992",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17550900068,
+      "sid": "171180792771248181",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17551174443,
+      "sid": "171180792807948335",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175517800766,
+      "sid": "171180792793268297",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175520644145,
+      "sid": "171180792835735588",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175510664456,
+      "sid": "171180792823676988",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17552113898,
+      "sid": "171180792822104097",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175527634274,
+      "sid": "171180792768102424",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17553313619,
+      "sid": "171180792842027082",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17553509646,
+      "sid": "171180792792219699",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393943",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17553923622,
+      "sid": "171180792798511125",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175535214665,
+      "sid": "171180792799559731",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175535214665,
+      "sid": "171180792799559765",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1755427452,
+      "sid": "171180792774393875",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17557518618,
+      "sid": "171180792795889686",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17557571189,
+      "sid": "171180792813715515",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17558978267,
+      "sid": "171180792774918396",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17560541947,
+      "sid": "171180792784879668",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17561598078,
+      "sid": "171180792816336948",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1756218401,
+      "sid": "171180792785928758",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17564547481,
+      "sid": "171180792770199575",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17565212451,
+      "sid": "171180792825249816",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17566041631,
+      "sid": "171180792773345344",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17568484999,
+      "sid": "171180792824725575",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175690714095,
+      "sid": "171180792776491043",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175690714095,
+      "sid": "171180792776491059",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17492776895,
+      "sid": "171180792649613999",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17496482025,
+      "sid": "171180792694177882",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175032495375,
+      "sid": "171180792682119237",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175043977244,
+      "sid": "171180792657477685",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175051665676,
+      "sid": "171180792676876352",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175051665676,
+      "sid": "171180792676876313",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175050474776,
+      "sid": "171180792683167792",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17507502783,
+      "sid": "171180792631787555",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175077712556,
+      "sid": "171180792675303458",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17510139465,
+      "sid": "171180792620777628",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1751162041,
+      "sid": "171180792679497763",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17511649471,
+      "sid": "171180792677400602",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175120335756,
+      "sid": "171180792706236436",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.1751247059,
+      "sid": "171180792677924904",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175128526156,
+      "sid": "171180792659574798",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17514716498,
+      "sid": "171180792660099080",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17516994244,
+      "sid": "171180792648040595",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175187096334,
+      "sid": "171180792687362059",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175187096334,
+      "sid": "171180792687362087",
+      "status": "unknown-identity"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17521085622,
+      "sid": "171180792665341960",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17521768593,
+      "sid": "171180792640176165",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.17521768593,
+      "sid": "171180792640176172",
+      "status": "same-epoch-different-detection"
+    },
+    {
+      "path": "/srv/research/data/rubin/live/research-output/psa001/pilot/raw/part-2-924231285.avro",
+      "processed": 61352.175220391015,
+      "sid": "171180792688934924",
+      "status": "unknown-identity"
+    }
+  ],
+  "production_activation": false,
+  "schema_version": 1,
+  "status": "comparison_complete",
+  "summary": {
+    "catchup-selected": {
+      "exact-version-match": 17230,
+      "files": 181,
+      "packets": 17230
+    },
+    "research-copy": {
+      "exact-version-match": 5,
+      "files": 10,
+      "packets": 721,
+      "same-epoch-different-detection": 248,
+      "unknown-identity": 468
+    }
+  }
+}

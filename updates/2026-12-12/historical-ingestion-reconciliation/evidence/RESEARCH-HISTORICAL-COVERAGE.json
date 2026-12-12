@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "historical_coverage": [
+    {
+      "classification": "same-epoch-different-detection",
+      "historical": "historical-present",
+      "count": 248
+    },
+    {
+      "classification": "unknown-identity",
+      "historical": "historical-present",
+      "count": 468
+    }
+  ],
+  "unresolved": []
+}

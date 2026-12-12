@@ -1,0 +1,27 @@
+=== AN.23-E.17E ===
+Sat Dec 12 01:10:39 AM UTC 2026
+=== VERIFY ALL HISTORICAL PACKETS ===
+Files verified: 2000/10439
+Files verified: 4000/10439
+Files verified: 6000/10439
+Files verified: 8000/10439
+Files verified: 10000/10439
+Decoded files: 10439
+Decoded packets: 1043458
+Unique packet identities: 1043458
+Duplicate packet identities: 0
+Missing historical index identities: 0
+Index identities absent from archive: 0
+PASS: Exact historical packet identity coverage
+
+=== HISTORICAL AND LIVE DATABASE OVERLAP ===
+Historical identities: 1043458
+Live identities: 317414
+Shared identities: 296236
+Historical-only identities: 747222
+Live-only identities: 21178
+Combined unique identities: 1064636
+
+PASS: Historical coverage verification
+
+=== AN.23-E.17E PASS ===

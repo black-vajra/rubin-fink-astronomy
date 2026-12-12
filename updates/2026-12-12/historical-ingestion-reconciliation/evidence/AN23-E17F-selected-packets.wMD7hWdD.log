@@ -1,0 +1,19 @@
+=== AN.23-E.17F ===
+Sat Dec 12 01:13:29 AM UTC 2026
+
+ catchup-selected
+  exact-version-match: 17230
+  files: 181
+  packets: 17230
+
+ research-copy
+  exact-version-match: 5
+  files: 10
+  packets: 721
+  same-epoch-different-detection: 248
+  unknown-identity: 468
+
+PASS: Selected packet comparison completed
+e1ae11818aa4b389f3262261aecfca2cfc43977ca68aea24335a94bac8650ed9  /home/sable/.rubin-AN23E15B.Ix4Q3O5k/.ingestion-reconciliation.jseQzdLF/SELECTED-PACKET-RECONCILIATION.json
+
+=== AN.23-E.17F COMPLETE ===

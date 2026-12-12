@@ -1,0 +1,54 @@
+=== AN.23-E.17G ===
+Sat Dec 12 01:14:36 AM UTC 2026
+=== RESEARCH DOCUMENTATION ===
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:120:| ssObjectId 21163607214667080 | 4 | 1 | 0.03533 | 2026-11-12 | 0.011 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:136:| ssObjectId 21163637212393802 | 4 | 2 | 0.03897 | 2026-10-30 | 0.034 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:350:| ssObjectId 21163637212329049 | 6 | 3 | 0.06532 | 2026-11-11 | 0.033 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:370:| ssObjectId 21164728372113753 | 40 | 4 | 0.06763 | 2026-11-12 | 0.148 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:401:| ssObjectId 21163637212590151 | 16 | 4 | 0.06945 | 2026-11-12 | 0.179 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:431:| ssObjectId 21164715198722888 | 14 | 5 | 0.07219 | 2026-11-12 | 0.220 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:530:| ssObjectId 21163628572195152 | 12 | 3 | 0.07993 | 2026-11-12 | 0.058 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:533:| ssObjectId 21163641574470721 | 7 | 4 | 0.08039 | 2026-11-12 | 0.015 |
+archive/hosts/pots/2026-11-20-125031/rubin-historical-2026/moving-object-report.md:768:| ssObjectId 21163607214600536 | 7 | 3 | 0.09917 | 2026-10-30 | 0.029 |
+docs/research/psa001/PILOT_RESULTS.md:10:- Downloaded unique detections: 721
+evaluations/2026-11-20/full-archive-report-upload.md:31:| 313972150610952230 | z | 3 | 5 | 2325.8 | 35.996 | False |
+evaluations/2026-11-20/full-archive-report-upload.md:83:| 313721465870483560 | z | 3 | 4 | 1451.8 | 5.702 | False |
+journal/2026/12/2026-12-05-rubin-journal.md:11:successfully retrieved 721 unique detections,
+reports/2026/11/14/bright-extragalactic-pavilion.md:31:| [313945770552721409](https://lsst.fink-portal.org/313945770552721409) | 171202807436148764 | 2026-11-13T05:26:59.208Z | g    | 19.80          | 17.29       | —              | —                   | —           | 124                        |
+reports/2026/11/14/bright-extragalactic-pavilion.md:39:| [171141199238266898](https://lsst.fink-portal.org/171141199238266898) | 171202760323104778 | 2026-11-13T00:25:25.753Z | i    | 19.44          | 17.20       | AX             | 0.06599999964237213 | —           | 22                         |
+reports/2026/11/18/bright-extragalactic-pots-original-heading.md:30:| [170666303906381884](https://lsst.fink-portal.org/170666303906381884) | 171207210825678903 | 2026-11-14T05:32:56.888Z | z    | 19.46          | 17.09       | —              | —                   | —           | 9                          |
+reports/2026/11/18/bright-extragalactic-pots-original-heading.md:40:| [170587116103794789](https://lsst.fink-portal.org/170587116103794789) | 171207157214609450 | 2026-11-14T00:14:57.895Z | i    | 19.43          | 18.03       | —              | —                   | —           | 5                          |
+reports/2026/11/18/bright-extragalactic-pots-original-heading.md:50:| [171141199238266898](https://lsst.fink-portal.org/171141199238266898) | 171202760209334386 | 2026-11-13T00:24:46.728Z | i    | 19.44          | 17.27       | AX             | 0.06599999964237213 | —           | 22                         |
+reports/2026/11/19/bright-extragalactic-pots.md:32:| [170666303906381884](https://lsst.fink-portal.org/170666303906381884) | 171207210825678903 | 2026-11-14T05:32:56.888Z | z    | 19.46          | 17.09       | —              | —                   | —           | 9                          |
+reports/2026/11/19/bright-extragalactic-pots.md:42:| [170587116103794789](https://lsst.fink-portal.org/170587116103794789) | 171207157214609450 | 2026-11-14T00:14:57.895Z | i    | 19.43          | 18.03       | —              | —                   | —           | 5                          |
+reports/2026/11/19/bright-extragalactic-pots.md:52:| [171141199238266898](https://lsst.fink-portal.org/171141199238266898) | 171202760209334386 | 2026-11-13T00:24:46.728Z | i    | 19.44          | 17.27       | AX             | 0.06599999964237213 | —           | 22                         |
+reports/2026/11/19/historical-expanded-pots.md:121:| ssObjectId 21163607214667080 | 4 | 1 | 0.03533 | 2026-11-12 | 0.011 |
+reports/2026/11/19/historical-expanded-pots.md:137:| ssObjectId 21163637212393802 | 4 | 2 | 0.03897 | 2026-10-30 | 0.034 |
+reports/2026/11/19/historical-expanded-pots.md:351:| ssObjectId 21163637212329049 | 6 | 3 | 0.06532 | 2026-11-11 | 0.033 |
+reports/2026/11/19/historical-expanded-pots.md:371:| ssObjectId 21164728372113753 | 40 | 4 | 0.06763 | 2026-11-12 | 0.148 |
+reports/2026/11/19/historical-expanded-pots.md:402:| ssObjectId 21163637212590151 | 16 | 4 | 0.06945 | 2026-11-12 | 0.179 |
+reports/2026/11/19/historical-expanded-pots.md:432:| ssObjectId 21164715198722888 | 14 | 5 | 0.07219 | 2026-11-12 | 0.220 |
+reports/2026/11/19/historical-expanded-pots.md:531:| ssObjectId 21163628572195152 | 12 | 3 | 0.07993 | 2026-11-12 | 0.058 |
+reports/2026/11/19/historical-expanded-pots.md:534:| ssObjectId 21163641574470721 | 7 | 4 | 0.08039 | 2026-11-12 | 0.015 |
+reports/2026/11/19/historical-expanded-pots.md:769:| ssObjectId 21163607214600536 | 7 | 3 | 0.09917 | 2026-10-30 | 0.029 |
+reports/2026/11/20/archive-scan-20261120T154225Z/report.md:31:| 313972150610952230 | z | 3 | 5 | 2325.8 | 35.996 | False |
+reports/2026/11/20/archive-scan-20261120T154225Z/report.md:83:| 313721465870483560 | z | 3 | 4 | 1451.8 | 5.702 | False |
+reports/2026/11/30/research-results.md:37:| 2026-10-30 03:13:02.645 | 34.6025099454 | -5.2409941487 | 171141216008667210 |
+src/enrichment/README.md:46:- Downloaded unique detections: 721
+updates/2026-12-09/shared-storage-1.1.0/VALIDATION.md:142:a77a4ec2198c5c3721a90ae69059cf2b27c69424d8769287b3b399e59cc022aa  D34-AN22F2-interruption-recovery.log
+
+=== RESEARCH PACKET HISTORICAL COVERAGE ===
+same-epoch-different-detection | historical-present 248
+unknown-identity | historical-present 468
+Unresolved packet occurrences: 0
+Unresolved unique identities: 0
+
+=== RESEARCH SOURCE INVENTORY ===
+12677 bytes | /srv/research/data/rubin/live/research-output/psa001/pilot/transfer.log
+214403 bytes | /srv/research/data/rubin/live/research-output/psa001/pilot/avro_schema_ftransfer_lsst_2026-12-05_385911.json
+285 bytes | /srv/research/data/rubin/live/research-output/psa001/pilot/request.yml
+29082 bytes | /srv/research/data/rubin/live/research-output/psa001/pilot/arrow_schema_ftransfer_lsst_2026-12-05_385911.metadata
+2620822 bytes | /srv/research/data/rubin/live/research-output/psa001/recovery/20261205T220333Z/recovery-manifest.csv.gz
+
+a288f6693832517f9c7b84f7345d2897ec3699d96425b2b1a0365a252545d999  /home/sable/.rubin-AN23E15B.Ix4Q3O5k/.ingestion-reconciliation.jseQzdLF/RESEARCH-HISTORICAL-COVERAGE.json
+=== AN.23-E.17G COMPLETE ===
