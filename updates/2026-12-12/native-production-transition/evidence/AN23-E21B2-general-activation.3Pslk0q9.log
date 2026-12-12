@@ -1,0 +1,31 @@
+=== AN.23-E.21B2 ===
+Sat Dec 12 02:54:43 AM UTC 2026
+=== AUTHORIZE EXACT SELECTED REVISION ===
+{
+  "authorized": true,
+  "schema_version": 1,
+  "selected": {
+    "checkpoint_sha256": "ee4d9b0e75a40f4a1d5a8fcbc8f2f977e2a3e8ce5f16554a0030e9663aeefcca",
+    "deployment_sha256": "b8a4523e6289c649df494a067f900ea4048ceeac0e0fc93d1a33458ada784700",
+    "revision": "7611de29b81ba315993d121f4bd2ed25490d05d4"
+  },
+  "selection_id": "aea2cd3d63afc70c5980d2dea6c1fbd1"
+}
+=== START GENERAL COLLECTOR ===
+● rubin-collector.service - Rubin versioned runtime - general
+     Loaded: loaded (/home/sable/.config/systemd/user/rubin-collector.service; disabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-11 21:54:43 EST; 15s ago
+ Invocation: 869fe05697864c74a5ff17ec12aa847b
+       Docs: https://github.com/black-vajra/rubin-fink-astronomy
+    Process: 779993 ExecStartPre=/home/sable/sablelinux/tools/maintenance/research-storage-guard.sh /srv/research/data (code=exited, status=0/SUCCESS)
+   Main PID: 780004 (python)
+      Tasks: 22 (limit: 37741)
+        CPU: 1.273s
+     CGroup: /user.slice/user-1001.slice/user@1001.service/app.slice/rubin-collector.service
+             ├─780004 /home/sable/rubin-live/venv/bin/python -I -B -c "\nimport runpy\nimport sys\nfrom pathlib import Path\n\nentry = Path(sys.argv[1])\nshared = Path(sys.argv[2])\narguments = sys.argv[3:]\n\nsys.path.insert(0, str(shared))\nsys.path.insert(0, str(entry.parent))\n\nsys.argv = [str(entry), *arguments]\n\nrunpy.run_path(str(entry), run_name=\"__main__\")\n" /home/sable/rubin-live/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/collectors/supervisor.py /home/sable/rubin-live/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/shared general
+             └─780040 /home/sable/rubin-live/venv/bin/python -I -B /home/sable/rubin-live/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/collectors/acquire.py /srv/research/data/rubin/live/alerts/unattended
+=== COLLECTOR JOURNAL ===
+Hint: You are currently not seeing messages from the system.
+      Users in the 'systemd-journal' group can see all messages. Pass -q to
+      turn off this notice.
+No journal files were opened due to insufficient permissions.

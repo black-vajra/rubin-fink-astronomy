@@ -1,0 +1,31 @@
+=== AN.23-E.21H ===
+Sat Dec 12 03:02:51 AM UTC 2026
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-health-check.timer' → '/home/sable/.config/systemd/user/rubin-health-check.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-report.timer' → '/home/sable/.config/systemd/user/rubin-report.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-quasar-report.timer' → '/home/sable/.config/systemd/user/rubin-quasar-report.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-morning-research.timer' → '/home/sable/.config/systemd/user/rubin-morning-research.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-science-report.timer' → '/home/sable/.config/systemd/user/rubin-science-report.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-euclid.timer' → '/home/sable/.config/systemd/user/rubin-euclid.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-euclid-report.timer' → '/home/sable/.config/systemd/user/rubin-euclid-report.timer'.
+=== ALL OPERATIONAL TIMERS ===
+NEXT                         LEFT LAST                              PASSED UNIT                               ACTIVATES
+Fri 2026-12-11 22:16:16 EST 13min Fri 2026-12-11 22:01:16 EST 1min 35s ago rubin-cumulative.timer             rubin-cumulative.service
+Sat 2026-12-12 09:00:00 EST   10h -                                      - rubin-health-check.timer           rubin-health-check.service
+Sat 2026-12-12 09:00:00 EST   10h -                                      - rubin-quasar-report.timer          rubin-quasar-report.service
+Sat 2026-12-12 09:00:00 EST   10h -                                      - rubin-report.timer                 rubin-report.service
+Sat 2026-12-12 09:10:00 EST   11h -                                      - rubin-morning-research.timer       rubin-morning-research.service
+Sat 2026-12-12 13:00:00 EST   14h -                                      - rubin-quasar-collector-stop.timer  rubin-quasar-collector-window.service
+Sat 2026-12-12 13:00:00 EST   14h -                                      - rubin-science-report.timer         rubin-science-report.service
+Sat 2026-12-12 14:00:00 EST   15h -                                      - rubin-euclid.timer                 rubin-euclid.service
+Sat 2026-12-12 17:00:00 EST   18h Fri 2026-12-11 22:01:16 EST 1min 35s ago rubin-quasar-collector-start.timer rubin-quasar-collector-window.service
+Sat 2026-12-12 18:00:00 EST   19h -                                      - rubin-euclid-report.timer          rubin-euclid-report.service
+
+10 timers listed.
+=== FAILED UNITS ===
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+=== CURRENTLY ACTIVE RUBIN SERVICES ===
+  rubin-collector.service        loaded active running Rubin versioned runtime - general
+  rubin-quasar-collector.service loaded active running Rubin versioned runtime - quasar
+=== AN.23-E.21H COMPLETE ===

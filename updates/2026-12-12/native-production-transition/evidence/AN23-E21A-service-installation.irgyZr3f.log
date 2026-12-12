@@ -1,0 +1,54 @@
+=== AN.23-E.21A ===
+Sat Dec 12 02:53:19 AM UTC 2026
+Rollback directory: /home/sable/.rubin-unit-rollback.FDTxLV67
+=== VERIFY OPERATIONAL FREEZE ===
+PASS: Deployment unauthorized
+=== PRESERVE EXISTING UNITS ===
+=== INSTALL VALIDATED UNITS ===
+rubin-collector.service: OK
+rubin-cumulative.service: OK
+rubin-euclid-report.service: OK
+rubin-euclid.service: OK
+rubin-health-check.service: OK
+rubin-morning-research.service: OK
+rubin-quasar-collector.service: OK
+rubin-quasar-collector-window.service: OK
+rubin-quasar-report.service: OK
+rubin-report.service: OK
+rubin-science-report.service: OK
+rubin-cumulative.timer: OK
+rubin-euclid-report.timer: OK
+rubin-euclid.timer: OK
+rubin-health-check.timer: OK
+rubin-morning-research.timer: OK
+rubin-quasar-collector-start.timer: OK
+rubin-quasar-collector-stop.timer: OK
+rubin-quasar-report.timer: OK
+rubin-report.timer: OK
+rubin-science-report.timer: OK
+=== INSTALLED UNIT STATES ===
+rubin-collector.service                        disabled  enabled
+rubin-cumulative.service                       static    -
+rubin-euclid-report.service                    static    -
+rubin-euclid.service                           static    -
+rubin-health-check.service                     static    -
+rubin-morning-research.service                 static    -
+rubin-quasar-collector-window.service          static    -
+rubin-quasar-collector.service                 static    -
+rubin-quasar-report.service                    static    -
+rubin-report.service                           static    -
+rubin-science-report.service                   static    -
+rubin-cumulative.timer                         disabled  enabled
+rubin-euclid-report.timer                      disabled  enabled
+rubin-euclid.timer                             disabled  enabled
+rubin-health-check.timer                       disabled  enabled
+rubin-morning-research.timer                   disabled  enabled
+rubin-quasar-collector-start.timer             disabled  enabled
+rubin-quasar-collector-stop.timer              disabled  enabled
+rubin-quasar-report.timer                      disabled  enabled
+rubin-report.timer                             disabled  enabled
+rubin-science-report.timer                     disabled  enabled
+=== VERIFY NO ACTIVE RUBIN SERVICES ===
+Active Rubin units: 0
+Rollback directory: /home/sable/.rubin-unit-rollback.FDTxLV67
+=== AN.23-E.21A PASS ===

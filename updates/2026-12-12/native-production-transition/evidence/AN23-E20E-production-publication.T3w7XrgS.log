@@ -1,0 +1,196 @@
+=== AN.23-E.20E ===
+Sat Dec 12 02:46:02 AM UTC 2026
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative
+=== VERIFY OPERATIONAL FREEZE ===
+=== INITIALIZE AUTHORITATIVE PUBLICATION ===
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/runs
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/runs
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative
+Inspected 100/16714 files
+Inspected 200/16714 files
+Inspected 300/16714 files
+Inspected 400/16714 files
+Inspected 500/16714 files
+Inspected 600/16714 files
+Inspected 700/16714 files
+Inspected 800/16714 files
+Inspected 900/16714 files
+Inspected 1000/16714 files
+Inspected 1100/16714 files
+Inspected 1200/16714 files
+Inspected 1300/16714 files
+Inspected 1400/16714 files
+Inspected 1500/16714 files
+Inspected 1600/16714 files
+Inspected 1700/16714 files
+Inspected 1800/16714 files
+Inspected 1900/16714 files
+Inspected 2000/16714 files
+Inspected 2100/16714 files
+Inspected 2200/16714 files
+Inspected 2300/16714 files
+Inspected 2400/16714 files
+Inspected 2500/16714 files
+Inspected 2600/16714 files
+Inspected 2700/16714 files
+Inspected 2800/16714 files
+Inspected 2900/16714 files
+Inspected 3000/16714 files
+Inspected 3100/16714 files
+Inspected 3200/16714 files
+Inspected 3300/16714 files
+Inspected 3400/16714 files
+Inspected 3500/16714 files
+Inspected 3600/16714 files
+Inspected 3700/16714 files
+Inspected 3800/16714 files
+Inspected 3900/16714 files
+Inspected 4000/16714 files
+Inspected 4100/16714 files
+Inspected 4200/16714 files
+Inspected 4300/16714 files
+Inspected 4400/16714 files
+Inspected 4500/16714 files
+Inspected 4600/16714 files
+Inspected 4700/16714 files
+Inspected 4800/16714 files
+Inspected 4900/16714 files
+Inspected 5000/16714 files
+Inspected 5100/16714 files
+Inspected 5200/16714 files
+Inspected 5300/16714 files
+Inspected 5400/16714 files
+Inspected 5500/16714 files
+Inspected 5600/16714 files
+Inspected 5700/16714 files
+Inspected 5800/16714 files
+Inspected 5900/16714 files
+Inspected 6000/16714 files
+Inspected 6100/16714 files
+Inspected 6200/16714 files
+Inspected 6300/16714 files
+Inspected 6400/16714 files
+Inspected 6500/16714 files
+Inspected 6600/16714 files
+Inspected 6700/16714 files
+Inspected 6800/16714 files
+Inspected 6900/16714 files
+Inspected 7000/16714 files
+Inspected 7100/16714 files
+Inspected 7200/16714 files
+Inspected 7300/16714 files
+Inspected 7400/16714 files
+Inspected 7500/16714 files
+Inspected 7600/16714 files
+Inspected 7700/16714 files
+Inspected 7800/16714 files
+Inspected 7900/16714 files
+Inspected 8000/16714 files
+Inspected 8100/16714 files
+Inspected 8200/16714 files
+Inspected 8300/16714 files
+Inspected 8400/16714 files
+Inspected 8500/16714 files
+Inspected 8600/16714 files
+Inspected 8700/16714 files
+Inspected 8800/16714 files
+Inspected 8900/16714 files
+Inspected 9000/16714 files
+Inspected 9100/16714 files
+Inspected 9200/16714 files
+Inspected 9300/16714 files
+Inspected 9400/16714 files
+Inspected 9500/16714 files
+Inspected 9600/16714 files
+Inspected 9700/16714 files
+Inspected 9800/16714 files
+Inspected 9900/16714 files
+Inspected 10000/16714 files
+Inspected 10100/16714 files
+Inspected 10200/16714 files
+Inspected 10300/16714 files
+Inspected 10400/16714 files
+Inspected 10500/16714 files
+Inspected 10600/16714 files
+Inspected 10700/16714 files
+Inspected 10800/16714 files
+Inspected 10900/16714 files
+Inspected 11000/16714 files
+Inspected 11100/16714 files
+Inspected 11200/16714 files
+Inspected 11300/16714 files
+Inspected 11400/16714 files
+Inspected 11500/16714 files
+Inspected 11600/16714 files
+Inspected 11700/16714 files
+Inspected 11800/16714 files
+Inspected 11900/16714 files
+Inspected 12000/16714 files
+Inspected 12100/16714 files
+Inspected 12200/16714 files
+Inspected 12300/16714 files
+Inspected 12400/16714 files
+Inspected 12500/16714 files
+Inspected 12600/16714 files
+Inspected 12700/16714 files
+Inspected 12800/16714 files
+Inspected 12900/16714 files
+Inspected 13000/16714 files
+Inspected 13100/16714 files
+Inspected 13200/16714 files
+Inspected 13300/16714 files
+Inspected 13400/16714 files
+Inspected 13500/16714 files
+Inspected 13600/16714 files
+Inspected 13700/16714 files
+Inspected 13800/16714 files
+Inspected 13900/16714 files
+Inspected 14000/16714 files
+Inspected 14100/16714 files
+Inspected 14200/16714 files
+Inspected 14300/16714 files
+Inspected 14400/16714 files
+Inspected 14500/16714 files
+Inspected 14600/16714 files
+Inspected 14700/16714 files
+Inspected 14800/16714 files
+Inspected 14900/16714 files
+Inspected 15000/16714 files
+Inspected 15100/16714 files
+Inspected 15200/16714 files
+Inspected 15300/16714 files
+Inspected 15400/16714 files
+Inspected 15500/16714 files
+Inspected 15600/16714 files
+Inspected 15700/16714 files
+Inspected 15800/16714 files
+Inspected 15900/16714 files
+Inspected 16000/16714 files
+Inspected 16100/16714 files
+Inspected 16200/16714 files
+Inspected 16300/16714 files
+Inspected 16400/16714 files
+Inspected 16500/16714 files
+Inspected 16600/16714 files
+Inspected 16700/16714 files
+Creating cumulative snapshot and reports...
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/171141216913588260
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/171141216913588260
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/313774266976305153
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/313774266976305153
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/313862200773574662
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/313862200773574662
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/170653056044630027
+PASS: Research storage guard: /srv/research/data/rubin/live/cumulative/watchlist-cache-v2/170653056044630027
+LOCAL REPORTS COMPLETE
+REPORT: /srv/research/data/rubin/live/cumulative/runs/20261212T024603064168Z/index.html
+JSON: /srv/research/data/rubin/live/cumulative/runs/20261212T024603064168Z/report.json
+GENERATION: 20261212T024603064168Z
+=== PUBLICATION CONTROL FILES ===
+-rw-rw---- 1001:3000 157 LATEST.json
+=== AN.23-E.20E COMPLETE ===

@@ -1,0 +1,6 @@
+=== AN.23-E.22A ===
+Sat Dec 12 03:03:32 AM UTC 2026
+PASS: Research storage guard: /srv/research/backups
+measurements-freeze.sqlite3: OK
+2.8G	/srv/research/backups/native-migration-20261212
+=== AN.23-E.22A PASS ===

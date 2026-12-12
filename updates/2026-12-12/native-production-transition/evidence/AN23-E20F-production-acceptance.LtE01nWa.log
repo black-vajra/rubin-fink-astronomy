@@ -1,0 +1,43 @@
+=== AN.23-E.20F ===
+Sat Dec 12 02:50:11 AM UTC 2026
+=== VERIFIED PRODUCTION SELECTION ===
+{
+  "generation": "20261212T024603064168Z",
+  "manifest_sha256": "0ba9591be1c01e92067fea90d93f82cf36a4af29f4e15deb24e54638e02f83a6",
+  "schema_version": 1
+}
+status "LOCAL REPORTS COMPLETE"
+ingestion {
+  "files_seen": 16714,
+  "files_imported": 0,
+  "files_unchanged": 16714,
+  "changed_records": 0,
+  "errors": [],
+  "pending": []
+}
+extragalactic_counts {
+  "all_source_rows_read": 263198,
+  "missing_object_id_rows": 64752,
+  "object_groups_seen": 126403,
+  "too_few_visits": 135058,
+  "too_few_nights": 6998,
+  "scored": 2312,
+  "scored_object_filter_groups": 2312,
+  "candidate_object_filter_groups": 547,
+  "candidate_unique_objects": 481
+}
+PASS: Authoritative production generation verified
+=== DATABASE FINGERPRINTS ===
+2db95d1bf9774d43238e3bb603583e9478b477f5690668dc6867c07c9aa6c37c  /srv/research/data/rubin/live/cumulative/measurements.sqlite3
+=== DEPLOYMENT AUTHORIZATION STATE ===
+{
+  "authorized": false,
+  "schema_version": 1,
+  "selected": {
+    "checkpoint_sha256": "ee4d9b0e75a40f4a1d5a8fcbc8f2f977e2a3e8ce5f16554a0030e9663aeefcca",
+    "deployment_sha256": "b8a4523e6289c649df494a067f900ea4048ceeac0e0fc93d1a33458ada784700",
+    "revision": "7611de29b81ba315993d121f4bd2ed25490d05d4"
+  },
+  "selection_id": "aea2cd3d63afc70c5980d2dea6c1fbd1"
+}
+=== AN.23-E.20F PASS ===

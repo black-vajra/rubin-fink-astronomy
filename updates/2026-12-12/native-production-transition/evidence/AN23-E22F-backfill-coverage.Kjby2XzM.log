@@ -1,0 +1,18 @@
+=== AN.23-E.22F ===
+Verified files: 319
+Packets: 31297
+Unique source IDs: 31297
+Within requested window: 31297
+Outside requested window: 0
+Earliest UTC: 2026-12-09T07:19:35.303
+Latest UTC: 2026-12-09T07:56:12.993
+
+=== OBSERVATIONS BY UTC DATE ===
+2026-12-09 31297
+
+=== FILTER BANDS ===
+g 11737
+i 10942
+u 8618
+
+PASS: Submitted observation window verified

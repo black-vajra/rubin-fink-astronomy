@@ -1,0 +1,32 @@
+=== AN.23-E.21E ===
+Sat Dec 12 02:57:31 AM UTC 2026
+=== BOTH COLLECTOR STATES ===
+--- rubin-collector ---
+MainPID=780004
+NRestarts=0
+ActiveState=active
+SubState=running
+--- rubin-quasar-collector ---
+MainPID=784647
+NRestarts=0
+ActiveState=active
+SubState=running
+=== ACQUISITION WORKERS ===
+780040 /home/sable/rubin-live/venv/bin/python -I -B /home/sable/rubin-live/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/collectors/acquire.py /srv/research/data/rubin/live/alerts/unattended
+784676 /home/sable/rubin-live/venv/bin/python -I -B /home/sable/rubin-live/deployments/rubin-7611de29b81ba315993d121f4bd2ed25490d05d4/deploy/collectors/acquire.py /srv/research/data/rubin/quasar/alerts/unattended
+=== BROKER CONNECTIONS ===
+0      0      192.168.0.114:35608 134.158.243.146:24499 users:(("python",pid=780040,fd=7))     
+0      0      192.168.0.114:37048 134.158.243.146:24499 users:(("python",pid=784676,fd=8))     
+0      0      192.168.0.114:50462 134.158.243.187:24499 users:(("python",pid=780040,fd=8))     
+0      0      192.168.0.114:50476 134.158.243.187:24499 users:(("python",pid=780040,fd=16))    
+0      0      192.168.0.114:51984 134.158.243.187:24499 users:(("python",pid=784676,fd=9))     
+0      0      192.168.0.114:51996 134.158.243.187:24499 users:(("python",pid=784676,fd=7))     
+0      0      192.168.0.114:41848 134.158.243.184:24499 users:(("python",pid=780040,fd=9))     
+0      0      192.168.0.114:52618 134.158.243.184:24499 users:(("python",pid=784676,fd=16))    
+=== QUASAR JOURNAL ===
+Dec 11 21:57:31 SableLinux research-storage-guard.sh[784636]: PASS: Research storage guard: /srv/research/data
+Dec 11 21:57:31 SableLinux python[784654]: PASS: Research storage guard: /srv/research/data/rubin/quasar/state/collector
+Dec 11 21:57:31 SableLinux python[784665]: PASS: Research storage guard: /srv/research/data/rubin/quasar/alerts/unattended
+Dec 11 21:57:31 SableLinux python[784647]: No previous collector heartbeat at 2026-12-12T02:57:31+00:00
+Dec 11 21:57:31 SableLinux python[784647]: Starting quasar collector 2.1.0-durable-candidate
+=== AN.23-E.21E COMPLETE ===

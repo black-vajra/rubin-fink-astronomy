@@ -1,0 +1,87 @@
+=== AN.23-E.20D3 ===
+Sat Dec 12 02:45:04 AM UTC 2026
+=== CORRECT MANIFEST FORMAT ===
+./170653056044630027.json: OK
+./170653056044630027-response.json: OK
+./171141216913588260.json: OK
+./171141216913588260-response.json: OK
+./313774266976305153.json: OK
+./313774266976305153-response.json: OK
+./313862200773574662.json: OK
+./313862200773574662-response.json: OK
+=== MIGRATION DRY RUN ===
+{
+  "destination": "/srv/research/data/rubin/live/cumulative/watchlist-cache-v2",
+  "retrievals": null,
+  "schema_version": 1,
+  "source": "/home/sable/.production-watchlist-migration.x2uhmR13/source",
+  "status": "validated",
+  "targets": 4,
+  "total_rows": 463
+}
+=== APPLY MIGRATION ===
+{
+  "destination": "/srv/research/data/rubin/live/cumulative/watchlist-cache-v2",
+  "retrievals": {
+    "170653056044630027": {
+      "original_metadata_sha256": "9ae4f7bed9a71997dfe339ff39a8e27594982eacb7789b4d7e513a52b7cde45a",
+      "response_sha256": "f6341586a170f6207ed9ebede5b2065327321758574e044d00c047155fafc40c",
+      "retrieved_utc": "2026-12-10T17:15:36.860828+00:00",
+      "rows": 5,
+      "selection": {
+        "generation": "retrieval-20261210T171536860828Z",
+        "manifest_sha256": "b7337190cc10aa0bad8bf04b776f8f765d1d54a0a79f23942259ac7aef7a7122",
+        "schema_version": 1
+      }
+    },
+    "171141216913588260": {
+      "original_metadata_sha256": "bc00d33ba8ece44a0ffe3f4aa81d87ded65ac52bc3283ee3023d31bdc9ddf588",
+      "response_sha256": "c59ce6a336b956cbabc6f39ae6ab59f01849680b16899ecb4c84d8edcd1d8235",
+      "retrieved_utc": "2026-12-10T17:15:32.119487+00:00",
+      "rows": 8,
+      "selection": {
+        "generation": "retrieval-20261210T171532119487Z",
+        "manifest_sha256": "0ad9ca3c8a4c6c8e5b0bc07841a8cafc0965fd8cd11e4a43b7fadba538cce30d",
+        "schema_version": 1
+      }
+    },
+    "313774266976305153": {
+      "original_metadata_sha256": "53f8fe4537e11e9efc49afb015470a37759c832e06f006e44426a416ba35d782",
+      "response_sha256": "1ff1bca7344fe70f4d4cc793645a0d1296679affc03bab0f9589b2686417f455",
+      "retrieved_utc": "2026-12-10T17:15:33.166583+00:00",
+      "rows": 14,
+      "selection": {
+        "generation": "retrieval-20261210T171533166583Z",
+        "manifest_sha256": "702306accad5317e4b70c780d3a3b5cc8c19882d032c87fa0fa05bed21ccfe71",
+        "schema_version": 1
+      }
+    },
+    "313862200773574662": {
+      "original_metadata_sha256": "4a3faf80c6bd44300f9c01c1511f6d404f223fe50f61397eefe5c5333d6d313e",
+      "response_sha256": "d3699dfda4606edbda7d88977474438a7479ccf01d5447d12a173121cf1ace8d",
+      "retrieved_utc": "2026-12-10T17:15:35.865552+00:00",
+      "rows": 436,
+      "selection": {
+        "generation": "retrieval-20261210T171535865552Z",
+        "manifest_sha256": "546b000f7498d289126951e47829728cd654df0ac484238caece0f09e3c1952b",
+        "schema_version": 1
+      }
+    }
+  },
+  "schema_version": 1,
+  "source": "/home/sable/.production-watchlist-migration.x2uhmR13/source",
+  "status": "migrated",
+  "targets": 4,
+  "total_rows": 463
+}
+=== VERIFY LEGACY SOURCE UNCHANGED ===
+./170653056044630027.json: OK
+./170653056044630027-response.json: OK
+./171141216913588260.json: OK
+./171141216913588260-response.json: OK
+./313774266976305153.json: OK
+./313774266976305153-response.json: OK
+./313862200773574662.json: OK
+./313862200773574662-response.json: OK
+4e518d596dc0228fa9b8db74b9e345c54f509cbc39729b4b97d4a708901bae75  /home/sable/.production-watchlist-migration.x2uhmR13/MIGRATION.json
+=== AN.23-E.20D3 PASS ===

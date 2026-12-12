@@ -1,0 +1,25 @@
+=== AN.23-E.22K ===
+Sat Dec 12 03:41:18 AM UTC 2026
+Result=success
+ExecMainStatus=0
+Generation: 20261212T034132096533Z
+status "LOCAL REPORTS COMPLETE"
+ingestion {
+  "files_seen": 17033,
+  "files_imported": 319,
+  "files_unchanged": 16714,
+  "changed_records": 30994,
+  "errors": [],
+  "pending": []
+}
+extragalactic_counts {
+  "all_source_rows_read": 287518,
+  "missing_object_id_rows": 67717,
+  "object_groups_seen": 132321,
+  "too_few_visits": 141263,
+  "too_few_nights": 8437,
+  "scored": 3365,
+  "scored_object_filter_groups": 3365,
+  "candidate_object_filter_groups": 823,
+  "candidate_unique_objects": 730
+}

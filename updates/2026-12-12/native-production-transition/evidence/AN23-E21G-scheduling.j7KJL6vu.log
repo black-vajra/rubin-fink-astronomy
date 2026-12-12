@@ -1,0 +1,25 @@
+=== AN.23-E.21G ===
+Sat Dec 12 03:01:16 AM UTC 2026
+Created symlink '/home/sable/.config/systemd/user/default.target.wants/rubin-collector.service' → '/home/sable/.config/systemd/user/rubin-collector.service'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-quasar-collector-start.timer' → '/home/sable/.config/systemd/user/rubin-quasar-collector-start.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-quasar-collector-stop.timer' → '/home/sable/.config/systemd/user/rubin-quasar-collector-stop.timer'.
+Created symlink '/home/sable/.config/systemd/user/timers.target.wants/rubin-cumulative.timer' → '/home/sable/.config/systemd/user/rubin-cumulative.timer'.
+=== UNATTENDED OPERATION ===
+Linger=yes
+=== COLLECTOR STATES ===
+--- rubin-collector ---
+NRestarts=0
+ActiveState=active
+SubState=running
+--- rubin-quasar-collector ---
+NRestarts=0
+ActiveState=active
+SubState=running
+=== ACTIVE TIMERS ===
+NEXT                        LEFT LAST                          PASSED UNIT                               ACTIVATES
+Sat 2026-12-12 13:00:00 EST  14h -                                  - rubin-quasar-collector-stop.timer  rubin-quasar-collector-window.service
+Sat 2026-12-12 17:00:00 EST  18h Fri 2026-12-11 22:01:16 EST 24ms ago rubin-quasar-collector-start.timer rubin-quasar-collector-window.service
+-                              - Fri 2026-12-11 22:01:16 EST 22ms ago rubin-cumulative.timer             rubin-cumulative.service
+
+3 timers listed.
+=== AN.23-E.21G COMPLETE ===
