@@ -1,0 +1,31 @@
+=== AN.23-E.16G ===
+Sat Dec 12 12:52:14 AM UTC 2026
+=== VERIFY OPERATIONAL FREEZE ===
+Active Rubin units: 0
+Active Rubin units: 0
+=== VERIFY BOTH DATASETS BEFORE EXCHANGE ===
+PASS: Both datasets verified
+=== ATOMIC DIRECTORY EXCHANGE ===
+PASS: Atomic directory exchange completed
+=== VERIFY PROMOTED DATASET ===
+PASS: All 940 promoted files
+=== VERIFY ROLLBACK DATASET ===
+PASS: All 620 rollback files
+=== VERIFY NATIVE OWNERSHIP ===
+drwxrws--- 1001:3000 /srv/research/data/euclid
+-rw-rw---- 1001:3000 /srv/research/data/euclid/euclid.sqlite3
+drwxrws--- 1000:3000 /srv/research/staging/.euclid-promotion.WQbrshbX/euclid
+=== VERIFY DATABASE INTEGRITY ===
+PASS: queries: 289
+PASS: catalog_sources: 1860
+PASS: catalog_matches: 1861
+PASS: image_products: 23434
+PASS: supplementary_records: 6138
+PASS: acquisition_attempts: 334
+=== PROMOTION CHECKPOINT ===
+1e3d288bbc7cc0bc1c20ddd4944f80bf2e9d3768e09e6d09ca711120586e5d31  /srv/research/data/euclid/euclid.sqlite3
+99f5fcc02be87cb3d9d1735a3be2c60d469a58026c2cdce7f35cb5e3ba243179  /srv/research/staging/.euclid-promotion.WQbrshbX/euclid/euclid.sqlite3
+Promoted dataset: /srv/research/data/euclid
+Rollback dataset: /srv/research/staging/.euclid-promotion.WQbrshbX/euclid
+Production services remain frozen
+=== AN.23-E.16G PASS ===

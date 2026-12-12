@@ -1,0 +1,15 @@
+{
+  "base_queue": {
+    "anomalies": [],
+    "transitions": {
+      "READY -> COMPLETE": 60
+    }
+  },
+  "supplementary_queue": {
+    "anomalies": [],
+    "transitions": {
+      "READY -> COMPLETE": 59,
+      "READY -> RETRY_PENDING": 4
+    }
+  }
+}
