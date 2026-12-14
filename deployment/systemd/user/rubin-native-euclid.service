@@ -1,0 +1,15 @@
+[Unit]
+Description=Rubin native Euclid acquisition
+ConditionPathIsMountPoint=/srv/research
+ConditionPathIsReadWrite=/srv/research
+ConditionPathExists=/srv/research/data/euclid/euclid.sqlite3
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/rubin-fink-astronomy
+ExecStart=/usr/bin/python3 -I -B %h/rubin-fink-astronomy/updates/2026-12-09/cumulative-publication-1.0.0/launch-candidate.py euclid --repository %h/rubin-fink-astronomy --destination-parent %h/rubin-live/deployments --run
+TimeoutStartSec=4h
+TimeoutStopSec=1min
+Restart=no
+Nice=10
+UMask=0007
