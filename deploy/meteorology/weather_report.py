@@ -23,7 +23,7 @@ from site_reference import (
     REFERENCE_VERSION, SOURCE_URL,
 )
 
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 RADII = (5, 10, 25, 50, 100)
 
 
@@ -49,6 +49,48 @@ def statistics(values):
     }
 
 
+def resolve_source(directory, filename):
+    """Resolve original evidence in supported directory layouts."""
+
+    if (
+        not isinstance(filename, str)
+        or not filename
+        or filename in (".", "..")
+        or Path(filename).name != filename
+        or "/" in filename
+        or "\\" in filename
+        or not filename.endswith(".nc")
+    ):
+        raise ValueError(f"Invalid source filename: {filename!r}")
+
+    candidates = (
+        directory.parent / "raw" / filename,
+        directory.parent / filename,
+    )
+
+    existing = [p for p in candidates if p.exists() or p.is_symlink()]
+
+    if not existing:
+        raise FileNotFoundError(
+            f"Original evidence missing: {filename}; "
+            f"searched {candidates}"
+        )
+
+    if len(existing) != 1:
+        raise ValueError(
+            f"Ambiguous original evidence: {existing}"
+        )
+
+    source = existing[0]
+
+    if source.is_symlink() or not source.is_file():
+        raise ValueError(
+            f"Invalid original evidence file: {source}"
+        )
+
+    return source
+
+
 def load_satellite(directory, start, end):
     records = {}
 
@@ -72,7 +114,7 @@ def load_satellite(directory, start, end):
         if key in records:
             raise ValueError(f"Duplicate observation: {key}")
 
-        source = directory.parent / d["source_file"]
+        source = resolve_source(directory, d["source_file"])
 
         if fingerprint(source) != d["source_sha256"]:
             raise ValueError(f"Source fingerprint mismatch: {source}")

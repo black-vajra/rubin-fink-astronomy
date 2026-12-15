@@ -22,3 +22,6 @@ data/raw/
 *.zip
 *.tar.gz
 *.bundle
+
+# Reproducible meteorological dependencies
+!/deploy/meteorology/requirements-*.lock
