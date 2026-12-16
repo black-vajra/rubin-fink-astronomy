@@ -101,3 +101,19 @@ See the [physical orbit benchmark](../reports/2026/11/20/physical-orbit-watchlis
 Fix acceptance radii before scoring. Do not calibrate a threshold on the same held-out detections used to claim success. Slow apparent motion is not a distance measurement. A known-orbit recovery is not an independently fitted unknown orbit. Brightness-derived mass ranges are conditional estimates, not dynamical mass measurements.
 
 November 21 progress: [daily review](../reports/2026/11/21/overnight-review.md) records unchanged Fink histories, successful scheduled reports, a new PGC fit-choice sensitivity grid, and a public ED138 withheld benchmark. [Methods/data-source notes](../reports/2026/11/21/methods-and-data-sources.md) describe targeted archival follow-up within the same four-object scope.
+
+
+## Daily optical–radio follow-up assessment — 2026-12-16
+
+A standing reporting objective supporting the existing joint optical–radio reference program and extragalactic candidate follow-up. Every morning, afternoon and evening scientific review should include a **Radio follow-up opportunities** section, even when no scientifically justified new target exists. This applies to future local-inference-assisted reporting as well as manual reviews.
+
+Use a bounded, prioritized list (normally no more than three entries per review). Distinguish new overnight observations, historical evidence and previously referred targets; avoid duplicating unchanged work. For each justified target record:
+
+- Exact Rubin DIA object ID(s) as strings; source IDs and publication generation for provenance.
+- Scientific question, optical evidence, classification uncertainty, and reason a radio/millimetre or SETI observation could constrain it. No technosignature inference from unexplained variability alone.
+- Verified RA/Dec, reference frame, epochs/time scales, positional uncertainties, and justified search region; if absent, mark coordinate/identity retrieval as a prerequisite rather than inventing a position.
+- Named existing or potential Radio Astronomy provider/collection, why it is physically appropriate, coverage/access status, and a bounded proposed archival query or evaluation. Distinguish catalog/metadata discovery, actual data acquisition and validated scientific evidence.
+- Required frequency/band, observation epoch/cadence, angular resolution, sensitivity and association or non-detection controls. For moving objects use predicted positions and uncertainty at the radio epoch; do not extend the restricted named campaign without explicit authorization.
+- A disposition (review, defer, already referred, or no suitable evidence), acceptance criterion, and next step suitable for the Radio Astronomy journal. Record no-target/no-coverage outcomes explicitly.
+
+Rubin produces evidence-backed target proposals; Radio Astronomy owns provider adapters and targeted external acquisition/evaluation under the existing [cross-project evidence specification](CROSS-PROJECT-EVIDENCE.md). Preserve independent archives, immutable evidence, manifest-controlled optional handoff, human approval before new acquisitions, and manual operation until validated. The proposed afternoon 13:15 Eastern review follows the 13:00 cutoff; evening review at 18:00 includes relevant Euclid evidence when available. Not authorization to install timers, expand research campaigns or begin unattended acquisition.
