@@ -117,3 +117,13 @@ Use a bounded, prioritized list (normally no more than three entries per review)
 - A disposition (review, defer, already referred, or no suitable evidence), acceptance criterion, and next step suitable for the Radio Astronomy journal. Record no-target/no-coverage outcomes explicitly.
 
 Rubin produces evidence-backed target proposals; Radio Astronomy owns provider adapters and targeted external acquisition/evaluation under the existing [cross-project evidence specification](CROSS-PROJECT-EVIDENCE.md). Preserve independent archives, immutable evidence, manifest-controlled optional handoff, human approval before new acquisitions, and manual operation until validated. The proposed afternoon 13:15 Eastern review follows the 13:00 cutoff; evening review at 18:00 includes relevant Euclid evidence when available. Not authorization to install timers, expand research campaigns or begin unattended acquisition.
+
+## RUB-LIT-001 — Automated Astronomical Literature Correlation
+
+Automatically correlate research targets with published astronomical
+literature using stable object identifiers, validated catalogue
+associations and coordinates. Preserve reproducible citations and
+evidence, distinguish established knowledge from new hypotheses,
+and incorporate findings into daily scientific reports.
+
+See [engineering objective](../journal/2026/12/2026-12-17-astronomical-literature-correlation.md).
