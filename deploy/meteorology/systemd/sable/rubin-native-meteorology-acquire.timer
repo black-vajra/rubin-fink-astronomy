@@ -1,0 +1,10 @@
+[Unit]
+Description=Check completed GOES-19 acquisition hours
+
+[Timer]
+OnCalendar=*-*-* *:0/10:00
+Persistent=true
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

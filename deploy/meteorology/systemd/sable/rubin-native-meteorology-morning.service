@@ -1,0 +1,10 @@
+[Unit]
+Description=Rubin meteorology morning
+
+[Service]
+Type=oneshot
+UMask=0007
+Nice=10
+TimeoutStartSec=infinity
+ExecStartPre=/home/sable/sablelinux/tools/maintenance/research-storage-guard.sh /srv/research/data
+ExecStart=/home/sable/rubin-live/meteorology-venv/bin/python -u /home/sable/rubin-dev-meteorology/deploy/meteorology/nightly_observability.py morning
