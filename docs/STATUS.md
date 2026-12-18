@@ -295,3 +295,9 @@ See:
 
 - [Cross-project evidence](CROSS-PROJECT-EVIDENCE.md)
 - [Integrity and recovery](INTEGRITY-AND-RECOVERY.md)
+
+## 2026-12-17 • RUB-MET-006 summit camera pilot
+
+Z890 SableLinux mounted shared storage before all three collectors started. Broker connectivity recovered after transient DNS failures. Reconciliation and meteorology exited successfully. Fresh alert ingestion remains unverified. One summit camera image was preserved. Kubuntu pots remains authoritative.
+
+[Reboot evidence and weather follow-up](../journal/2026/12/2026-12-17-reboot-and-all-sky.md)

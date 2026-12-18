@@ -131,3 +131,9 @@ See [engineering objective](../journal/2026/12/2026-12-17-astronomical-literatur
 ## Coordinated interstellar-object archival research — 2026-12-17
 
 The separately scoped manual RAD-ATLAS-001 pilot passed initial archive discovery, independent Horizons evidence transfer, and screening of 391,468 current DIA measurements with no match within a preliminary 30 arcsec radius. [Journal and RAD-ATLAS-002 proposal](../journal/2026/12/2026-12-17-rad-atlas-001.md). This result is a local archive screening outcome, not a qualified non-detection. Next: use the published 2025 Rubin 3I/ATLAS observations as positive controls, establish usable observation footprints/sensitivity and exact-epoch uncertainty, validate replay against a consistent optical population, and coordinate independently acquired JWST/GBT evidence with the Radio project. Maintain existing named daily moving-object scope unchanged; future interstellar targets require separate authorization. No change to production services or scheduled acquisition authorized.
+
+## 2026-12-17 • RUB-MET-006 summit camera pilot
+
+Evaluate summit images against time-matched GOES-19 and surface weather, then compare predicted observing windows with Rubin operations and Fink delivery. Prioritize durable measurements and provenance with a short rolling image archive. Sampling cadence and cleanup safeguards require validation.
+
+[Reboot evidence and weather follow-up](../journal/2026/12/2026-12-17-reboot-and-all-sky.md)
