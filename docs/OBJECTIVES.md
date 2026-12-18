@@ -137,3 +137,12 @@ The separately scoped manual RAD-ATLAS-001 pilot passed initial archive discover
 Evaluate summit images against time-matched GOES-19 and surface weather, then compare predicted observing windows with Rubin operations and Fink delivery. Prioritize durable measurements and provenance with a short rolling image archive. Sampling cadence and cleanup safeguards require validation.
 
 [Reboot evidence and weather follow-up](../journal/2026/12/2026-12-17-reboot-and-all-sky.md)
+
+### Lunar conditions and optical observability • planned
+
+Report cloud cover and moonlight separately. A clear sky can have a bright background. Use the 2026-12-18 03:29 UTC frame as a test case. Lunar glare is a plausible explanation for the western glow, pending camera calibration and a positional check.
+
+- For each exposure, use verified summit coordinates and UTC timing to compute lunar altitude, azimuth, illuminated fraction and angular separation from each sky sector or known target. Record ephemeris version, exposure settings and timing assumptions.
+- Validate fisheye orientation against stars. Flag saturation and glare, retain usable area per sector and mark obscured measurements unknown. Compare star visibility and background with matched clear-sky frames. Check cloud estimates against independent time-matched satellite evidence.
+- Show moonrise, moonset and Moon-above-horizon intervals within astronomical darkness in the morning report. Compare sectors before and after moonset where weather is comparable. Keep measured brightness distinct from predicted lunar contribution.
+- For detection trends, account for pointing, filter, exposure and available depth or coverage. Avoid a universal lunar cutoff. Validate across phases and weather conditions before applying any correction to scientific results.
