@@ -70,3 +70,23 @@ reports/daily investigation tree.
 - Five synthetic tests passed.
 - All three full-scale shadow briefing modes passed.
 - Combined four-phase deployment validated and inactive.
+
+## Phase 5 — Optical-radio scientific coordination
+
+RAD-005A introduces bounded, provenance-linked optical-radio
+follow-up assessment across all three daily briefings.
+
+Validation completed on 2026-12-19 at 10:27 EST.
+
+- Five synthetic tests passed.
+- All fifteen integrated component validations passed.
+- Three current review candidates identified.
+- Unchanged recommendations recognized in subsequent briefings.
+- One historical radio pilot manifest verified.
+- One documented historical handoff preserved.
+- No automatic referrals or external acquisition.
+- Full-scale execution time: 54 seconds per briefing.
+- Validated deployment remains inactive pending consolidated activation.
+
+Source: radio/
+Integrated implementation: validated/combined-phase5-daily-briefing.py
