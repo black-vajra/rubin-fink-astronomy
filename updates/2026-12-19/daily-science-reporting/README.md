@@ -90,3 +90,34 @@ Validation completed on 2026-12-19 at 10:27 EST.
 
 Source: radio/
 Integrated implementation: validated/combined-phase5-daily-briefing.py
+
+## Phase 6 — Official Rubin operational chronology
+
+OPS-006A implements independently verified official exposure
+chronology, observing-purpose accounting, exposure interval
+union, gap diagnostics, environmental measurements and
+all-sky camera receipt validation.
+
+Validation completed on 2026-12-19 at 10:52 EST.
+
+- Five synthetic tests passed.
+- All eighteen integrated component validations passed.
+- Official day_obs: 20261218.
+- Official exposures: 582, including 576 science exposures.
+- Recorded exposure interval union: 4.784 hours.
+- Verified all-sky frames: 190.
+- Median capture spacing: 300 seconds.
+- Invalid exposure intervals: zero.
+- Invalid camera receipts: zero.
+- Execution times: 54, 55 and 54 seconds.
+
+Exposure interval union does not establish shutter-open
+duration, telescope duty cycle or dome state.
+
+Operational gap causes remain unestablished.
+
+Validated deployment remains inactive pending consolidated
+production activation.
+
+Source: operations/
+Integrated implementation: validated/combined-phase6-daily-briefing.py
