@@ -153,3 +153,31 @@ production activation.
 
 Source: weather-calibration/
 Integrated implementation: validated/combined-phase7-daily-briefing.py
+
+## Phase 8 — Scientific evidence integrity
+
+INT-008A independently reconciles analytical evidence,
+scientific population membership, pinned publications,
+official exposure records and cross-component lineage.
+
+Validation completed on 2026-12-19.
+
+- Five synthetic tests passed.
+- All 24 integrated component validations passed.
+- Seven existing sidecars independently verified per mode.
+- Nineteen reconciliation checks passed per mode.
+- Sixteen sampled Rubin acquisition origins verified.
+- Four original GOES acquisition files verified.
+- Original bytes replayed per briefing: 36659816.
+- Verification byte budget: 268435456.
+- No sampled checksum mismatches.
+- Execution times: 56, 56 and 55 seconds.
+
+Original-file replay is bounded and does not constitute
+comprehensive archive verification or packet-level replay.
+
+Validated deployment remains inactive pending consolidated
+production activation.
+
+Source: integrity/
+Integrated implementation: validated/combined-phase8-daily-briefing.py
