@@ -48,3 +48,14 @@ Production activation requires a separate validation checkpoint.
 
 Production evidence and review packages remain in the local
 reports/daily investigation tree.
+
+## Recurring-object investigation (REC-003)
+
+- Historical measurement replay and longitudinal object histories.
+- Per-band difference-flux statistics and uncertainty diagnostics.
+- Instrumental flag and reported template-epoch comparisons.
+- Comparison of reported SNR with PSF flux/error.
+- Candidate publication membership.
+- Four synthetic tests passed.
+- All three integrated shadow briefing modes passed.
+- Combined Phase 3 deployment validated and inactive.
