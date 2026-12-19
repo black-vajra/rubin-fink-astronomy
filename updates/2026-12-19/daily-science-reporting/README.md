@@ -121,3 +121,35 @@ production activation.
 
 Source: operations/
 Integrated implementation: validated/combined-phase6-daily-briefing.py
+
+## Phase 7 — Independent meteorological calibration
+
+MET-007A compares independently collected satellite
+meteorological evidence against official Rubin exposure
+chronology, exposure quality and camera capture timestamps.
+
+Validation completed on 2026-12-19 at 11:03 EST.
+
+- Five synthetic tests passed.
+- All twenty-one integrated component validations passed.
+- Expected ten-minute reporting intervals: 96.
+- Verified published weather intervals: 84.
+- Intervals outside the weather publication: 12.
+- Exposure-quality comparison strata: 28.
+- Astronomical-darkness-classified intervals: 40.
+- All 40 contained recorded science exposure activity.
+- Science exposure starts in these intervals: 496.
+- Recorded science exposure duration: 255.69 minutes.
+- Camera matches in these intervals: 40.
+- Execution times: 55, 54 and 55 seconds.
+
+Existing satellite diagnostic categories are preserved.
+
+The comparison does not infer cloud-related operational
+causation, dome state or cloud truth from exposure activity.
+
+Validated deployment remains inactive pending consolidated
+production activation.
+
+Source: weather-calibration/
+Integrated implementation: validated/combined-phase7-daily-briefing.py
