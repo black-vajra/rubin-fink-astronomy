@@ -59,3 +59,14 @@ reports/daily investigation tree.
 - Four synthetic tests passed.
 - All three integrated shadow briefing modes passed.
 - Combined Phase 3 deployment validated and inactive.
+
+## Euclid scientific evidence (EUCLID-004)
+
+- Pinned Rubin candidate population reconciliation.
+- Catalogue-specific counterpart identity and positional diagnostics.
+- Native redshift, classification and spectral-line evidence.
+- Raw response and supplementary payload integrity verification.
+- Image metadata and local FITS inventory distinguished.
+- Five synthetic tests passed.
+- All three full-scale shadow briefing modes passed.
+- Combined four-phase deployment validated and inactive.
