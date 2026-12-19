@@ -1,0 +1,50 @@
+# Daily scientific reporting development
+
+Validation date: 2026-12-19
+
+## Population accounting (POP-001)
+
+- Synthetic and integrated validation passed.
+- Activated in production for morning, afternoon and evening briefings.
+- Canonical identities, versions, conflicts and acquisition origins
+  are distinguished.
+- Successive population snapshots support longitudinal comparison.
+- Exact first-receipt timestamps remain unavailable in the canonical schema.
+
+## Observational selection (SEL-002)
+
+- Synthetic and integrated validation passed for all three briefing modes.
+- Exact replay of 2,532 overnight measurements.
+- 264 official science visits, 30 locally represented science visits.
+- 18 descriptive exposure-quality correlations.
+- Population accounting remains operational in the combined implementation.
+- Deployment prepared but not yet activated.
+
+## Scientific safeguards
+
+Local visit representation does not establish alert completeness.
+Quality flags and descriptive correlations do not establish causation.
+Official Rubin measurements provide independent observational evidence.
+Satellite meteorology remains a separate empirical calibration experiment.
+Existing candidate and moving-object acceptance criteria remain unchanged.
+
+## Deployment safeguards
+
+Versioned deployments preserve previous implementations.
+Sky acquisition continues using its original deployment.
+No canonical or enrichment database migration was performed.
+No acquisition service interruption was performed.
+
+The prepare.py programs construct inactive deployments.
+Production activation requires a separate validation checkpoint.
+
+## Contents
+
+- baseline/: original reporting implementation
+- population/: Phase 1 modules, tests and deployment recipe
+- selection/: Phase 2 modules, tests and deployment recipe
+- validated/: integrated briefing implementations
+- SHA256SUMS: preserved source fingerprints
+
+Production evidence and review packages remain in the local
+reports/daily investigation tree.
