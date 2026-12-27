@@ -28,7 +28,9 @@ def build(report, output, generation):
                               "supplementary_records":len(v["supplementary_records"]) if v is not None else None})
         return {"status":data["status"],"evidence":evidence.relative_to(output).as_posix(),
                 "sha256":digest(evidence),"rubin_generation": data["rubin_generation"],
-                "euclid_cycle":data["euclid_cycle"], "candidate_objects":data["current_candidate_objects"],
+                "euclid_cycle":data["euclid_cycle"],
+                "euclid_production_status":data["euclid_production_status"],
+                "published_inventory_status":data["published_inventory_status"], "candidate_objects":data["current_candidate_objects"],
                 "coverage":data["candidate_evidence_counts"], "queries":data["query_fingerprints"],
                 "position":data["positional_diagnostics"], "image_metadata":data["image_metadata_identity"],
                 "fits_named_coverage_maps":data["local_fits_named_coverage_maps"],
@@ -44,6 +46,9 @@ def render(p):
     lines += [f"- Evidence: `{p['evidence']}`",f"- Evidence SHA256: `{p['sha256']}`",
               f"- Rubin candidate publication: {p['rubin_generation']}",
               f"- Euclid production cycle: {p['euclid_cycle']}",
+              f"- Production cycle status: {p['euclid_production_status']}",
+              f"- Published cycle inventory: {p['published_inventory_status']}",
+              "- Retained evidence validation is independent of cycle completion.",
               f"- Current candidate objects: {p['candidate_objects']}",
               "", "| Evidence category | Objects |","|---|---:|"]
     for k,v in p["coverage"].items():lines.append(f"| {k.replace('_',' ')} | {v} |")

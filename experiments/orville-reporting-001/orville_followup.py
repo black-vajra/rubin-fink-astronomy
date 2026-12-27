@@ -8,7 +8,7 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
-from radio_review import sidecar, eligible
+from radio_review import sidecar, eligible, stable
 
 HOME = Path.home()
 
@@ -58,18 +58,36 @@ def build(report, output, generation, source_output=None):
     try:
         source_output = source_output or output
 
-        radio = sidecar(
-            report, source_output, generation,
-            "radio_followup"
-        )
-
         rec = sidecar(
             report, source_output, generation,
             "recurring_object_investigation"
         )
 
-        assert radio["rubin_generation"] == \
-            rec["candidate_generation"]
+        assert rec["reference_membership_sha256"] == stable(
+            report["measurements"]
+        )
+
+        assert rec["candidate_generation"] == (
+            report["context"]["cumulative_science"]["generation"]
+        )
+
+        radio_ref = report.get("radio_followup", {})
+        radio_status = radio_ref.get("status", "UNAVAILABLE")
+
+        if radio_status == "PASS":
+            radio = sidecar(
+                report, source_output, generation,
+                "radio_followup"
+            )
+
+            assert radio["rubin_generation"] == rec["candidate_generation"]
+            review_mode = "FULL_COORDINATED_REVIEW"
+            recommendations = radio["recommendations"]
+            review_sha = radio_ref["sha256"]
+        else:
+            review_mode = "EXISTING_WATCHLIST_ONLY"
+            recommendations = []
+            review_sha = None
 
         state = Path(os.environ.get(
             "RUBIN_ORVILLE_STATE_ROOT",
@@ -90,7 +108,9 @@ def build(report, output, generation, source_output=None):
                 else seed_watchlist()
             )
 
-            for r in radio["recommendations"]:
+            prior_watch_sha = digest(encode(watch))
+
+            for r in recommendations:
 
                 oid = str(r["object_id"])
                 a = r["anchor"]
@@ -185,14 +205,20 @@ def build(report, output, generation, source_output=None):
         if not planned:
             return {
                 "status": "NO_RECENT_OPTICAL_EPOCHS",
-                "watchlist_count": len(watch)
+                "watchlist_count": len(watch),
+                "review_mode": review_mode,
+                "radio_review_status": radio_status
             }
 
         referral = {
             "schema": "rubin-orville-referral/1",
-            "publication_generation": radio["rubin_generation"],
+            "publication_generation": rec["candidate_generation"],
             "briefing_generation": generation,
-            "optical_review_sha256": report["radio_followup"]["sha256"],
+            "optical_review_sha256": review_sha,
+            "recurring_evidence_sha256": report["recurring_object_investigation"]["sha256"],
+            "review_mode": review_mode,
+            "radio_review_status": radio_status,
+            "prior_watchlist_sha256": prior_watch_sha,
             "candidates": planned
         }
 
@@ -263,6 +289,8 @@ def build(report, output, generation, source_output=None):
         return {
             "status": "PASS",
             "scientific_status": "METADATA_SCREENING_ONLY",
+            "review_mode": review_mode,
+            "radio_review_status": radio_status,
             "watchlist_count": len(watch),
             "candidate_count": len(planned),
             "deferred_optical_epochs": deferred,
@@ -292,7 +320,9 @@ def render(p):
         "",
         "## Contemporary radio coverage — Orville",
         "",
-        f"- Validation: {p['status']}"
+        f"- Validation: {p['status']}",
+        f"- Coverage review mode: {p.get('review_mode', 'UNAVAILABLE')}",
+        f"- Coordinated radio review: {p.get('radio_review_status', 'UNAVAILABLE')}"
     ]
 
     if p["status"] != "PASS":

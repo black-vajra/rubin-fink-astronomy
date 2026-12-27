@@ -85,6 +85,24 @@ def investigate(briefing, root, runs, reference_sha256=None):
     )
 
     production = json.loads(production_path.read_text())
+    cycle_status = production["status"]
+
+    require(
+        cycle_status in ("COMPLETE", "FAILED"),
+        "Unrecognized Euclid production-cycle status"
+    )
+
+    published_inventory = production.get("inventory")
+
+    require(
+        cycle_status != "COMPLETE" or isinstance(published_inventory, dict),
+        "Completed Euclid cycle missing its published inventory"
+    )
+
+    require(
+        published_inventory is None or isinstance(published_inventory, dict),
+        "Invalid published Euclid inventory"
+    )
 
     previous_ids = None
     old_shortlist = Path(production["shortlist"])
@@ -450,7 +468,12 @@ def investigate(briefing, root, runs, reference_sha256=None):
         "snapshot_started_utc": started,
         "snapshot_finished_utc": finished,
         "inventory": inventory,
-        "published_inventory": production["inventory"],
+        "published_inventory": published_inventory,
+        "published_inventory_status": (
+            "AVAILABLE" if published_inventory is not None
+            else "UNAVAILABLE"
+        ),
+        "euclid_production_status": cycle_status,
         "current_candidate_groups": len(groups),
         "current_candidate_objects": len(current_ids),
         "candidate_cohort_change": cohort,
@@ -478,6 +501,13 @@ def investigate(briefing, root, runs, reference_sha256=None):
             "No database changes, external requests or automatic referrals."
         ]
     }
+
+    if cycle_status == "FAILED":
+        report["limitations"].append(
+            "Latest Euclid production cycle failed. Retained scientific "
+            "evidence was evaluated independently; acquisition completeness "
+            "is not established."
+        )
 
     report["status"] = "PASS" if all(q["raw_evidence_status"] == "VERIFIED" for q in queries) and not any(v["hash_failures"] for v in supp_catalogues.values()) else "REVIEW"
     return report
