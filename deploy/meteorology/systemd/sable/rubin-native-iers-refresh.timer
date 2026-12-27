@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Rubin astronomical calibration maintenance
+
+[Timer]
+OnCalendar=*-*-* 07:45:00 America/New_York
+Persistent=true
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

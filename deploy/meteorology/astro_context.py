@@ -2,6 +2,10 @@
 """Offline astronomical context for RUB-MET observations."""
 
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
+from pathlib import Path
+import hashlib
+import json
 
 import numpy as np
 from astropy import units as u
@@ -14,7 +18,7 @@ from astropy.coordinates import (
 from astropy.time import Time
 from astropy.utils import iers
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 
 iers.conf.auto_download = False
 solar_system_ephemeris.set("builtin")
@@ -22,6 +26,44 @@ solar_system_ephemeris.set("builtin")
 from site_reference import (
     LATITUDE, LONGITUDE, ELEVATION_M,
 )
+
+
+CALIBRATION_ROOT = Path(
+    "/srv/research/data/rubin/meteorology/calibration/iers"
+)
+
+
+@lru_cache(maxsize=1)
+def validated_calibration():
+    """Pin and verify one retained IERS generation per process."""
+    generation = (CALIBRATION_ROOT / "current").resolve(strict=True)
+    raw = generation / "finals2000A.all"
+    metadata = json.loads(
+        (generation / "metadata.json").read_text()
+    )
+
+    digest = hashlib.sha256(raw.read_bytes()).hexdigest()
+
+    if metadata["status"] != "PASS":
+        raise RuntimeError("IERS calibration not validated")
+
+    if digest != metadata["sha256"]:
+        raise RuntimeError("IERS calibration fingerprint mismatch")
+
+    table = iers.IERS_Auto.read(file=str(raw))
+
+    age = float(Time.now().mjd - table.meta["predictive_mjd"])
+
+    if not np.isfinite(age) or age > 30.0:
+        raise RuntimeError("Retained IERS calibration is stale")
+
+    print(
+        f"IERS calibration: {generation.name} "
+        f"SHA256={digest} prediction_age_days={age:.2f}",
+        flush=True
+    )
+
+    return table
 
 
 def solar_altitudes(
@@ -44,9 +86,16 @@ def solar_altitudes(
         pressure=0 * u.hPa
     )
 
-    return np.asarray(
-        get_sun(times).transform_to(frame).alt.deg
-    )
+    table = validated_calibration()
+    mjd = table["MJD"].to_value("d")
+
+    if np.min(times.mjd) < mjd[0] or np.max(times.mjd) >= mjd[-1]:
+        raise RuntimeError("Observation outside IERS calibration coverage")
+
+    with iers.earth_orientation_table.set(table):
+        return np.asarray(
+            get_sun(times).transform_to(frame).alt.deg
+        )
 
 
 def classify(altitude):

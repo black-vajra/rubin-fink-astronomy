@@ -1,0 +1,9 @@
+[Unit]
+Description=Rubin IERS Earth orientation calibration refresh
+
+[Service]
+Type=oneshot
+UMask=0007
+Nice=10
+TimeoutStartSec=5min
+ExecStart=%h/rubin-live/meteorology-venv/bin/python -u %h/rubin-dev-meteorology/deploy/meteorology/iers_refresh.py
