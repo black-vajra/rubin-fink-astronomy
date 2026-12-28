@@ -1,0 +1,82 @@
+{
+  "generated_utc": "20261228T173256163195Z",
+  "display": "Independent percentile/asinh stretch per panel",
+  "sources": {
+    "171400692202209398": {
+      "packet_sha256": "9000c5bd60082c282b5321f6b6dd7a5b99c03ee69e1598cdfac0d53647dc471d",
+      "cutouts": {
+        "Science": {
+          "filename": "171400692202209398-science.fits",
+          "sha256": "765cfbfbfdbe7bd3becdf91b8177752cb1fcf26e9805d0d24db15fe98a117c92",
+          "extension": "PRIMARY",
+          "shape": [
+            35,
+            35
+          ],
+          "display_min": -73.17099853515624,
+          "display_max": 28041.660765625016
+        },
+        "Template": {
+          "filename": "171400692202209398-template.fits",
+          "sha256": "1ee64bb05541d88bd9eea2a727e67bf4f34e17bea12d8b400e59a86f37d28276",
+          "extension": "PRIMARY",
+          "shape": [
+            35,
+            35
+          ],
+          "display_min": -44.67918640136719,
+          "display_max": 60.09999252319337
+        },
+        "Difference": {
+          "filename": "171400692202209398-difference.fits",
+          "sha256": "3f48f753051d5e709727a5aac9bf9155b039ca9f84795c72c3743e281ee12404",
+          "extension": "PRIMARY",
+          "shape": [
+            35,
+            35
+          ],
+          "display_min": -223.70709899902343,
+          "display_max": 28410.79201562501
+        }
+      }
+    },
+    "171400735801475192": {
+      "packet_sha256": "bdc2905dd58c0f06e9ec1c2ce696d89ea62841cd564cb368eca36875487ac4fe",
+      "cutouts": {
+        "Science": {
+          "filename": "171400735801475192-science.fits",
+          "sha256": "278b0a2812cdff658ff7c64f596cac8a29f512d694fb6ad1dff7edd08ed8e76c",
+          "extension": "PRIMARY",
+          "shape": [
+            33,
+            33
+          ],
+          "display_min": -92.29383239746093,
+          "display_max": 32854.209109375006
+        },
+        "Template": {
+          "filename": "171400735801475192-template.fits",
+          "sha256": "c92a1206ff2083f061b9cac3c231030fd85701bb76de020b59afe8ef696b521c",
+          "extension": "PRIMARY",
+          "shape": [
+            33,
+            33
+          ],
+          "display_min": -38.55697311401367,
+          "display_max": 180.0564628906255
+        },
+        "Difference": {
+          "filename": "171400735801475192-difference.fits",
+          "sha256": "2773ecebbe92fbd302715bb5bdd90f30a91d3f5f12b9e7e0f3135b6111e2f333",
+          "extension": "PRIMARY",
+          "shape": [
+            33,
+            33
+          ],
+          "display_min": -231.8454766845703,
+          "display_max": 33518.466687500004
+        }
+      }
+    }
+  }
+}

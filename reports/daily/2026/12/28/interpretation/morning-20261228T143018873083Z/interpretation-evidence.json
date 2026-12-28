@@ -1,0 +1,68 @@
+{
+  "schema": "rubin-interpretation/1",
+  "status": "REVIEW_REQUIRED",
+  "report_day": "2026-12-28",
+  "mode": "morning",
+  "briefing_generation": "20261228T143018873083Z",
+  "retrospective": false,
+  "sources": {
+    "population_accounting": {
+      "status": "VERIFIED",
+      "path": "population/morning-20261228T143018873083Z/population-evidence.json",
+      "sha256": "e1aa261bd43c0cfb1004a53c5b8ac15909bb33a6bacc1560965ced231a94b7cb"
+    },
+    "observational_selection": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "recurring_object_investigation": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "euclid_scientific_evidence": {
+      "status": "VERIFIED",
+      "path": "euclid-science/morning-20261228T143018873083Z/euclid-evidence.json",
+      "sha256": "b23505ba1f50f55bc1c7d9819f65d71b14e8751b61f52bb4ab2f012fbf97262c"
+    },
+    "radio_followup": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "rubin_operations": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "weather_calibration": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    }
+  },
+  "prior_evening": {
+    "status": "UNAVAILABLE",
+    "day": "2026-12-27",
+    "reason": "[Errno 2] No such file or directory: '/home/sable/rubin-fink-astronomy/reports/daily/2026/12/27/evening-summary.md'"
+  },
+  "errors": [
+    "observational_selection: Component status: UNAVAILABLE",
+    "recurring_object_investigation: Component status: UNAVAILABLE",
+    "radio_followup: Component status: UNAVAILABLE",
+    "rubin_operations: Component status: UNAVAILABLE",
+    "weather_calibration: Component status: UNAVAILABLE",
+    "scientific_integrity: Integrity evidence failed"
+  ],
+  "findings": [],
+  "recommendations": [
+    {
+      "id": "EVIDENCE-REVIEW",
+      "priority": "HIGH",
+      "question": "Why is the evidence chain incomplete?",
+      "next_step": "Review component errors before interpreting scientific findings.",
+      "sources": []
+    }
+  ],
+  "limitations": [
+    "Deterministic rule-based synthesis; not an autonomous scientific discovery or statistical significance test.",
+    "Recommendations require human review; no objective changes, referrals or acquisitions are performed.",
+    "Prior evening comparison uses its preserved receipt snapshot, not a reconstructed history."
+  ]
+}

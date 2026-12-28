@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28",
+  "briefing_generation": "20261228T143018873083Z",
+  "evidence": [
+    {
+      "path": "reports/daily/2026/12/28/euclid-science/morning-20261228T143018873083Z/euclid-evidence.json",
+      "bytes": 82282134,
+      "sha256": "b23505ba1f50f55bc1c7d9819f65d71b14e8751b61f52bb4ab2f012fbf97262c",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/evidence/morning-20261228T143018873083Z.json",
+      "bytes": 48652273,
+      "sha256": "b32265e7442aeba2cdd2c7802876004b807198fd6b5b26f89454ea1f4ae602fe",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/integrity/morning-20261228T143018873083Z/integrity-evidence.json",
+      "bytes": 2177,
+      "sha256": "545150e75e413e03f0d8a47b81717107e87c4d8fc21bcf5b54b0c2815a3f4262",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/interpretation/morning-20261228T143018873083Z/interpretation-evidence.json",
+      "bytes": 2500,
+      "sha256": "4cacc48bdff4b92ac1684c35012bbb321507507d2cca502804103de74b88235c",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400692202209398-difference.fits",
+      "bytes": 37440,
+      "sha256": "3f48f753051d5e709727a5aac9bf9155b039ca9f84795c72c3743e281ee12404",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400692202209398-science.fits",
+      "bytes": 37440,
+      "sha256": "765cfbfbfdbe7bd3becdf91b8177752cb1fcf26e9805d0d24db15fe98a117c92",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400692202209398-template.fits",
+      "bytes": 31680,
+      "sha256": "1ee64bb05541d88bd9eea2a727e67bf4f34e17bea12d8b400e59a86f37d28276",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400735801475192-difference.fits",
+      "bytes": 37440,
+      "sha256": "2773ecebbe92fbd302715bb5bdd90f30a91d3f5f12b9e7e0f3135b6111e2f333",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400735801475192-science.fits",
+      "bytes": 37440,
+      "sha256": "278b0a2812cdff658ff7c64f596cac8a29f512d694fb6ad1dff7edd08ed8e76c",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/171400735801475192-template.fits",
+      "bytes": 31680,
+      "sha256": "c92a1206ff2083f061b9cac3c231030fd85701bb76de020b59afe8ef696b521c",
+      "retention": "local-original-evidence"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/candidate-image-comparison.png",
+      "bytes": 182016,
+      "sha256": "89a66f921b7285c1c1030474a47b20abded53aa6ca3368ed3b24e8e0b26b031f",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z/manifest.json",
+      "bytes": 2638,
+      "sha256": "7a492352f7069596d4e6765d88424bfaa8ab1397a28a36dba19ee042f668c160",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/morning-briefing.md",
+      "bytes": 12304,
+      "sha256": "98b1c0a54c039b6007c4ed48d6cbc67df12aeeec85ace7b1549bcdd37afc4b27",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/population/morning-20261228T143018873083Z/population-evidence.json",
+      "bytes": 186858,
+      "sha256": "e1aa261bd43c0cfb1004a53c5b8ac15909bb33a6bacc1560965ced231a94b7cb",
+      "retention": "repository-checkpoint"
+    },
+    {
+      "path": "reports/daily/2026/12/28/weather-observability.md",
+      "bytes": 5014,
+      "sha256": "9fa37378b56b729c48df5f1889f9d6254769e2da0840a9d69078f3a1d9854269",
+      "retention": "repository-checkpoint"
+    }
+  ]
+}

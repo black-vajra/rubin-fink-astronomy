@@ -1,3 +1,28 @@
+# Status — December 28, 2026
+
+## Daily science reporting checkpoint
+
+- Canonical Rubin detections: 1,509,763.
+- Valid overnight population: 76,193.
+- Population accounting: PASS.
+- Scientific synthesis: REVIEW_REQUIRED pending official
+  December 27 visit evidence (HTTP 404).
+- Euclid supplementary acquisition experienced three
+  read timeouts; independent retained evidence passed.
+- Existing supplementary retry policy remains active.
+- Two provisional optical transient candidates referred
+  manually to Radio Astronomy as RAD-RUBIN-003.
+- No astronomical discovery or radio counterpart established.
+
+See:
+- [December 28 journal](../journal/2026/12/2026-12-28-rubin-journal.md)
+- [Morning briefing](../reports/daily/2026/12/28/morning-briefing.md)
+- [RAD-RUBIN-003 referral](../reports/daily/2026/12/28/radio-followup/RAD-RUBIN-003.json)
+
+Earlier status records follow and remain preserved.
+
+---
+
 # Status - December 8, 2026
 
 ## Z890 cross-platform migration

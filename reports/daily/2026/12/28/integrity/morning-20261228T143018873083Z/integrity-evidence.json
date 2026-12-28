@@ -1,0 +1,55 @@
+{
+  "schema": "rubin-cross-integrity/1",
+  "report_day": "2026-12-28",
+  "mode": "morning",
+  "briefing_generation": "20261228T143018873083Z",
+  "status": "REVIEW_REQUIRED",
+  "components": {
+    "population_accounting": {
+      "status": "VERIFIED",
+      "path": "population/morning-20261228T143018873083Z/population-evidence.json",
+      "sha256": "e1aa261bd43c0cfb1004a53c5b8ac15909bb33a6bacc1560965ced231a94b7cb"
+    },
+    "observational_selection": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "recurring_object_investigation": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "euclid_scientific_evidence": {
+      "status": "VERIFIED",
+      "path": "euclid-science/morning-20261228T143018873083Z/euclid-evidence.json",
+      "sha256": "b23505ba1f50f55bc1c7d9819f65d71b14e8751b61f52bb4ab2f012fbf97262c"
+    },
+    "radio_followup": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "rubin_operations": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    },
+    "weather_calibration": {
+      "status": "REVIEW_REQUIRED",
+      "reason": "Component status: UNAVAILABLE"
+    }
+  },
+  "checks": {},
+  "errors": [],
+  "raw_byte_budget": 268435456,
+  "raw_bytes_replayed": 0,
+  "optical_sample": [],
+  "satellite_sample": [],
+  "optical_sample_counts": {},
+  "satellite_sample_counts": {},
+  "limitations": [
+    "A PASS means tested reconciliation and available sampled hashes passed; it is not full archive integrity.",
+    "Original raw Rubin file checks cover up to sixteen time-spaced nightly detections, one origin each, not a statistical sample or packet replay.",
+    "Original GOES file checks cover one published scan per product if raw files remain accessible; archived regional products are not equivalent to original bytes.",
+    "Unavailable and budget-deferred original evidence remain explicit and do not imply corruption or non-detection.",
+    "Receipt timestamps remain unavailable in the canonical schema.",
+    "No repair, database changes or external acquisition."
+  ]
+}

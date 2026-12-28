@@ -1,0 +1,64 @@
+{
+  "referral_id": "RAD-RUBIN-003",
+  "date": "2026-12-28",
+  "status": "PROVISIONAL_MANUAL_RESEARCH_REFERRAL",
+  "automated_production_referral": false,
+  "source_project": "black-vajra/rubin-fink-astronomy",
+  "destination_project": "black-vajra/radio-astronomy",
+  "briefing_generation": "20261228T143018873083Z",
+  "investigation": "reports/daily/2026/12/28/investigations/RUB-REC-004H-20261228T173256163195Z",
+  "candidates": [
+    {
+      "priority": 1,
+      "diaSourceId": "171400735801475192",
+      "diaObjectId": "171400735801475192",
+      "ra_deg": 92.97295623656206,
+      "dec_deg": -39.936996845994535,
+      "utc": "2026-12-28T07:17:38.835Z",
+      "midpoint_mjd_tai": 61402.304349945545,
+      "visit": 2026122700500,
+      "detector": 118,
+      "band": "z",
+      "snr": 946.6385498046875,
+      "difference_psf_flux_njy": 1452836.25,
+      "difference_psf_flux_error_njy": 1547.005859375,
+      "shape_moment_ratio": 0.879088181478242,
+      "packet_sha256": "bdc2905dd58c0f06e9ec1c2ce696d89ea62841cd564cb368eca36875487ac4fe"
+    },
+    {
+      "priority": 2,
+      "diaSourceId": "171400692202209398",
+      "diaObjectId": "171400692202209398",
+      "ra_deg": 118.6372310636555,
+      "dec_deg": -70.38077601405915,
+      "utc": "2026-12-28T03:20:13.209Z",
+      "midpoint_mjd_tai": 61402.139470015165,
+      "visit": 2026122700175,
+      "detector": 159,
+      "band": "i",
+      "snr": 964.7642822265625,
+      "difference_psf_flux_njy": 1302384.0,
+      "difference_psf_flux_error_njy": 1365.1280517578125,
+      "shape_moment_ratio": 0.6876668588334539,
+      "packet_sha256": "9000c5bd60082c282b5321f6b6dd7a5b99c03ee69e1598cdfac0d53647dc471d"
+    }
+  ],
+  "requested_investigations": [
+    "Independent astronomical catalogue correlation",
+    "Known solar system object screening",
+    "Historical optical coverage",
+    "Contemporary Orville/LWA coverage",
+    "Other applicable radio archive coverage",
+    "Survey-specific sensitivity and visibility assessment"
+  ],
+  "limitations": [
+    "Official Rubin visit evidence unavailable",
+    "Broker Gaia and SIMBAD crossmatches failed",
+    "No prior detections or forced photometry in original packets",
+    "One same-detector control per candidate",
+    "No comparable-flux controls",
+    "Visual point-source-like morphology is not classification",
+    "No validated radio counterpart or astronomical discovery",
+    "This referral does not authorize automatic acquisition"
+  ]
+}
