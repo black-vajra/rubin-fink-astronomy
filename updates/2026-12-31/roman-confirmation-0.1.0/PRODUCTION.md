@@ -1,0 +1,11 @@
+# Roman metadata-only production candidate
+
+The user authorized unattended production deployment of the Roman research capability. This candidate supports only manually approved fixed-coordinate metadata queries. It does not authorize science-product downloads, moving-object searches, automatic target expansion, or external cross-host requests. Existing Rubin and Euclid units remain independent.
+
+Default daily timer: 17:30 host local time, persistent. Three targets per cycle, oldest attempt first, 22-hour minimum per-target interval (to tolerate daily scheduling jitter). A failed query is an attempt, not a detection. No more than 20 results per target, 4 MiB retained response limit per query, 2 GiB free-space floor. No automatic deletion. The runtime requires an available `/srv/research` mount. No new database schema migration is required: initialize a separate Roman register under `/srv/research/data/roman/production`.
+
+The runner publishes `LATEST.json` only after independent replay of the cycle evidence. `report` revalidates the manifest and rendered briefing. The pointer is local-integrity evidence, not external authentication. A skipped cycle does not manufacture a fresh report; the actual reported completion date remains visible. Retry state is local and atomic, not a distributed transaction; interrupted publications can require operator review. Local operator commands register and approve targets separately. `RADIO_ASTRONOMY` is a provenance label only; authenticated external request transport is deferred.
+
+Deployment gates: use independent environment and immutable reviewed release files, run all unit tests on Z890, validate systemd definitions, initialize the database, register and explicitly approve a named fixed target, execute the service manually, independently verify report, then enable the timer. Confirm the next unattended trigger and successful service result. No production authorization is provided by passing synthetic tests alone. Daily Rubin briefing consumption remains separate from this standalone report.
+
+Rollback: disable/stop the Roman timer only; preserve all evidence and register. If the Roman service is running, allow it to complete unless the operator expressly authorizes stopping it. Do not alter other observatory services. No catalogue downloads are performed by this runner.
