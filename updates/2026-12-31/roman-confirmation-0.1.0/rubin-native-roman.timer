@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Roman approved-target metadata research
+
+[Timer]
+OnCalendar=*-*-* 17:30:00
+Persistent=true
+Unit=rubin-native-roman.service
+
+[Install]
+WantedBy=timers.target
