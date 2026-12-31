@@ -1,0 +1,12 @@
+[Unit]
+Description=Roman approved-target metadata confirmation
+After=network-online.target
+
+[Service]
+Type=oneshot
+UMask=0077
+NoNewPrivileges=true
+WorkingDirectory=%h/rubin-roman/release
+ExecStartPre=/usr/bin/mountpoint -q /srv/research
+ExecStart=%h/rubin-roman/venv/bin/python -B %h/rubin-roman/release/roman_production.py --root /srv/research/data/roman/production run
+TimeoutStartSec=600
