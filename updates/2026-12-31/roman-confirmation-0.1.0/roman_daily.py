@@ -15,7 +15,7 @@ from roman_storage import verify_query_run
 MAX_TARGETS = 3
 
 
-def run_cycle(con, output_parent, max_targets=3, query=run_query):
+def run_cycle(con, output_parent, max_targets=3, query=run_query, request_ids=None):
     if type(max_targets) is not int or not 1 <= max_targets <= MAX_TARGETS:
         raise ValueError("Invalid cycle target limit")
 
@@ -30,7 +30,14 @@ def run_cycle(con, output_parent, max_targets=3, query=run_query):
         ))
 
         requests = approved_requests(con)
-        selected = requests[:max_targets]
+        if request_ids is None:
+            selected = requests[:max_targets]
+        else:
+            by_id = {r["request_id"]: r for r in requests}
+            if (len(request_ids) > max_targets or len(set(request_ids)) != len(request_ids)
+                    or any(i not in by_id for i in request_ids)):
+                raise ValueError("Invalid approved selection")
+            selected = [by_id[i] for i in request_ids]
 
         summary = {
             "started_utc": now(),
